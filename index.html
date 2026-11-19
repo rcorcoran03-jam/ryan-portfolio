@@ -1,5 +1,7 @@
 <!DOCTYPE html>
-<!-- portfolio v6_12 (2026-10-20) — headline shortened to "A product leader / who knows how to sell."; titles + OG follow (?v=4) -->
+<!-- portfolio v6_14 (2026-11-19): cards get gradient + blueprint backgrounds and full-bleed images; Flight Deck card uses cockpit panels, scan card uses brief-in-context; Kernel Lab is a one-screen 1/3 + 2/3 layout with stacked rows; resume without accents -->
+<!-- prev v6_13 (2026-11-19): Selected work leads (Flight Deck, Opportunity Scan, Access Plus, Aetna analytics + data science); new Kernel Lab section with wordmark, scan link and three back-office snapshots; personal builds condensed to three small cards below; hero summary + resume link; Dan's Fan City 2002-2012; Kernel timeline entry -->
+<!-- prev v6_12 (2026-10-20) — headline shortened to "A product leader / who knows how to sell."; titles + OG follow (?v=4) -->
 <!-- prev v6_11 (2026-10-20) — hero toned down on AI: "A product leader / who knows how products are sold."; sales-history paragraph; AI framed as a working tool; eyebrow, gold note, photo tag, titles, description, OG image follow -->
 <!-- prev v6_10 (2026-10-16) — new og-image.jpg (headline + headshot + three lanes, ryan-corcoran.com); og:image cache-busted ?v=2; alt text updated -->
 <!-- prev v6_9 (2026-10-16) — hero headline: "I take on human problems / with AI, creativity, and hustle." Title/OG titles follow -->
@@ -13,7 +15,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ryan Corcoran · A product leader who knows how to sell</title>
-<meta name="description" content="Product leader with 15+ years on the selling side. Digital health and medtech, 0→1 care navigation and analytics at CVS Health / Aetna, and three products built end to end. Minneapolis, MN.">
+<meta name="description" content="Product leader with 15+ years on the selling side. Access Plus and analytics at CVS Health / Aetna, and now Kernel Lab: back-office tools built with founder-led businesses. Minneapolis, MN.">
 
 <!-- Open Graph / iMessage / Slack / LinkedIn previews -->
 <meta property="og:type" content="website">
@@ -379,6 +381,61 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 .pill-row{display:flex;flex-wrap:nowrap;gap:5px;overflow:hidden;position:relative;z-index:1;}
 .pill-row .htag{white-space:nowrap;flex-shrink:0;}
 @media(max-width:1000px){.pill-row{flex-wrap:wrap;}}
+
+/* v6_14 selected work · kernel lab · condensed builds */
+.case-tag.tag-gold{background:rgba(201,150,26,.12);color:var(--gold2);border-color:rgba(201,150,26,.32);}
+.sel-work .section-lead,.pbuilds .section-lead{margin-bottom:30px;}
+.sw-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:stretch;}
+.sw-card,.klab-row,.pb-card{position:relative;overflow:hidden;border:0.5px solid var(--border);background:linear-gradient(180deg,rgba(22,32,48,.80),rgba(20,29,44,.90));box-shadow:0 22px 48px -26px rgba(0,0,0,.72),0 1px 0 rgba(255,255,255,.03) inset;transition:border-color .3s ease,box-shadow .3s ease;}
+.sw-card:hover,.klab-row:hover,.pb-card:hover{border-color:var(--border2);box-shadow:0 26px 56px -24px rgba(0,0,0,.8),0 1px 0 rgba(255,255,255,.04) inset;}
+.sw-card:hover .card-bp,.klab-row:hover .card-bp,.pb-card:hover .card-bp{opacity:1;}
+.sw-card:hover .card-bp .s,.klab-row:hover .card-bp .s,.pb-card:hover .card-bp .s{stroke-opacity:.17;}
+.sw-card:hover .card-bp .sd,.klab-row:hover .card-bp .sd,.pb-card:hover .card-bp .sd{stroke-opacity:.19;}
+.sw-card:hover .card-bp .bp-extra,.klab-row:hover .card-bp .bp-extra,.pb-card:hover .card-bp .bp-extra{opacity:1;}
+.sw-card:hover .card-bp .bp-rot,.klab-row:hover .card-bp .bp-rot,.pb-card:hover .card-bp .bp-rot{transform:rotate(150deg);}
+.sw-card{border-radius:14px;display:flex;flex-direction:column;}
+.sw-media{position:relative;z-index:1;margin:0;border-bottom:0.5px solid var(--border2);background:#0B1524;}
+.sw-media img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:left top;}
+.sw-body{position:relative;z-index:1;display:flex;flex-direction:column;flex:1;padding:22px 26px 24px;}
+.sw-body .case-tag{align-self:flex-start;margin-bottom:12px;}
+.sw-body .case-title{font-weight:400;margin-bottom:8px;}
+.sw-body .case-summary{margin-bottom:16px;}
+.sw-body .case-highlights{margin-top:14px;}
+.part-flow{list-style:none;counter-reset:pf;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 18px;padding:0;}
+.part-flow li{counter-increment:pf;font-size:11.5px;line-height:1.45;color:var(--tx3);border-top:1px solid var(--border2);padding-top:8px;}
+.part-flow li strong{display:block;font-weight:500;font-size:12.5px;color:var(--tx);margin-bottom:2px;}
+.part-flow li strong::before{content:counter(pf,decimal-leading-zero) " ";font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:10px;color:var(--gold2);letter-spacing:.06em;}
+.sw-link{margin-top:auto;align-self:flex-start;font-size:12.5px;letter-spacing:.04em;color:var(--gold2);text-decoration:none;border-bottom:0.5px solid rgba(232,201,122,.45);padding-bottom:2px;}
+.sw-link:hover{color:#F4DFA6;border-bottom-color:var(--gold2);}
+.klab{padding-top:56px;padding-bottom:56px;}
+.klab-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:44px;align-items:center;}
+.klab-wordmark{display:block;width:100%;max-width:330px;height:auto;margin:4px 0 22px -4px;}
+.klab-lead{font-size:16px;line-height:1.7;color:var(--tx);margin-bottom:18px;}
+.klab-steps{list-style:none;margin:0 0 16px;padding:14px 0 0;border-top:0.5px solid rgba(232,201,122,.25);display:flex;gap:18px;flex-wrap:wrap;}
+.klab-steps li{font-family:var(--serif);font-size:19px;color:var(--gold2);line-height:1.2;}
+.klab-steps li span{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:9.5px;color:var(--tx3);margin-right:6px;letter-spacing:.08em;vertical-align:2px;}
+.klab-sub{font-size:14px;line-height:1.7;color:var(--tx2);margin-bottom:22px;}
+.klab-cta{display:flex;gap:10px;flex-wrap:wrap;}
+.klab-cta .btn{font-size:12px;padding:10px 16px;}
+.klab-right{display:flex;flex-direction:column;gap:12px;}
+.klab-label{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--tx3);margin-bottom:2px;}
+.klab-row{margin:0;border-radius:12px;padding:10px;display:grid;grid-template-columns:minmax(0,46%) minmax(0,1fr);gap:22px;align-items:center;}
+.klab-img{position:relative;z-index:1;border-radius:8px;overflow:hidden;border:0.5px solid var(--border2);background:#0B1524;}
+.klab-img img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:left top;}
+.klab-row figcaption{position:relative;z-index:1;font-size:13px;line-height:1.6;color:var(--tx2);padding-right:10px;}
+.klab-row figcaption strong{display:block;font-family:var(--serif);font-weight:400;font-size:19px;color:var(--tx);margin:2px 0 4px;}
+.klab-client{display:block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold2);}
+.pb-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+.pb-card{display:flex;flex-direction:column;border-radius:12px;padding:12px 12px 18px;text-decoration:none;color:inherit;}
+.pb-card > *:not(.card-bp){position:relative;z-index:1;}
+.pb-thumb{border-radius:8px;overflow:hidden;border:0.5px solid var(--border2);margin-bottom:14px;background:#0B1524;}
+.pb-thumb img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center top;}
+.pb-tag{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--tx3);margin:0 4px 6px;}
+.pb-card h3{font-family:var(--serif);font-weight:400;font-size:20px;color:var(--tx);margin:0 4px 6px;}
+.pb-card p{font-size:13px;line-height:1.6;color:var(--tx2);margin:0 4px 12px;}
+.pb-go{margin:auto 4px 0;font-size:12px;color:var(--gold2);letter-spacing:.03em;}
+@media(max-width:1000px){.klab-wrap{grid-template-columns:1fr;gap:28px;}.klab-wordmark{max-width:300px;}}
+@media(max-width:768px){.sw-grid,.pb-grid{grid-template-columns:1fr;}.sw-body{padding:20px 20px 22px;}.part-flow{grid-template-columns:1fr 1fr;row-gap:12px;}.klab-row{grid-template-columns:1fr;gap:12px;padding:10px 10px 14px;}.klab-row figcaption{padding:0 6px;}}
 </style>
 </head>
 <body>
@@ -386,12 +443,12 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 <nav>
   <a href="#top" class="nav-name" style="display:flex;align-items:center;gap:10px;text-decoration:none;"><svg width="20" height="20" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><polygon points="16,2 18.2,10.5 26,7.5 21.5,14.5 30,16 21.5,17.5 26,24.5 18.2,21.5 16,30 13.8,21.5 6,24.5 10.5,17.5 2,16 10.5,14.5 6,7.5 13.8,10.5" fill="#6BA3C8"/></svg>Ryan Corcoran</a>
   <div class="nav-links">
-    <a href="#builds">builds</a>
-    <a href="#value">value</a>
-    <a href="#story">story</a>
     <a href="#work">work</a>
-    <a href="#skills">skills</a>
+    <a href="#kernel-lab">kernel lab</a>
+    <a href="#builds">builds</a>
+    <a href="#story">story</a>
     <a href="#contact">contact</a>
+    <a href="resume.html">resume</a>
   </div>
 </nav>
 
@@ -400,16 +457,20 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
   <div class="hero-left fade-up">
     <div class="hero-eyebrow">Product · Sales · Healthcare · Minneapolis, MN</div>
     <h1 class="hero-headline">A product leader<em>who knows how to sell.</em></h1>
-    <p class="hero-bridge">Fifteen years on the selling side of the table, from my family&rsquo;s fan store to aircraft parts to a video production studio, taught me how people decide and who has to say yes. Seven years in healthcare tech, including 0&rarr;1 care navigation and analytics at CVS Health / Aetna, taught me how to build what they need. I bring creativity to the problem and the drive to see&nbsp;it&nbsp;through.</p>
-    <p class="hero-sub">This year I built three products end to end, using AI as a working tool: a job search system, a community answer to loneliness, and a personal finance planner. Different domains, same method: understand the people, design the system, ship it, measure it.</p>
+    <p class="hero-bridge">Fifteen years on the selling side of the table, from my family&rsquo;s fan store to aircraft parts to a video production studio, taught me how people decide and who has to say yes. At CVS Health / Aetna I led Access Plus, a care navigation platform, and a client-facing analytics platform, working closely with our data science team.</p>
+    <p class="hero-sub">Now, through Kernel Lab, I build back-office tools with founder-led businesses and teach them to run what we build together. I bring creativity to the problem and the drive to see&nbsp;it&nbsp;through.</p>
     <div class="hero-credit">Good ideas still have to be sold.</div>
     <div class="hero-cta">
       <div class="btn-jq-wrap">
-        <a href="#builds" class="btn btn-jobquest">
+        <a href="#work" class="btn btn-jobquest">
           <svg class="mn-star" width="14" height="14" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><polygon points="12,1 13.07,9.4 16.6,7.4 14.6,10.9 23,12 14.6,13.07 16.6,16.6 13.07,14.6 12,23 10.93,14.6 7.4,16.6 9.4,13.07 1,12 9.4,10.93 7.4,7.4 10.93,9.4" fill="currentColor"/></svg>
-          See the builds &darr;
+          See the work &darr;
         </a>
-        <div class="jq-caption">Three builds, three human problems</div>
+        <div class="jq-caption">Kernel Lab and Aetna</div>
+      </div>
+      <div class="btn-claude-wrap">
+        <a href="resume.html" class="btn btn-ghost">View resume &#8599;</a>
+        <div class="claude-badge">print or save as PDF</div>
       </div>
       <div class="btn-claude-wrap">
         <a href="#fit" class="btn btn-ghost">
@@ -474,267 +535,127 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
   </div>
 </div>
 
+<section id="work" class="sel-work">
+  <div class="section-eyebrow">selected work</div>
+  <h2 class="section-title">Selected <em>work.</em></h2>
+  <p class="section-lead">Two current builds from Kernel Lab, and two platforms I led at Aetna.</p>
+  <div class="sw-grid fade-up">
 
+    <article class="sw-card">
+      <svg class="card-bp" viewBox="0 0 380 480" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><circle class="sd bp-rot" cx="290" cy="70" r="54"/><circle class="s" cx="290" cy="70" r="38"/><path class="s" d="M290 10 v10 M290 120 v10 M230 70 h10 M340 70 h10"/><text class="st" x="246" y="148">R 54</text><path class="sd" d="M20 400 H360 M20 430 H360"/><path class="s" d="M40 395 v10 M120 395 v10 M200 395 v10 M280 395 v10"/><text class="st" x="296" y="452">FIG. 01</text><path class="sg bp-extra" d="M20 20 h18 M20 20 v18 M360 460 h-18 M360 460 v-18"/></svg>
+      <figure class="sw-media">
+        <img src="assets/flightdeck-cockpit.webp" alt="Flight Deck cockpit for North Ventures: deal stages, RFQ pipeline, what needs attention and sales at margin" loading="lazy" width="1400" height="788">
+      </figure>
+      <div class="sw-body">
+        <span class="case-tag tag-blue">Kernel Lab &middot; North Ventures</span>
+        <h3 class="case-title">Flight Deck</h3>
+        <p class="case-summary">An aviation-parts broker was quoting from inboxes and spreadsheets. Drawing on my years selling aircraft parts, I built a quoting and order workspace that follows each part line from the buyer&rsquo;s request to fulfillment.</p>
+        <ol class="part-flow" aria-label="One part line from request to order">
+          <li><strong>Request</strong>Capture the part and quantity</li>
+          <li><strong>Source</strong>Compare stock and supplier offers</li>
+          <li><strong>Quote</strong>See which lines the buyer accepts</li>
+          <li><strong>Order</strong>Carry them into fulfillment</li>
+        </ol>
+        <a class="sw-link" href="#kernel-lab">See it in Kernel Lab &darr;</a>
+      </div>
+    </article>
 
+    <article class="sw-card">
+      <svg class="card-bp" viewBox="0 0 380 480" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path class="s" d="M24 60 h120 v70 h-120 z M24 86 h120"/><circle class="sd bp-rot" cx="300" cy="380" r="62"/><circle class="sg" cx="300" cy="380" r="6"/><path class="sd" d="M150 95 L250 330"/><text class="st" x="30" y="150">SECT A-A</text><text class="st" x="250" y="460">02 / 04</text><path class="sg bp-extra" d="M20 20 h18 M20 20 v18 M360 460 h-18 M360 460 v-18"/></svg>
+      <figure class="sw-media">
+        <img src="assets/opportunity-scan-context.webp" alt="Kernel Lab sample brief for a fictional ceramics studio: what keeps slipping, businesses compared, and a good place to start" loading="lazy" width="1400" height="787">
+      </figure>
+      <div class="sw-body">
+        <span class="case-tag tag-gold">Kernel Lab &middot; Small business implementation</span>
+        <h3 class="case-title">Opportunity Scan &amp; service</h3>
+        <p class="case-summary">Every engagement starts with a scan: a short brief on where a business could make more room, with each point labeled by where it came from. Then we build the first version together, hand it off with a playbook, and keep improving it in a weekly review.</p>
+        <ol class="part-flow" aria-label="How a Kernel Lab engagement runs">
+          <li><strong>Scan</strong>Find where things get stuck</li>
+          <li><strong>See one</strong>I build the foundation</li>
+          <li><strong>Do one</strong>We customize it together</li>
+          <li><strong>Teach one</strong>Hand off and measure</li>
+        </ol>
+        <a class="sw-link" href="https://kernel-collective.com/Lab.html#scan" target="_blank" rel="noopener">Try the Opportunity Scan &#8599;</a>
+      </div>
+    </article>
 
-<section id="builds">
-  <svg class="builds-blueprint" viewBox="0 0 1200 760" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
-    <g class="g"><path d="M0 190 H1200 M0 380 H1200 M0 570 H1200"/><path d="M300 0 V760 M600 0 V760 M900 0 V760"/></g>
-    <path class="l" d="M40 118 H1160"/>
-    <path class="l" d="M40 112 v12 M220 114 v8 M400 114 v8 M580 114 v8 M760 114 v8 M940 114 v8 M1160 112 v12"/>
-    <text class="t" x="40" y="104">SECT · A—A</text><text class="t" x="1092" y="104">FIG. 01</text>
-    <circle class="d" cx="200" cy="480" r="150"/>
-    <circle class="au" cx="1015" cy="300" r="118"/><circle class="d" cx="1015" cy="300" r="176"/>
-    <path class="l" d="M60 700 L350 470 M1140 720 L830 520"/>
-    <path class="l" d="M46 690 h22 M57 679 v22"/><text class="t" x="74" y="676">0,0</text>
-    <text class="t" x="892" y="470">R 176</text>
-  </svg>
-  <div class="section-eyebrow">current builds</div>
-  <h2 class="section-title">Problems I've chosen to <em>solve.</em></h2>
-  <p class="section-lead">Three builds across three systems people get stuck in: belonging, opportunity, and financial resilience. Double Cup is one build in two halves: a community solution, and the health-tech AI product that decides where it fits and proves whether it worked. Different audiences, one philosophy: find the friction, understand the people, design the system, measure the impact.</p>
-  <div class="cases-grid fade-up builds-grid">
-
-    <!-- Double Cup — one build, two halves (solution + intelligence layer) -->
-    <div class="dc-pair" role="group" aria-label="Double Cup: one build in two halves">
-      <div class="dc-pair-head"><span class="dc-pair-kicker">Double Cup &middot; one build</span><span class="dc-pair-line"></span><span class="dc-pair-note">The community solution + the AI product that funds and proves it</span></div>
-      <span class="dc-pair-join" aria-hidden="true">+</span>
-
-    <!-- Double Cup — The Solution (isolation & loneliness) -->
-    <div class="case-card build-card" onclick="if(event.target.closest('a'))return;window.open('https://doublecupcoffeeco.com/','_blank');">
-      <svg class="card-bp" viewBox="0 0 340 460" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
-        <circle class="sd bp-rot" cx="240" cy="120" r="58"/><circle class="s" cx="240" cy="120" r="44"/><circle class="sd bp-extra" cx="240" cy="120" r="30"/>
-        <path class="s" d="M228 106 h11 l-2 26 a7 7 0 0 1 -7 0 z M240 106 h11 l-2 26 a7 7 0 0 1 -7 0 z"/>
-        <ellipse class="s" cx="233" cy="106" rx="6" ry="2"/><ellipse class="s" cx="245" cy="106" rx="6" ry="2"/>
-        <path class="sg" d="M240 92 v-9 M226 96 l-6 -8 M254 96 l6 -8"/>
-        <path class="s" d="M240 62 v8 M240 170 v8 M182 120 h8 M290 120 h8"/><text class="st" x="196" y="58">R 58</text>
-        <path class="s" d="M20 76 l40 -22 l40 22 M28 76 v40 h64 v-40 M44 94 h32 v22 h-32 z"/><text class="st" x="20" y="130">SHOP</text>
-        <circle class="s" cx="60" cy="330" r="6"/><circle class="s" cx="120" cy="360" r="6"/><circle class="s" cx="70" cy="392" r="6"/><circle class="sg" cx="170" cy="322" r="7"/><circle class="s" cx="210" cy="372" r="6"/><circle class="s" cx="272" cy="344" r="6"/>
-        <path class="sd" d="M66 332 L114 358 M126 360 L164 326 M170 329 L206 366 M216 372 L266 348 M120 366 L74 388 M64 336 L68 386"/>
-        <text class="st" x="150" y="412">CONN · net</text>
-        <path class="s bp-extra" d="M24 436 C 90 420 150 448 210 418 S 300 420 320 430"/>
-      </svg>
-      <div class="mock"><div class="mock-bar"><span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-url">doublecupcoffeeco.com</span></div>
-        <div class="snap" style="height:66cqw;background:linear-gradient(180deg,#12283F,#0F2136);">
-          <div style="display:flex;align-items:center;justify-content:space-between;padding:2.4cqw 3.2cqw;border-bottom:0.5px solid rgba(255,255,255,.07);">
-            <svg style="width:5.6cqw;height:5.2cqw" viewBox="0 0 64 60" fill="none" aria-hidden="true"><g stroke="#D9A566" stroke-width="2.8" stroke-linecap="round"><path d="M32 13 V4 M20 16 L15 8 M44 16 L49 8"/></g><path d="M12 21 L32 21 L29 50 Q23.5 55.5 17 50 Z" fill="#E9E4DA"/><path d="M31 21 L51 21 L46 50 Q40 55.5 34 50 Z" fill="#CFCabc" fill-opacity="0.55"/><path d="M31 21 L51 21 L46 50 Q40 55.5 34 50 Z" fill="none" stroke="#E9E4DA" stroke-width="2"/></svg>
-            <div style="display:flex;gap:2.2cqw;font-size:1.5cqw;letter-spacing:.06em;color:#A9B8C4;">
-              <span>THE MODEL</span><span>EVIDENCE</span><span>COMMUNITY</span><span style="color:#D9A566;">IMPACT &nearr;</span><span>LANDSCAPE</span><span>PILOT</span>
-            </div>
-          </div>
-          <div style="display:flex;gap:3cqw;padding:3cqw 3.2cqw;">
-            <div style="flex:1.22;min-width:0;">
-              <div style="font-size:1.5cqw;letter-spacing:.14em;color:#D9A566;text-transform:uppercase;margin-bottom:2.4cqw;">&mdash; Pilot Design Concept</div>
-              <div style="font-size:8.4cqw;font-weight:800;color:#F3EEE6;line-height:1.04;letter-spacing:-.02em;">Coffee isn't<br>the product.<br><span style="color:#D9A566;">Belonging is.</span></div>
-              <div style="font-size:2cqw;color:#C3CFD9;line-height:1.5;margin-top:2.6cqw;">We believe connection grows when it's attractive, approachable, and easy to practice.</div>
-              <div style="display:flex;gap:2.4cqw;margin-top:3cqw;align-items:center;">
-                <span style="font-size:2cqw;font-weight:600;color:#16324C;background:#E6E0D4;padding:1.8cqw 3.4cqw;border-radius:20px;">Explore the concept</span>
-                <span style="font-size:2cqw;color:#DDE4EB;">Read the Impact Report &rarr;</span>
-              </div>
-            </div>
-            <div style="flex:1;border-radius:2cqw;overflow:hidden;border:0.5px solid rgba(255,255,255,.10);position:relative;min-height:0;background-image:url(data:image/webp;base64,UklGRlBCAABXRUJQVlA4IERCAACw9AGdASoIAhADPnk8mkmkoy4tI/FJscAPCWc6eNswajRVG5gCmSef+D4rk7xmvo59XKCvoF8X2+O2G/+b0EfIP9TxR/Jf0flcZd/i9w93k8B1rnzGveD8L4JexL4q2EQ7N4f/z4VlElIHb76ATUzXqUPPqxRCsltJI11J+HCg+rFEKyOuyazMzQGCIHe1D8w67JplpoCKWDyNjHkKEpfvNHuNLmamKWYHewaXKwwXo4OucqFH4rOa6LDA0wcbbyNq1mD7S4U0lpOBDsldOjgrlWmpfXSuvWlLr9vFgYFwYFBo7lOi1Fr863QVY3KFOXksfH/HemfAw+SByjO5BpJGqD+A2aB5bNpLdXCGv3IQA0OJggT+qdDYh8wHiDnbKc329TCDnNN2R575ABWhCxp8G28JhzcJElX++cnsb/V0lAc1ZjQOwfDDCpLvnJSWTKBw9/BtxwqPLOuQ2MIUKXn4hyxzVj9w4nurzhyLnhvbIcLRkIsBZKvLRSf8SUO4//TSlgpzpDzCB8/qqjsausDb3K28/koaS+URV8xuuOOYj+OPw7DHbwyGmFaNqBkd0ZGcyVSfXX1MPkyLNQCl6JZmSL4qjDBkXy+4vLvi8mKVgm1ScGY9Q/5AP+7QMMPPir6+b1E1YeUFwkOB1NOZUsDMHjv0e2mkomL4K8PCVBHWizzqouWP/If/o2Q6tPJrDc3n0pX3h+fBxFOrlZEU2yl/BhDr2mI+z+0b5Yj1d4rsU/mogD/FAx8rNWdzAvZe97E7s2jbn9xH/jI5gPoI9bVpgcgSG9CqrZLHlZ3eH4GsnwMX4hH1GgoLIhYnxL52idjRRHHNtVoLgmb82LfSKEvx5iLSDBCv4tXL4N1mUfEgsfloRY6hv/mdRmVa3feS4tsYBp0KG25c2aHgswoF2VgbruTsF3I166lrFdzHtyAw96ANVoLxW3nHNp2vn3JT0bRmw7yEWHuHvH7VLLdT+idkj78L2WA1KkE4/o1FWnie996DiFJmbbfQvfFnxdFb2NV+0yUD3mBO+XWrFdFTReopNB+4Ev83fUkye30/Q/dJu5KG5CenaYIszvgdPM1eeWpOnLd1cWm2zlgP5se68NKHKsNeqsNhaeWn59Ol/UojFBA4Pk0WeXCKHTQiaR57MYDgp1lrubQlv0zcB2P5EQXaFNl7hc5agoJd0vZYWHEV9EjWH1GE5p8q0P/QZ6pLSJ+LmRzNU7uALwApIEIGZpMjuHqiI9sPmJmRD6tiGk41Qzvu+vhs/kRQZp4L4kW7i9zTs3WrmPU3KR3Nw7YwBhnMeNJSCS6LAo72rqB9D8Op1DLmCaoos7942m6ijr6lCQdUSXGbqvUmJJGqPy8EgeXycW4mDLY/bTHQgy70Y8IsVe9AdGEgPcCJsut4FsSz9/uKLC3tnQJsfVYLMZ5WGja8KbBdJYzgy8ZfwhLdPXd/Wu0IAyG4zn3wtj3s0vExpqiFuwMP/vNUjkKFCS3uB2iMGvwaWOTyZcUqsaPnxdAKbhWy1QBwkJD2IVNVmU+OfEyXgB3UKcxqGPHLDIcaxEdfnu4Rrb+iKL9QDKJuXJKD3Ro4N0TaIhL7LXA9VnjfJ2N5P4ON4ZY0JVsiynik5gDE22fFzaS1X3rTIJviE5qxQHqJwHmRyxfsd2asdhbEH1yBeYre0SpYEye5iZ1bJlouEgo5PJLAoQOxdUQ2TMs3rUUZ+nC42TYNBAQ3OanuSKEybDsssWtaI3zrthQR0e/MYTE10nfV00EB9Sk65KFZJtmxp0IxwmeCPYdV67MtZ0aEO1cUEh7DUm6MtLHqd50O4uSCF6zZXwza2xOo5gUiY9s/4cZilM8QNffE47fCtOWPXfu+ufU82we7ejhXETo5/U1CCQ11vq5URUkL99rRVyU/Y+0rpJ+ygH+EjokYh7+zsoSWe7us1QM8AfjSkpMFp+K+eENDPo8gzobY7vsENze+yZSn8yZ2mTKNcfVtvxNEIg9LLPkdV9qMGTtLNtI4uw1ESln2c+bvkuQ+7OyT2F1apQ1WPPqHkbScpTQ++RiDaw/PBSu4YnZE85bw5Pm2O1UxKHPRz3h0bKdAntUXHnOI28ngAxhRMR8inlRWVoCiXgVV0LhUH7XBoQIjgEiQbbPKicgdBAQz1hAEGshnoaa6dH/1VZGHUFRfa3Ir8jNyi8TbLn0m7S8DV4N7R/qn/luLgdvO1UQ3RyFeJJOn4Z6/0kJIyZhANzXDiccKkC2bac/yfsvsXUMa6sY2nfymTnxKoBbQ5oaVY6qAHJP9ngF+7LgBxDJUiGSUuI1Uc/lzA2G3d9Uz5+Uabhjbj7kTqBtrjFuEAYbbwXkyCsZzH9W5WWRPA05FxhHdF04yF/jtydzCIzfZXY28O/1ZhRQ8CVaWjFNdMrNSFZiCRzN6fnxjWw5INAYIBI8hkH1CpyOKW399fBsy9xdXKuWFGgg87z/kNq4MbgQR0ktCt7/iCHrL3wQu1XA+tlUnI5RluewiInAIixuohofHWbSXayaGT9GKgVO7+3bkptkLM2xrwZNdQchz7j1/s9tJxz/Yns7d2h/V5vTBo13TjwNCbwJeYXigO0n5a/GoGMScvb37OJuPbZX/Ax8gimjCmSzFSYuvYBYde5ON6BfY037EGD3AAVHYJpEn1Syhix0O0X2EarvBQcbxGkOD4CvO9EubL1xAIgiDRG3F9ROM+2Ik/9iUU/9v80s9ie/y1CA1TwApKCCztYTjakySjERWBMjnv4T6mbhDsYT8+Ndn2w1AmN40Cb9J1AiKyxZ4kL0UPKE98lWJRHtTHUZ3Ny1DzaDRcJtG12RKgDo+vD+55b0K+Ck9kb+hJ83t9yAvPwoKXwjKVnyjmHSe0sb/GaiZrkQ08Po9XEkBhrxZqeEThQcrmk3euX7ruG4nOVazPo3Eel+rlQPmsjvjKZeshWGR3CutDvqjdbx6yo68Y/JDcSoc+E50A8A+d8iZr/YthS5gRMFrNQmdCuFAuC3nnN+D6MNMcKxsidR6/lgzs3CENr7h27V26gDBnVdXXIh0p1ogQHHgFal3SeLEZZ7UHhI0MJxRnBMrU5dklBdCIB7uLKHLFl9uFKJBFM/n/OTNqMIlfzoGy8tNLeil3RopPAitnHA1fKMi92xbI34ht4qgShBD+87ZmDqTXgfA/9ejdowPQwg55ha9MYahQrHvSE6ZZW+wvH8feaSms7NsSzd6M5gINmCsT0kW+d/BH3bInHYOayAWU7+V2ydJb2rI3pohFvosXji0Gm3lG3aY0fbE2jn0xyvtfXno9odVmnRHrMdS9tIhoq35pC/gTnKx7yYwIcP019AY+8k/PLEBgKY+bojsLrOBgm8eS8pn1JgRQrIGoaJbde8IWFe6RxMANSvalKDwAH55Iz8mRjAAakzOAFLeKD6Wy4bimAVSZ6LiI7Eps9Ggx4fDrusUTvjvJlPY6c8qrQR7RdtVbOarXayVEjnrfvBjnlA3LCmJbW8RMVuG+Kpw6nJ4YhT9nq0iqaxMAn9+SRgJuuqzNK5eAcPOTJaeYD4/h8qHk/gLk1tVryp4r8ym2/6cXFAf7LPts2aKT/jN//psaJ/4V/BBz9y8BiqFEN77UBUpZYNCPFsoZ3zU6NcK+oy+1/jlee9CUxcY0nPZ42+38c/hvK14ccBMdDbDL56ougRQEA8cwmvJF38/xe1wPHwELmEPE4/Ise271jkUMn3oQgwS+NSMrTf/8OCRhTonEqokCiND7qWg3wZHdvT9vcw/2oQRYWHxWICjlIQa4JhIgv6ZTGEV+D7FXUZ8Q2ik5P0dw/+LE5amPPXO0JjZJCRHbYuBk+cqVo+Oy/ci9Fkefmnne9+uV8RL0MdXTxSW9JUXA88kAv1wAwBE/PIW4og/kkbZdvh+3ogf7izZE25yBwlrfq2Ik3ntchswtnPzxAv8BKKCLCn+5fqWgLV9/GBo5pHlArnk6PAHcJ5Bbly1ekR56k+Vbe14ZFseTPVXeU+oiMMszT2/QpbOTx9rwaJG1w+4WVIY2SL1Ab8rR0zHrmaDEZU2YQnBokYeyuoTlOVr8H60ewSXFNYSj5zBlpoER29dTE1tMhF7LeWjwwoJh71Im4R+6WcNSJZIsJjF/Dn9hcvg54i46JE/wB8WvcWn+GvT3nF1qCc/hMSVyXZc/nDUXzx5uNa8iJ6ch0e9mS9C72Mv7ssL2woFpvxB1vs4EiGgmVWlz5ArtZt0enKEgN/1Le8bzjbTUk1rq1NitcT8jEwC881aIJjbDLjYjOxgC0iDuBB8YJcmzIn3ABf3+QzhGTZAuaS1i9cSCdLY5pYe1UW6AQ2kLvBb4AT7aGCM9/dJnpPSuydy+XVkpR63y2qdxR+MEyca9j9rOflT+h8nlCxrAaOoYbrE4P1jM4B+HgCLeMqfm+ChdVQTUVRldoDmfMhVNnj2MUUd+kEsHYwTp4Nch4PuVsesH3lPpp2eiltw3neQZ1xX6RaYpmJRhF2VGzcEOPMSxzLupia0usz4T7Hs4O7LCfUvkGTYDhsht4lSnJUHsFJIKQr+sVzL1kcQZsywKwmIEwhsrwHvbuikX+/xP5bA6wfov+PXFI+EAL1N/VCPMxPphUsRkta1KQl6mQD6fBM1hMvKTqcsHjo4Ad43B/ZlTIVthuJMdq3Fakb+danV0+Eqd/JyrmhwEykN4Cj+lmUiFz2WZE52L5QQE9iso2iSMrG+H4hSYtjl1UIiusMObEoaKm6Ql9bqeU8CtgVkmKLPoHa9SdYGZlcXAoitPKZBbOKBBxalXsm2v/XveU0OFTfAJm+n6LLlp+31KD4rhN9A2j/nq8w+ja0SNvLDSS2+du3bJROS1pIBEktglL7r5JOzipCI7hT1cWvztYtZE5R6qEyXsxmg/vcurbxdN7uZq3RIHY1dG1xuiDeaILVr4MjnYYaFEG5mC+wBkkqogEkYCmjR8XtCDJ7qB8xft8EqwY/mBCAtpTYBXKIoAKLNDsBeBAV/oL8mWy7XoJiPI7J/JL9Xqww3H48X+t87/u6NaT5Afdxc153ej//vYyf+iE0Hiia2kcqDqSPj8C1Heax1g+43V+3S20fPqowDozD8PQ7qdajKnKch1G51ZbeScSl//utbQjlUWRU6MHHm+Ig64cRtgnYNfYVj+t/URUjIc9EJ5Ggfcv9ZPBeN7tjI0JdikRvJRmbq6R3JDaSBMzKJdvvzYH/ayggQZMBmxa2a53qhIoulYVj9Ri2UMwGvF1pUw82F1Gjx3MvsLJF90AAK7JaH2SEySmd5AeZnvOueIyATBt5Mm1C5/fc90FfkMPE4Adr6G/ppHA8TGVOlUDCG1oeBVBZgax94Apz6wJSPzZiz2EAA/v4bDWLrD5R4YIkfgSVttAZj0H0b+zp1yG0BlZtAapwDdAA1BRFk+w6bsOy1HeUa8SwStXoBtw5AaXTR1WW7NwWqRZPlLAaQ93XAABAwfW/SGnEBX6O61mZWKMv5m5AMscD9kjLmgBrw9fevQMqzte8KcENfHhvKmU7MINpVnn5heH8lZMFJMlTCzGZDDBiR9q6g6vaLDqhnq34zsGtPS1EWV3vM1uwLZTz2HGuCkDkstMWJYfIc5h1oQlRN6TWiObcj6STpmJwxkRQM5LrSqIj+Kjg9PJcvRqJrfBurz6jNiN7tKvYLMb5qa5poNq+GjOhzPHvo6DWjOD3bSvHOcMaq8lOmP87K2PwL4S97/kesyL3e8xwgUWG/gLWmkpJQRh9yLrkAL2oa/ebdQ2punozn8tyN1AbSAB02ZkoITGMkR20RSNKXxGSJ8WFec/FFCPCJLI2coU115P1yqsxmUFXhoYruBxtolgqWIfdm+Fy1DTFLXhcqc+HU1wEpTn6A0m8xQtBZQrCvBe/S9jATwWj1bX1JqRGEJ3t6CPWJ/lp8no8pbZAGufMpWaKfefYnQpyAxc8CZ5WqMxKAzy7jE0jz92EA7MbfqBVGSiJU+G4tDC9v1OY5hVM/r22Ckx1yD/NxgwKEFMV7TSNjqdUs97MZJ9x448p3ASlr1vyQQQOmvEDTGjxM1oLrqiWaAu2vpIH6JdZ/WwcJMc438noGvcNerJ64iAZd0jOOZspwpd9ZWvws0Grw7xhlwbboPO5zzOsG1X9fN3NAMoBYkFZ9BcidYtv3Ssx/wsdfm06iI5Xt+TVU4XP4Cl1t+/wkyGfgr1Ph80vFE4njpRYfJGQLQv5HChBnbg5nogzckujTftxS1vMQh3d4EruWfCrGs2OOqB6ezYa8rWBXHpJCnjUMA0p9hUnU7tvP1H1BuFUC7miDywzR46HeRC3sKScgwpHloWNCkvs6VH3RssU4kkUWCd3eXigWqkDYTd+akdzlMR0Y8EaHeg6iAl7Ivo30flFB+pKxmlk0VT8Fl3qplcpQydpqEVllAJR1QHPvDBwdmda67GyrSs5u022e/F9FZhAQOB40S3KPH3XpU8j5BSU9m4dGIEIdNbCpYOuAJCukTo+BjqBR9QmOKJG6c9Ocl1+QuNScby7N//dDL4UqlkoNtxDX7qsuFWxeyb1ESd1l5AT3sFo9rKmu8wekywg6SJGjwY4yuqcW9En5Nyv5ByR4htmQuLWOPqVwFOWszeGCMTCYdywRFbCMikGl/+d0wOZhBl0moJ6Wo+jn7AosJhWJDiDQDu/69FHZUwm1kpP/5+8gKCIaFR2xiB/WlwIx/vVVHeY5At9ti0phL3Ck9q8lF/WLhSLP2W0TuwZ+ib1IyK5nuaANoqqO07Cef5ypWYQE9pI22XUBtZusE2fh9aQkNFYqUebinIPoHrrIarpbMxoZCXr79tVa3jSR8J7MPwAWWRfDL47YpLMQa00IlQrh7TN4oFFNbUaRKjBk/ZiBMmO0K91TN8jSx2mxrBRAqUQkMuaPwa3Q0jXcI/k4xxBxFLwBNwNwnWR62mg6HCe6kYMcmmcdkfLjSj+iSdWMJF80P64/pI08zsfqrkRlW3Y17/2WMk1wD/U2AIOA6ZevhiCFYGlkewkkBaxDzgcGp3hkGRSNpDzwXZHY0cAOqVUlwfTeadhIF56dJXY6Cx32cTl8Ku0RLwXQNQY+lriRGSVHWl9R7yw7dLC+82A+Fr88zb9ODlu3LYxcMiE3vZgelBmaqyke0pu4etFXaROBp1tLeEAYuBOdWyVWMSwnYShIPd83PxaSX4GXYFKDOWKlA+g++Q8Pg2ey/YdnoWd5R0UbqG7muUd63peGtF+UyMo6Xz+DksqZO7yy1HhlCrykBeel8KjvX6juAkYBns6ISADTVardCRBf+TRtNBlJbgvyKmUlPzw+IEKHvz5zEhE4MdzwZ6m4QqptG5diF2m/FUW47FYWr0VuvMEGyv9s5cER9V45mQphGuRBEdfy/l0AStiL/qrAs9F8cgPdXFNUuPqdUknxSRwY6iIvfjRSKmuTf1s1sr6pGrsdWgaIPLKtSUPw1bx5Uy7Tfj485cUyJ7gnLqgHpd0EZZ42Kb4pHeguQCQCluaUWwwl6b1i6dlD1t+haYsrBRqumhaJvwGknAj3stJGNuUbFjWc5x3lsER2LLSAQKiPa4U8RzXBPaO9J2wQV8ILf6A+kYuV1bFdbeqT+5/U8MS4Q7/VGXfZ9j+sBR0rJm8F6KyLymtx02QW/C+ngcUoWeeLFysk7i5eApmE17fOGJVQ8r0EZNwK+cxHabHOLcjcj0BKgUQNQfzkOSC+1blRyVprWeNpaKS2dFAlUAVwFiXW6hohlWFZpO9ClJnDCCD42J7EpnrQSVeLkyKza3QqMuvMRsUGIUgzz+mz5RKEJY/CcD3eimzoXjq9dcsaak39E31tlHlMUwTRzPJABIy1Mpq4jymncjBOX7c1mI4xbh1oq5YA4LbISApcOXcjYHAHc6UGITidQFduLqHzkzM69k27rPB1IN7uc0oo6qvSbvclSumtAnhmEPnSnrk49i/zaJXv7IGYb6G1ZSOuvDTdBNFF8pW4Gv4wB9iu0yvF3kPrv/0vOSse9O8z1GLtzPgJi2awHyLwFVfFBZMbLX1E/9lRdoO7TWy3ejnd2UACtCpJJehfIrGd884M4dJ8gkSB9kEYo7LIpSqWwlkLKjmVIPkM1wOvCo7zwlHlbcj3+Fuc1Muhj07qmYSifJGzxOMANlMTSwenm7Ib8O4DQ0En3OgImq5PwhhWwb2Kn8phbh9V+o+SEa5ZG8FmINbmjCIminR7ObNiqaY7xb8HPldj9ywBicEZXaWCYPO9SrMJkq2Ko1HnFWEGT8cNclYYfobqCc3fYUlZuCQw3KJM/U1t1xzoutGtjKQsHpxIxRJADY4C5rKRrI1G9esYT21nFA4eyZipSlcmeYB0TSK+cTSv6E9tjGviD9CHrS5NjeLQqahiPcwzpcmqdp25fiyHgEdHP0hhNfdn9e1a+EDWIWbvPiRy8wed6uHXo15ZX+WsX4GnDoUR0j+GUr/NMW+rUgdoNNNa4lVW9CW7sYnLu7kJvcdWXWXIX3UcXofWWO6iiANEiJPbrZlhiijq/voRTytEur3F+IsLs5X2PwUHy3qWhNzz7QceVGk9NBjWWS7RIhGOhiovB2Gw4TnY34vjFYtlu2UxdFbf5bvBV6SSgOmGO/xm9HQqmO11MHe+PXNl860vSL5e2AitSFkJoRK9QptlSdCZ4oeOgf5NoXp8gPr9KSOLuCDP9qBLa75s6o8RywSQtj/IleKInaxnCBSakTqcM3iq4aEiJVxQEtgujjB5NqVgq7Z5V1ZuRC6eu05xeJvaOfeA4KkIWlL5y6Vyy27DzyPwF0gKjTOJc3vaPEYUqKRf9vft4EVGrWu00/uyLwqeBNu4TLebqnlwX9oydNeXEE/Vtilg5iTWHxNCdgY2CSFR2cKumKWgxNMcex8chxkkoxNrpe/6V2/rFt2caDMzJ3zzxdyNiccxy4dmfIZv4l7HITm473MffrYzb34LseeRaGBl1VC4uCO038kUyl9wVzmqGV4T07YiaSHrBNTBz/vMWpCl6XkyHh3u+37/QfqR3cRjDzI+vI2Rvja+dwZInrhkDj0t34axFtv/pYGVZMVVVDPrFKbsv+JE7/+bC+JwG+98ZxXomE0gYstpmC+le1LHkacee5MXMDRPBNu7kJ77McBm3OfCwMYbOs9Iiju93J8ITK7EzV/TbeR/c2E3aw9CvNhmqiNRxC0nfiLFdeewVKtjBGcRqRzNyF6fREqrjYOgfPS1XrqrNkzevS3RkMAdpFy5jaCxXWUs7WeX0l8peNY3a3BmcJ5vP+oh1dIGvyFFTqaQix7Oyz6reLz0u4SgI6QTvqxEmUnq29VifmSl+fj9JrOtntTJKNmfVgnR4dra6LJMRqL+oZ31EW8VWMpBiPi61lNEonKkMvajj0bVJcCma/V74yHLRgC4tYu3kT33ghQn+FbYuQnReRSQWCW9wG4dt2v1g5bFOWPotUf/iSIN8BBIcUWeCrt4BS8/WO/72L9KeTuByaNacB4E5tJZQsRyCh+wAgwHIV8Lo2OsdGSiBylgmpnmARt7wzY3ywsKa61HOW5uSkc+aBwrhFB/I85VHPm4NPYaEyj7I+BS8W2eWE3NO3+R4ulYvQM88nQIdJTeLC73Iv4F4+CAbC2Dz4eUsQ7tFXpzpxjT4kh5TM+Gw//flQrDghd+f1gfwsH9wXk772ldFX6MdwEAo4988600AYDuZpck5fqv4hmvdMiUxgwOKm4vLOss8uNgYVdxGyGI49GVASL1ZO1LDt9/QENFd/QNosN9iaPdjtz+O7/agey/wfMDQCItiyT6mF6g4Q42bllaGGK8BIuPekOS3NBF2RZiJRcRJNXoHWIlY6m8KuESxDxvdeSCqBJ1mVTB6bh3oqk3qnN1U4JM9uwgFZfh9xifNrAXLhFM6gIrxFwYfNrrlvJa4NGBGqYbV1FJKoZN8hHZT5mPCpCQBJCIrsQ4v/f4rwbAAFWlYROq/VW7pfb8EZWmlWvDC3PbJ0bMLB+tWPojG9CkyzCK27mmDA72Vv8RMktuBwZdShoV5992FKf0pvly7kACfvbir4fmx0SIGYAwc5DBEVm1NRODOuOlze9872K4U8kL/MG1T8tGYm7iSFMjjuqpfPBB/7T0f+q1zTQOSEGRYHJJuPDTm8mL6dPxlMPeHCVeG0O5xiAQZxMDfTDOApVAwc9vfenhMsuQWxIkd86Nl271tO5nc9pKgzfH7ED0PKZeRzFkaPfNRT2mb40yY96nWGS6pHgAGsPjmdfAQXjyzABjPOK2pnnbLLh7Id6cZ95jpGscyShDWDGRQ9d2EPTq5N4PEQgYbgpcl85YReo/KKNJCkTQu9nFGw5oh9HMLleu0QmLLv6QQEmk7DKjC7pWcOrHOfMlmv0Wz3vZth1/X/7+PjKiWxwPROC4tmu2y2C073e5T4QivSJANbtbQKr3S8ny9nQnXIjdUkC5VcfpShQ8MIdFXzMih+j9xcYFqHiCaCpN2M15a9qP+US3NiF166yrZrT1IUQS0xwrmDmvU/TPLBuOCXhGtYiRySBvk60FdR6kMfJ0aSyFxnKJjOrP6vjkUcJ4Tm9vEeifBQA4KpNVsVMpj8qGNu7mTE9Z4TCbXxnBwY4WMA3YZqKvVn1qxZ+vt1Q+9/xPox5v3bSKSI+9aQdR7kAurj8xqClsxaOyareq7+Gi657AMd19V6Y8jVKPZSISmKkIgDqmVn0IbV5KVL4NyMHt46at5ekCCeRFkBmIwVDMwl1+wYj+tBS7qM1/sEFM6oU1Nk1hPec0D/nZVeQGYkCw5cDGayOcNNTsHUx+y8IpxyKyebFx2Tuy2lP95ZAOr1tHb5oD0/Y6sSBg6e1hQp7hipc9v0zyXm1N6ePQlnNw4NjTO/M7KjAtFIWVPUCeQoZDNnCRPUwZ/ewr1sfUVvkY376izGvqvOH9XMI7mK4BtZhwv+jzd7Iq7JlZuwTOdxR5QO+de8QNquBoafOzfwA5rub6O7nsuRxTVTcPpeoehK1FNB4/m2veIEA8LcmRfNG8NCNKPNX8iVjQAEhkgSmgUn3SpWaGbpqRYbF8pO2v6dqkbKXz8F4knQF5Dc8apSHDGg61v7Kp2Wx1W9sHeXwZmpUXSRBMxC/oOVpzry/UUvuIgOevualc/0MUsEjr6zXpKhQ5hTbu9CzWWR963kcH9dPC3gU7IfFGNrDYkjtkBzkuKeWQZXC1J815e/XRL2KjqA6P4WQWTfli7k90FQSVI/NuaLLojyR6Nywjwtyoy9GwqYX+06z5+6zS+o/cFnQ9/OK97xVCyWB4uuReoKcVyDk5d4yMm++XpEFSpmpU0o8BpXfQ4KCDI9oFSrilN0xeA93K6+yo69uMLyFaMAmU6qC+d9If6k2+oZEPpXjJbw0QlYmq8q7MoqGYydZUpSZvv5vgt02Tc5ROQ3j19VlAfB39kp9QndC0tH+wZa0mDnLF0YGas1JjhxEGFLQ5AJikmEHgHON+SkoMpx3CY1jBoC5GErv1vvMR3I2T0x/qC6E7vHpIZq5ZUi2ejlrJ3xpIpZMD8+FZhY+mMcX4PfL0Y0bejgDuzQNARDAHCiH9xiVfwaOx59YsFcifwlD1VXbGKv/4TkOrXG00Tnv3lU3//b7lC+xurYn96OZ2nJIBkL+E44U3OIwJOPZYEEQ6YejmqkxYje/pxeJRH/qmNpp6pUAADVhE6Za2Rz8cZ1LkStpMfEhjIX52bgRM9RRNkcaQ+9SxpB+JiN6uXOtkwXdIdY0oxclLv/GpNoOWtsofN6e6R8+mWUy6LZC+qlQChPWQZLd/fpvKyxpJvEo+E5d75ytOsUsItCp3WfOUOcubpL3OvY7V9veAfSkBRLbxu6i9VawSrHIHmJdQzyVtwPVuaqC9mKTFoSoWg+m2LNcp/IICrMGCkR4WNSJds+Md3k2e/k5XBaM37ZQDFAr6zmfM6HDwP+LWyvFthfX6M6xFX+R089hnKkjqK5mhI+sZfWwrrFflcJampPc50wdIDA9Gmv+vtFWuJqu5FATgNLvQu3SyuB1R+yQimNNUdNx+HbBrG44VAzeI/o602txXeKXlVOYARR1obFuklkQYCs2VBiBreaO+xB8mdksgepAoJcr/YGNtWgYhTt+1yp3RJyPT4GNAanlea9k7zMSBl5SoCPcWx0aPFll4UC+iEK/RIiBaNO5BZWDdItLAhCPEJGOlDZuul7oonK9eZTJu+hdzsf2bWoW2L6mPs6ge2NI0vag6rtugaBBCTKspP9wRI2aROLfTCyUebWPmgr21rpTMdyth7xtLD7g2i7VBGcMEFiY+rPRm8RZgXtGOTjd4cal12uQbVfT7DgVNBZbY7+x5/izc4s82rU6pniqYasBRgw+2yjdQe7OguLTBNO5M+zVdYO1WStkDticdw6p1dZwEXeacITc8JMFuwTuxtr4Avza24/bbd0dsXMpU1lvq/yXgffmUPPgDuXxPDYHSXZFs43KNQrnWReNGMoTLk1FJCkiQSEdJxLm7hxsRP47HhoOFI/XTPccgWOOxL5qbmBupd169KkuJzYT4EHmHDxGPPQDduHc5r14mh5w8N/5WSsZMgRL51kw8+PhlcGSHMd4q2/npGecvaPhcR5es74PS0MpzjdKj8U/OfXAG4Clj6uPQR8l8M8ztwL8Rq8AX+RTW3+R3v0vZgnX8UOiSaICsZ69AS8qY7yWkW0k2xhu46bj7iLVqHH0cRCoNQklOhNf9LOeeFhxC64sWSiwe5w/1t2nf6WwOw49L39TFak60cQy3DUNER7sgB0jk8ElR5nM73Buy+K+9kp/t6TUTsJocFCc5q1YbTRf/1ZLFYUidjWW23u2KoWussAoOBfuWzDGbVdxQVTaXEk/rkzTjD8lBM8IQpdAHhPh83pC9sxvvp8aniM2sAHHs8gBfV7hoD77AHUmmPLnYNo1RZaI5eVlfb2XdhQJEtUbl43huzBs8RDa2pa76u+aUGbPI8vRGbikLReQNpj/ilDtUUxIT4inQXTVokkKhPs3N2GxAQpsyikVWTDb4faLHbLkb6dc4kA/WoqOgFuZb3WFy8T07hXbDRpH67xJfm/Xo0IFIXNHRRv2qRMnOd8yYIqskTtTLRbpn5cTkKgltt5aN5aOV4zvfbvSfVOt0d1yfGdwm3RYXlc/mZqVipPdAt+JSmsZBP9pZt1lJZKbmMY1jd7R4KBG4nJUwtbDh4H5H+2wnOPOxIClZB+rKQxiL0oi42EAPV3GNuoIjCpPvn2khsBNZY6H4xoBb8/AdvlTXYlTJh+mi+jb7hM4gwVvkN+dx4pj9hIi8Tx/yHO1u84ID3W1oj8Z0uBkn7wG1ivUZrJZBgGvg//YJMh3ATR/f58g74QDx3E2cysliEGSxJu0CYr0veQMbNrvhNy+igK6N04XFBfsOE7mPTw8qd6d6We3Dw8hw56I6pbgPJ77sR58BcJwKSjGmYfLRf0qRr9EgNVJVw4YyLmzEZQP+lkB8tsYMyKGeCcj9qnKzN4G7tf/VlHk0PEZdgxqUVRlCr//j5Hx17Fx44MxEPgVxrKN0VlAqdJ1g3AQNQtqElMuVIshYRnvjvNQYJdXqwMF3Ic7tCLvRVt22NEzWYiDLGxLKupRO+LnZnBDNAZQWND+tDblOGpxw32EezpgK7BRq6oHkdyyVKK7oYAp70kNyHNlhE0ccqxWmVjdHmSsM5JzxXM6QwVqcbCu+Mh4DtXX/oT/6BHYYmKprSmPt+qE8mB2DEynOCujMYFDUzTB/UZ65Tb/7AimEdzSZfpzo07zslJxukTSyjp0y5aiIgRydjm3uuVbwnOW3j9+9DVhlMg2swN2J2ImD3+mChfvGhH2ImEv7+QkCWCnsm+3VuLV/8jUD8G4Hbpyaf/BSZNTZP0aLeM5tlUmPRBA7Ije4Xo+q9FSDm/M73TpbJP7sPlqm26392YjdXVE9DdQMxIfWLCmJYaJX8+oiTK0HmtnC4sDmPg8HLl1umgcZhkltcjOLndU7dTL71lXxkjUBsiltzJsO1qSjxEQFZLg05NGwKd3AO8AtOLm5sG+BLETOZNYiBvQ2NSeJgyLppxkJ1mQrxtVDnV40Ug95Kd5CYxaH3zZmcz7K7FM6kr1WDhL/nJ7egjaWL1RNfTfAKIfWTq/43KcFdnXVzM3gY/mH+Lqr0ORcMZhRgpVENzOnaC9CnLAKvyM1ey91qb0aEwf2JN0fvFnid3CXrcOJFte6Tx/qT//v9QPu7q+VUIVUr0nohNdMOmDBX2hR962LFaCGbEp9z4wbNoBy4LQFU4a0t++sx/RS8X5gnRhOwrBIYa2sumb4P11ROa52bPriQhtWYnkqmz7ROjHWkX39fYxqi7HCm2wChUek1OKBim1ZFM1uWCMF2Zh2vhaORuU416yy3D1aKYBRnbVNIKo6gKZuw8LhBBZsQ+AtEbneThsq5bXnoufFSG6bNn0d01Z8+sET5MAZZ2rrX7wcasA444P1slgvwpIJ9qWKkcwXE1COwyhuovpYEfTPZ1C+EQSrYQRmCY4R6phEO8j0FyDQ9PS+UXKGkCP9D+jQAuPQY0h9TtyipNPw/ZBh6JuWOfj6PoBVb21Nb+1xZqAJr39WdywcJ87HO7xN8A1xO+aNPO3IYert5EhoSimYxAb2wmFVpKcXlwghoxRUT5TG8V2nA5ialBuTL0TPMcIwCDLziNGElsC8LF+b9vensw8MJfHuLe8z5tSSky1nrvw3zKb1my7XIiplR9PU9rk/K3zkk5/Rm3t/O1UmGsCOTxaLttPqpO0r4HlUwzvuGJlIlYLoo4R0UvXcgKOI1D7dk0oSItqclHQL5dbTUDqRil4bEGuJA0M3donXbs9FvwX+j7lrUPALOYsoCrH+UWq4j1d1cqWf9wyfEBLBXBn3ViTfUmWZguVMsJFKP8BeLdsXfn0lfrgeqfouMn6PC0p5rbBQ8NZrg0k4EW1IMvYOdjK3FvdujPve7nzqin/AJdtuJOYVR7uDIBqod3VwaaIDabWLszgFn16kAz/HC7cZDlf71yVsabPINkVV69vpKCDWQLHZBa/ptBp8UFMdWMRGT4k9K246PNdrOoeMvOzq/O/W+sHZV08m0gpEBoI8IIEFLZ5N/NNWsmDlg6cv23FMPum2KKutNLFOcqLvUBCFMRXFch9CfueaXMEg7Lk6p33bNq2hRjAQwGNQhQWhd/C7IVRGmImBUiKSDZzYryaxVlUd+mNWWL1+JqHozN+YRBu9VBRGSnBD0PJU0pa82kdPWLYqQp0fTO1R+DAmhpH+mikIZd6nk4oZVm9kkKvQyjzFsLPWgW27VT0VmX3KS4fd9tbiT3uHmG4t1Q7DrrpRsFb51ivvTNPGXRjb5mWGrFcaB9Yxup3vBvYwt+eTTj5Exr2pFNGRD3Dqs3dbr0DgKpDuOz0ZkdWz5CGHWwgawIyV9uyrkLVoPmdrE1ndHp2qvIM+ARnKzDrvcrKdAbcByTOKgAFGs7vOx6glvQAtll58jEdk4F7KxthQf9HuUSQ9Avcmz1rgxq63Sx5ESO0HLaI10nd5RI3PY2QXGXSxzAllr0KIcVRD6K3JDoIakxa+pzjV2KZ1k7g8Y8CadK0udLGeiS0m4o0ustq4hawo0Y41PsPiK5r+y6d3U1QGhfB3PgUVcLJWv469J/MT7cEZhs5egFZ1kbtdq/z2gZG+E+07wJ+aM3GuyQLwtmj4WsSkErkF2cDlKA5s+GlEsh9O4FU5fnfP+02B7/2501c6kKASvFaKk2S1RvnHqtSm2K1mRy5pGrm9u3krRPP8mKeIYSo56RfiKSmts9ivB2IFnLv5ePpOAmIQYFfYhgU+cA+QlL3kpER+AsO91PQjquxK4VOv/tIOkM/eOLzLDw3dwVECPmjOyfmaZsZuuY/d1b3YPsyxS+gojCzHaVj+wqVitH3kCw8dq7yD/4cqC031rUv2hQte1WjaEbGmV4Z3PyYmALLJ/pEQCaNOfoEr87tqncecxs5HHQutxLTV5tZJas9bDicp5QdcRKgr7Gy23AK2r/Iips1iaeusXnJzysgKhFy9YNrAAlNSKXwMJl7YhJ/6htWaGkzHVxb1z/0kWABTKhervwZ9F/wfBpGLvH8i1OvKMHiSU0kq+mLyKY8LFrplA9+TfIuGvkwzr5IAV6nR73ALc8CJLPixMzrYeKcJUEGYQk+oXrpMqAKnWqS9I/EfqsK6p4xfTyJmaD6KxMCgYC6lX3AX4HUkBqEMl8qE3JuNyrvJHxVZTHtKVJ8no8RQ4+5FfCl2f+lgIKoAzlKqslMLgO8P8Qb+0bZrp6IKfg6F3RZlKlrlPmez9uZyyfTLgHizUCa3O0Vwa/RwT6QGUJjQB3cy8xKWo1HTEHCItZejzsmGuOB1hD01w/QmVtTIyAARtvG5Fxn7AyvSU2zu9L+7PsIlN/9I8P5CwqK3JIKrxZiEym5Kn4ohOsN8bwswsCQFEks+Nri4zSuKVdf+vQuGvNz+98MGt/TafnWyvf+NEjKOdclUBSEvMsnbb91J0LqcPOiAjLt3f/fsIygm3ZEilFGj4Ge8j7tzewX7qrUukSEIG+NcJucPBzf8jGxXBC4nqA41iC+GkQcd0uVH1zhSlw73QuRvPjS9jOtDcUlesxkazkvfT4P+No/+Yzqw+enSxiy0l1W2iKeapSBonkVyGnGrbOms0+QgB7Vllw9DkxBx67bHBPXFFtjZcnepPJuYCPB3wIcRwrCCxllakq0CPJt+y+3/gNGB+vxIYQFf0hHy2rDFyVA1QGSfjZMMlz1EqdodFWUtjysZcQdq/juC1zzcLKhMb/fyVspFFKL/yCdzMZgPU97psKw1f9g2P7o/KMQ5w6hdICBkzun7sjqKixojhTSjM97Eh+So/6vUHQNkZXP/TSJPViq/iRvUMovXsuwHewwD9ZTs5qpSloXFG3A/BXC+CL+aJLC26OQzfnKvqHWTFukDPhpQZ8n/zVsM7CS+lw2C6U6CBByHPfQxR4jUwHJZhZcgxMSgTojuZ8tgj4JPm9TgKVTQv41Dqb/jV+0hHE75jEIewE2oVbNg2xLNeUzLiE3LNldU+mQC3GJiBCWHLHqfwSxGDdfaxRPnHYjOt725scucN7cg2Oyi4y0/dXjjo0Epvs95Q1HMS+XzuU35maEnbYsIdNXNvtL8RP3XqtRnwxmV4JDREHX547GZpV7Jldfpy8r4FvmQfjxmUPnhREV5cv2JJlnL1pgCoLfNvoYmJHziXBXBREzRIiTzskMshftDlN1I/0VFHdEtSlXXM4uRrfP7oQTh3WF9aSx7D3msMsJj983BruOWyEMEz42jTSwIUvrObY60Wzyt4WbEJ/ieXv5+qnXkZWdUUrmXXNsDOKMdS25lZN6rNBO8b4tp3CFOOsKNA4PR1OiskwDtqCbKYsRUYgDOU90tc/Qff/1Rq8If33jybn/c1o1VYe3ygWqEsC3HpzNyxScDTvoqJHaMkOkT4y6ChwEVn1OwjFu8PEqvJ4gTHjUJShUxpf8HKaZDguBCe/uSlL6KTwQYZUcmmoTpfDUsfhTHr40e9PF3k+CHZnAO5nmvuSdt+gJ7ivDlREFeOWoaMxZ1Dv9gNcyP5gJdRBuh3SjfNzyigLyZDqPgJTQHIzYyRtnL6sEdYCd0qTSZ0UYaJNDNxApHtfPeI1ReuWg2rlrRRGMubfNiRxCLriynTEeBCS8SshY0QXPh64QyET/JG8E40FZmryrv8drIcvlloJ764XFHnPZ1m4m2GnhFVJKPEqQWhk7wcSb3DlW+KitAIfccKH2hykRSk45l4OsdLDb61KekFyXYPvPqMniwQAX3qDe1vtY7XMnATEptEosAf9k374VQoG+Fa7Y3dHAPpJiACLYIttDm3n1Hh/pfwP0hqEv5SCNunkbmLl8H/LyD8BjnPmQ4C8vSRApvVW67gdSUoQW/F6Ik0HL9z5ALqkqDluUqocwHyHE78hWY9XiC1zLTd+uNFrr+nJm5SD6CzCwbiJUiMIY567B76j3iB5aG3kYJW1iOQJmnto684ad17yTwSclNUKMmw8r3S9BChJG4Zzpf95lhDrQwCwpEQRKlZmpxcSINdjOmOw78PeMSuxDM+7IW8VfBrMe/GaR/oBRgOxhiHGkdYhCKeGy3P5AjMGXANB84yLxHZFW25JKgWl7XvQP47qQZiCW945VuAlEy+aZIObUUffkCWwZq9fGggzVwfpL6+q7bar29JxVQavTGQcjWHuKXxh664WVAMan2Tnak+Z13iqvRmxmIAwrK4kb5iN0x4Gh9Kt52y871KA89mSg4VMhmZ+gwknzZGwaohiFy70JeeIaEXojSeWq8D5S/2l70X9MXxS+htuPPLJ6/ucjRG2bfpn8yNG5M7ySDn7xO6lZwtkMYYIveW8rEyxwn/zrhf+EBVQn9OogVvzoZ2SK6561576jNStxisC+yjCuYMK60tvmhe2jSV/LNEr54UgGUxSJXoWV+WHHgY5xrNvQTFFKkiJFtk2bPTAmOT8IcZNHGPZeXuGSfDJOwzDPrDam/U4qxyHVf/aPpJTFgoDdkZiIC3K65iGZZI/ltUEX1p4jODMo+WFZK7XbNKJ3b/qQz09dEOl2TGUQ0q0388l8pehmZcl/Vu20AzrtCtBAHzcWT69ux5NzjeLFIoy5pNYerv0tzNZcbqBTGebsz3MjvWVg2mhhu28YbXDDHJL0RIcqlHCWWL1y5dhKTrBXNfcenwBe9apwzF6j8FtPhcVg4hgDjQIoPQuvDzMMjqrdrq+9Go9iAcGIHlO/BiKISH1OvsDKuVLDCUbeGTo7S2XamY9lr9gDyu76Q0D/lP2TMNHdXILMuxGatSGsoqtePi/IanXF0EfVr8BeCrt2c8goLtSk81sTG2T3JRTjyyMAEsCnh39IIDCKGO66be4K6PtUgyt7VxEe5cLRbMsLz+1fy1SZZB76hiei+nArbBW7ZroKNjAS0i1Zz4nwzR+VaRyqITV5AnzwDDM74XscccgQelFXY0oV0+6Q0ZD5XxFDag7wTqmxK/6EZOn9fzx6XZKZJBnpJNynPelf8fKbsAtpShwuetSLBK6CuCtHzjRPkpTObXYHleRjysJT4ZfsV/HCQgvWZnFx220zGYUanbzf0J7EhJiGvD0+yvhDvrNrz2UIU6GVVNfm/izpcHwVHa/1Djd/0qH6iaai0znZFz9xmQCbgbLVcBmEmp09uMo5WzORqsei0PWV1NVOFNyu/IQ0Rwi06+p1DWafRx4xKpzQMdMjJUKQlFNj03qANYc0hbgcBwKRTrpyDWW+E4d+eomAujhKY5Qyycmcrj8OK3+zfUen80UaFQ7R3tFxZ4vLI366eOnVIsU3pcEDNo8UrQZsKRvZT43SRTqnfap9Bm2qMMIHgCuKNdo/6jXc/AYkJ1/J6bHero0duO//NTWvfGsjMiE7x7jmYN0E6FzxdahTLnmNLHnBDnnYYs5hMIf14485pIqDhJ4CCrlf2ggRj9q8UV/GblCtj5AWaXuZ2IHsK0ZgPBbNNpMqSvD3aBncCqzsFj2KXf68K4IycwHWS+8gImpfQ9CUoFLwV3lC0CDKyO/lDi25tdcO4zTJvE0S0Bc8aoZ5Fm8bn5fLH4vRrrc2S5OIgHYAeDp2xcjMwaEXZVBAkWApfPANarHPVs/0IfGH68gz1l8r8XD588/0IHCv04tdzUxuPcAATHyTcWD0iZtnRTYjmKIxo4lEyMjzCifAe7ro3EuCULuw8oLYIqhUyBxjqPO25yZO1vIEDWdc0Ls31EkFowqG0gRMp6W2WSQfMI42DnCBBJ1s4XpBhUt+YpRynzRkqgyecvpxj3mFE3j+q+mzIW609R6qENTicQ4bhTd6p6lrn3u8nGdgE6Kfm6cO4qHs7GTb/KXeoA+HSZvY1aEpHPC4Us/tJoHvIoQ+wkOm+I7P3rYOcSgq5Phohe1yd0LXSNcY2ri3Lngecc9+F5oKQUWwam4VxG2CqP7gCEUE41n6b5ySUB3DziVJi6owEuGCAix+k4SKmuZ4xJhtFJbf6Ar8eBHzx6mfCWCdsAulvK8OqI3A6T53I/n6iBubQXiMHBU5WwWCQki4VLjHBvElq4PXmTG3z8dFdkXELyubFZ0JBa6qkI5O2W2vVENvNUSBEclXlZBDicyJpzQ56rURTkFs8GcWjhb8c2SfETRo/ddOoORJuAwekXi1/DVsgkaszj48ggaud+6kCT5kAiDWW/EXsBlvEv1/LiXMUiQLDTaai113wrMx0OA/aymWMCw9xl1x4SY8SP+6blQZuIrK1nhgBWyPM7Td3el/Cr5xfCJ0SOR9+JpZsegz3Iu7xZKm+Z9MqNo7TjtqDC0/9nmVYbVP+iMn0h1FBUSnkiF9buVrotljqD9dQ790JW5ltg4z7zJhpd4cmquA763S8eIkyx+VRNSH2fPby/H8fGFYiMj5xse6lXBdRndEehsUH5lpdB5LV3jM29I0DkeR/GCjkxSMjm/ZvgUE1tbjv7C+pDyIIgtuBWkeHoRBQ8Psd/rgj1RUD0ejrAAYBswaS2TG3DU0QeL0pUn6Uw8WuE37kIzXs1v/0VSk+3Vry398slXxanBNnMrcKizTHCtZ+Gg9AfcUwKSK/FtDB/i7kYAr7MD6sBTm1WDzvcZgsBuVos3yy2w0sSbk/ZE5QomsyBs8pPNpHhREd3E6ysqJd/sSzQ2jaJqSuQdPIo41RkIIs1/dBulM1O5dRwATJlA741P/AlYYoaMQTJgyBp3ojMQTJfh/1ZzjMXrJTC5dtSEPsQYj+CfQ07OOMD/TxLsJLzhoEkkrMkAkGONGEkwyGNzlF+wpmKNChV7CvPnTjIdfMAAAioxDpBzv8gyUHFvRxzbdIbCtVIWXAF/qjc1DuiaG6Df9kEcSbGTzgQW1GPo3PHVAogBgi7Ozi3bKRMj+JsdQ53fX8eJMDTYEv8Vuy/OAmV6HixFGsHxkpSCbLHrAyxsuvezYi1GcWCsIl0GYnoAAAFJnri4oykGHb6cpF1SALYopmdnBy+HNclrEsYXIyjcNcCGxbZze9AY9Le7hqO6QJNdIdWIHLdm1Pas0tqUAQNBp4uaNzdr+tPRQn6CzYwLP6i2wC+MUPYCdKNxQdk4HBgB+IgtILG216+PpUiklxauBR3NGZ4037u38DnJHMKagIw1oiVs21b86NS0QfeGJ/w6ws9lUc21yQEcBJ4DI7a3ykbZiJfIZZs2HOY0CajU+3KvWyudMlR6c8eo2wA8ELIf+UNfJ8dm1EEOHVTssp8WMLEYyonmdPoEH1BxkzhzWgb1O1b2kWoVyYyDESXL0xWeipCy6SAkGC/Aw5pNgrA7iE1q38Coy7bWuqmbZ+lQfBQhFF0UfmjnKEx2E1ds6umODg11KOjAictImt7kTCG6q0A5wKj2abiSd/fSatkQwRPwYmyYVofY4bN+SLjhabodwJfcK9VKpDfeY5CSyTB528QujzKHt48qjtUAKpQWQJcT9ZfgR/FBNcTjRDXi0Bz5voJFlSnnwTQm5GDUQTKrT7o7xaX2TRYetmiULYvxUUXVFB3QTaMhOX2Qi6YMgJ8lgzdN/19WdCIzeS42MdiTuIgj8npUpCiOA1LKpjAFFD4pJ7kD/97Xdto/NgRE5KzBPizCLjZVcfe0Q9Ipm+qpKTU7Xhnj7ReH/z6hOY4t2ZXPOb7bEiN3gwtVVmC2aGGQHz3Etbcy5Gfia2OqanBLluC8sqsDmwRghJAXETBzlqQF0oiAmFlcBz32Kc9+AWKZUvp6EMIfkpLkhqd3s5pCDr/2b3rhF1DVEIdV+MWd7DA5BePC0r8ufAiyEGnAh+WjescgTJjNAScylvkwQfPaktmqZRWYkx/drUQvqvvqiIvdCS+oSlvApsIlOyeb78BHu9fHcxOL5seOoJY97hLlKt7N5p4S9Xf66Bbl1nuQj9qf1tLjOVm+z0Q660uwO46oBPW5KAyeebk6XXUA7SkWPISDNuWMfkXBtrHXWMOFTAbMSiqoRG/gLdIbocMdnWvyhvUF8Q082KEVJCevaNyr7X1uO4B6zCyGSCm10X8mtYe0ng4BtTkH99Lsk4wosbPbvQrD7cx7JssDngyuhFxqc01+2XHZU1ckkAqCkPwdLmGQsDIL7COKnaC1rU8UaenoP0LYFNYfpGx3I2llmFcFqroQp7N5S9roZ/S0tgdyNIUAaWgxR9pb4lZQna6bUVtaZXPWCCYfZq7PNgslUxENlFd8BhpuPj2wk0Mf/LumIGzCn7XvYgmmn4FoQ2K62tmDW/ioM+PZbBFPFHQgysX3U70QP+fu2hnJfFoGiFHcZtsUCkOWIVAi/8E+kuTzNnOrSXVqXsaIszUW05lNYXnbukLobEpcTgGK4ySJv1Tp/MKF9nTlaBdIwgfGIGh8PW4nC1fRmEmTIwT4BJ7C3oPi1XdNTNvUb3r1CVL8bjJChp2kRIz/1e5PCJo2JTWc1xkhharHVQPYsQgO+FQ3ZwcpgpwRWC6QsMB0n0goOA4AfP1yb6psWUTdBcFGE9htT83CWNRo3wozjNTW3Yg6mR00+ZuWUv8C3QL3AvhnraJNxsTpZO651EAGQ5ukMnuCXHQ3W1aL4mNzs8ktFxUOYnC0sDdt8Nx0UGSPaAvxDXGvI3/kkAAA==);background-size:cover;background-position:center right;"></div>
-          </div>
+    <article class="sw-card">
+      <svg class="card-bp" viewBox="0 0 380 480" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><circle class="sd bp-rot" cx="290" cy="70" r="54"/><circle class="s" cx="290" cy="70" r="38"/><path class="s" d="M290 10 v10 M290 120 v10 M230 70 h10 M340 70 h10"/><text class="st" x="246" y="148">R 54</text><path class="sd" d="M20 400 H360 M20 430 H360"/><path class="s" d="M40 395 v10 M120 395 v10 M200 395 v10 M280 395 v10"/><text class="st" x="296" y="452">FIG. 03</text><path class="sg bp-extra" d="M20 20 h18 M20 20 v18 M360 460 h-18 M360 460 v-18"/></svg>
+      <div class="sw-body">
+        <span class="case-tag tag-blue">Aetna &middot; Care navigation &middot; 0&rarr;1</span>
+        <h3 class="case-title">Access Plus</h3>
+        <p class="case-summary">Members of a legacy employee assistance program waited weeks to connect with behavioral health care. I led the build of a care navigation and scheduling platform that gave them a clearer path to an appointment.</p>
+        <div class="case-metrics">
+          <div class="case-metric"><div class="case-metric-num">&lt;48hr</div><div class="case-metric-label">time to care (was weeks)</div></div>
+          <div class="case-metric"><div class="case-metric-num">NPS+</div><div class="case-metric-label">double-digit lift, 6 months</div></div>
+          <div class="case-metric"><div class="case-metric-num">8%</div><div class="case-metric-label">fewer unused authorizations</div></div>
         </div>
+        <ul class="case-highlights">
+          <li>Led discovery across clinical, operations and account stakeholders to find the highest-leverage fix</li>
+          <li>Launched engagement workflows with 1,000+ automated monthly touchpoints</li>
+          <li>Delivered inside a HIPAA-regulated, enterprise-reporting environment</li>
+        </ul>
       </div>
-      <div class="card-body">
-      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;gap:8px;">
-        <span style="font-size:10px;color:var(--rose2);letter-spacing:.08em;text-transform:uppercase;">Access to belonging</span>
-        <span style="display:inline-flex;align-items:center;gap:5px;font-size:10px;color:var(--gold2);letter-spacing:.05em;white-space:nowrap;"><span style="width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 8px var(--gold);"></span>Pilot Design</span>
-      </div>
-      <div class="case-title" style="font-size:22px;margin-bottom:8px;">Double Cup Coffee Co.</div>
-      <p style="font-size:13px;color:var(--tx2);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--rose2);font-weight:500;">Belonging deserves infrastructure.</strong> Healthcare can identify loneliness, but it lacks a scalable way to help people build meaningful connection.</p>
-      <p style="font-size:13px;color:var(--tx2);line-height:1.65;margin-bottom:14px;">A community answer to isolation and loneliness: <em>buy two cups, offer one</em>. Neighborhood Connector shops, an open member Club, and trained baristas turn a familiar ritual into a repeatable invitation. Privacy by design means it measures participation, never relationships. Coffee creates the setting. Connection is the product.</p>
-      <div class="dc-stack">
-        <div class="dc-stack-label">The solution</div>
-        <a href="https://doublecupcoffeeco.com/" target="_blank" class="dc-item">
-          <div class="dc-item-head">
-            <svg class="dc-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 L13.7 9.6 L20.5 12 L13.7 14.4 L12 21 L10.3 14.4 L3.5 12 L10.3 9.6 Z"/></svg>
-            <span class="dc-title">Double Cup Concept<span class="arw">&nearr;</span></span>
-          </div>
-          <div class="dc-desc">The ritual, the Connector shops, and the community model, built for people who are isolated.</div>
-        </a>
-        <a href="https://doublecupcoffeeco.com/#evidence" target="_blank" class="dc-item">
-          <div class="dc-item-head">
-            <svg class="dc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6 h16 M4 12 h10 M4 18 h13"/></svg>
-            <span class="dc-title">The evidence<span class="arw">&nearr;</span></span>
-          </div>
-          <div class="dc-desc">Five decades of research on why connection protects mental health and recovery.</div>
-        </a>
-      </div>
-      <div class="pill-row">
-        <span class="htag muted">Behavioral health</span><span class="htag muted">Service design</span><span class="htag muted">Privacy by design</span>
-      </div>
-      </div>
-    </div>
+    </article>
 
-
-    <!-- Double Cup — Intelligence Layer (health-tech product: Population Fit + Impact OS) -->
-    <div class="case-card build-card dc-ai-card" onclick="if(event.target.closest('a'))return;window.open('https://doublecupcoffeeco.com/population-fit.html','_blank');">
-      <svg class="card-bp" viewBox="0 0 340 460" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
-        <path class="s" d="M20 40 h60 v34 h-60 z M100 40 h60 v34 h-60 z M180 40 h60 v34 h-60 z M260 40 h60 v34 h-60 z"/>
-        <path class="sd" d="M80 57 h20 M160 57 h20 M240 57 h20"/><text class="st" x="20" y="32">PACKET → SEAM → GATE</text>
-        <circle class="sd bp-rot" cx="250" cy="200" r="52"/><path class="s" d="M250 148 v104 M198 200 h104"/><circle class="sg" cx="276" cy="178" r="6"/><text class="st" x="222" y="270">NEED × FEAS</text>
-        <path class="s" d="M24 330 h140 M24 350 h110 M24 370 h128 M24 390 h84"/><text class="st" x="24" y="318">EVAL · 20</text>
-        <path class="sg bp-extra" d="M200 420 l14 14 l30 -34"/><path class="s" d="M24 440 H316"/>
-      </svg>
-      <div class="mock"><div class="mock-bar"><span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-url">doublecupcoffeeco.com/population-fit</span></div>
-<div class="snap" style="height:66cqw;background:#0F2136;padding:2.4cqw;display:grid;grid-template-columns:1.08fr 1fr;grid-template-rows:33cqw 1fr;gap:1.6cqw;">
-          <div style="background:#1A3350;border:0.5px solid #2C4A6E;border-radius:1.6cqw;border-left:.6cqw solid #D9A566;padding:2.2cqw 2.8cqw;overflow:hidden;min-height:0;">
-            <div style="display:flex;align-items:center;gap:1.4cqw;"><span style="font-size:1.25cqw;letter-spacing:.16em;color:#8AA0AF;border:0.5px solid #365F87;border-radius:.8cqw;padding:.6cqw 1.2cqw;">✳ SAMPLE OUTPUT</span><span style="font-size:1.25cqw;letter-spacing:.16em;color:#D9A566;font-weight:700;">ILLUSTRATIVE</span></div>
-            <div style="display:flex;align-items:baseline;justify-content:space-between;margin:1.8cqw 0 .4cqw;"><span style="font-size:3.3cqw;font-weight:800;color:#D9A566;letter-spacing:-.01em;">Pilot candidate</span><span style="font-size:5cqw;font-weight:800;color:#F3EEE6;line-height:1;">61<span style="font-size:1.8cqw;color:#8AA0AF;font-weight:500;">/100</span></span></div>
-            <div style="display:flex;align-items:center;gap:2cqw;margin-top:1.35cqw;"><span style="width:12cqw;font-size:1.65cqw;color:#C9D3DC;">Unmet need</span><span style="flex:1;height:.9cqw;border-radius:1cqw;background:#0F2136;position:relative;overflow:hidden;"><i style="position:absolute;left:0;top:0;bottom:0;width:71%;border-radius:1cqw;background:linear-gradient(90deg,#96552F,#C58A5E);"></i></span></div><div style="display:flex;align-items:center;gap:2cqw;margin-top:1.35cqw;"><span style="width:12cqw;font-size:1.65cqw;color:#C9D3DC;">Access friction</span><span style="flex:1;height:.9cqw;border-radius:1cqw;background:#0F2136;position:relative;overflow:hidden;"><i style="position:absolute;left:0;top:0;bottom:0;width:58%;border-radius:1cqw;background:linear-gradient(90deg,#96552F,#C58A5E);"></i></span></div><div style="display:flex;align-items:center;gap:2cqw;margin-top:1.35cqw;"><span style="width:12cqw;font-size:1.65cqw;color:#C9D3DC;">Nav friction</span><span style="flex:1;height:.9cqw;border-radius:1cqw;background:#0F2136;position:relative;overflow:hidden;"><i style="position:absolute;left:0;top:0;bottom:0;width:71%;border-radius:1cqw;background:linear-gradient(90deg,#96552F,#C58A5E);"></i></span></div><div style="display:flex;align-items:center;gap:2cqw;margin-top:1.35cqw;"><span style="width:12cqw;font-size:1.65cqw;color:#C9D3DC;">Feasibility</span><span style="flex:1;height:.9cqw;border-radius:1cqw;background:#0F2136;position:relative;overflow:hidden;"><i style="position:absolute;left:0;top:0;bottom:0;width:72%;border-radius:1cqw;background:linear-gradient(90deg,#96552F,#C58A5E);"></i></span></div>
-          </div>
-          <div style="background:#1A3350;border:0.5px solid #2C4A6E;border-radius:1.6cqw;padding:1.8cqw 2cqw 1cqw;overflow:hidden;min-height:0;"><div style="font-size:1.55cqw;font-weight:700;color:#F3EEE6;">Six-dimension fit profile</div><div style="font-size:1.1cqw;color:#5E7488;margin-top:.3cqw;">Weighted composites of 12 inputs (0–100)</div><svg viewBox="-20 4 240 147" style="width:100%;height:auto;display:block;margin-top:.4cqw" aria-hidden="true"><polygon points="100.0,65.0 111.3,71.5 111.3,84.5 100.0,91.0 88.7,84.5 88.7,71.5" fill="none" stroke="#2C4A6E" stroke-width=".6"/><polygon points="100.0,52.0 122.5,65.0 122.5,91.0 100.0,104.0 77.5,91.0 77.5,65.0" fill="none" stroke="#2C4A6E" stroke-width=".6"/><polygon points="100.0,39.0 133.8,58.5 133.8,97.5 100.0,117.0 66.2,97.5 66.2,58.5" fill="none" stroke="#2C4A6E" stroke-width=".6"/><polygon points="100.0,26.0 145.0,52.0 145.0,104.0 100.0,130.0 55.0,104.0 55.0,52.0" fill="none" stroke="#2C4A6E" stroke-width=".6"/><line x1="100" y1="78" x2="100.0" y2="26.0" stroke="#2C4A6E" stroke-width=".5"/><line x1="100" y1="78" x2="145.0" y2="52.0" stroke="#2C4A6E" stroke-width=".5"/><line x1="100" y1="78" x2="145.0" y2="104.0" stroke="#2C4A6E" stroke-width=".5"/><line x1="100" y1="78" x2="100.0" y2="130.0" stroke="#2C4A6E" stroke-width=".5"/><line x1="100" y1="78" x2="55.0" y2="104.0" stroke="#2C4A6E" stroke-width=".5"/><line x1="100" y1="78" x2="55.0" y2="52.0" stroke="#2C4A6E" stroke-width=".5"/><polygon points="100.0,40.6 126.1,62.9 132.4,96.7 100.0,112.3 67.6,96.7 67.6,59.3" fill="rgba(197,138,94,.28)" stroke="#D08A57" stroke-width="1.6" stroke-linejoin="round"/><circle cx="100.0" cy="40.6" r="2.2" fill="#D08A57"/><circle cx="126.1" cy="62.9" r="2.2" fill="#D08A57"/><circle cx="132.4" cy="96.7" r="2.2" fill="#D08A57"/><circle cx="100.0" cy="112.3" r="2.2" fill="#D08A57"/><circle cx="67.6" cy="96.7" r="2.2" fill="#D08A57"/><circle cx="67.6" cy="59.3" r="2.2" fill="#D08A57"/><text x="100.0" y="14.0" text-anchor="middle" font-size="7" fill="#8AA0AF" font-family="Hanken Grotesk,system-ui,sans-serif">Unmet need</text><text x="154.6" y="49.0" text-anchor="start" font-size="7" fill="#8AA0AF" font-family="Hanken Grotesk,system-ui,sans-serif">Access friction</text><text x="154.6" y="112.0" text-anchor="start" font-size="7" fill="#8AA0AF" font-family="Hanken Grotesk,system-ui,sans-serif">Nav friction</text><text x="100.0" y="147.0" text-anchor="middle" font-size="7" fill="#8AA0AF" font-family="Hanken Grotesk,system-ui,sans-serif">Engagement</text><text x="45.4" y="112.0" text-anchor="end" font-size="7" fill="#8AA0AF" font-family="Hanken Grotesk,system-ui,sans-serif">Feasibility</text><text x="45.4" y="49.0" text-anchor="end" font-size="7" fill="#8AA0AF" font-family="Hanken Grotesk,system-ui,sans-serif">Readiness</text></svg></div>
-          <div style="grid-column:1 / -1;display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:1.8cqw;min-height:0;">
-            <div style="background:#1A3350;border:0.5px solid #2C4A6E;border-radius:1.6cqw;padding:1.6cqw 1.8cqw;overflow:hidden;min-height:0;"><div style="font-size:1.55cqw;font-weight:700;color:#F3EEE6;">Need × feasibility</div><div style="font-size:1.1cqw;color:#5E7488;margin-top:.3cqw;">Only upper-right supports a pilot</div><svg viewBox="0 0 100 70" style="width:100%;height:13.5cqw;display:block;margin-top:.8cqw" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><rect x="8" y="4" width="88" height="56" fill="none" stroke="#2C4A6E" stroke-width=".5"/><rect x="52" y="4" width="44" height="28" fill="rgba(90,131,160,.22)"/><line x1="52" y1="4" x2="52" y2="60" stroke="#2C4A6E" stroke-width=".5" stroke-dasharray="1.5 1.5"/><line x1="8" y1="32" x2="96" y2="32" stroke="#2C4A6E" stroke-width=".5" stroke-dasharray="1.5 1.5"/><text x="94" y="9" text-anchor="end" font-size="3.6" fill="#8AA0AF" font-family="system-ui">pilot zone</text><circle cx="70.5" cy="19.3" r="2.6" fill="#6FA08C" stroke="#F3EEE6" stroke-width=".5"/><text x="52" y="67" text-anchor="middle" font-size="3.6" fill="#5E7488" font-family="system-ui">Need →</text><text x="4" y="34" text-anchor="middle" font-size="3.6" fill="#5E7488" font-family="system-ui" transform="rotate(-90 4 34)">Feasibility</text></svg></div>
-            <div style="background:#1A3350;border:0.5px solid #2C4A6E;border-radius:1.6cqw;padding:1.6cqw 1.8cqw;overflow:hidden;min-height:0;"><div style="font-size:1.55cqw;font-weight:700;color:#F3EEE6;">Market comparison</div><div style="font-size:1.1cqw;color:#5E7488;margin-top:.3cqw;">Relative fit index</div><div style="margin-top:1.3cqw;"><div style="display:flex;justify-content:space-between;font-size:1.3cqw;color:#C9D3DC;"><span>Minneapolis, MN</span><span style="color:#A9B8C4">82</span></div><div style="height:.8cqw;border-radius:1cqw;background:#0F2136;margin-top:.5cqw;position:relative;overflow:hidden;"><i style="position:absolute;left:0;top:0;bottom:0;width:82%;border-radius:1cqw;background:#6FA08C;"></i></div></div><div style="margin-top:1.3cqw;"><div style="display:flex;justify-content:space-between;font-size:1.3cqw;color:#C9D3DC;"><span>St. Paul, MN</span><span style="color:#A9B8C4">66</span></div><div style="height:.8cqw;border-radius:1cqw;background:#0F2136;margin-top:.5cqw;position:relative;overflow:hidden;"><i style="position:absolute;left:0;top:0;bottom:0;width:66%;border-radius:1cqw;background:#6FA08C;"></i></div></div><div style="margin-top:1.3cqw;"><div style="display:flex;justify-content:space-between;font-size:1.3cqw;color:#C9D3DC;"><span>Rochester, MN</span><span style="color:#A9B8C4">54</span></div><div style="height:.8cqw;border-radius:1cqw;background:#0F2136;margin-top:.5cqw;position:relative;overflow:hidden;"><i style="position:absolute;left:0;top:0;bottom:0;width:54%;border-radius:1cqw;background:#D9A566;"></i></div></div></div>
-            <div style="background:#1A3350;border:0.5px solid #2C4A6E;border-radius:1.6cqw;padding:1.6cqw 1.8cqw;overflow:hidden;min-height:0;"><div style="font-size:1.55cqw;font-weight:700;color:#F3EEE6;">Evidence completeness</div><div style="font-size:1.1cqw;color:#5E7488;margin-top:.3cqw;">Caps confidence</div><div style="height:1.1cqw;border-radius:1cqw;background:#0F2136;margin:1.4cqw 0 .6cqw;position:relative;overflow:hidden;"><i style="position:absolute;left:0;top:0;bottom:0;width:95%;border-radius:1cqw;background:linear-gradient(90deg,#96552F,#D9A566);"></i></div><div style="display:flex;justify-content:space-between;font-size:1cqw;color:#5E7488;margin-bottom:1.2cqw;"><span>0%</span><span>Insufficient</span><span>Adequate</span><span>100%</span></div><div style="display:grid;grid-template-columns:1fr 1fr;gap:1cqw 1.4cqw;"><div style="display:flex;align-items:center;gap:.8cqw;font-size:1.15cqw;color:#C9D3DC;white-space:nowrap;"><span style="width:1.5cqw;height:1.5cqw;border-radius:.3cqw;background:rgba(111,160,140,.25);color:#6FA08C;font-size:1.1cqw;display:inline-flex;align-items:center;justify-content:center;">✓</span>Need index</div><div style="display:flex;align-items:center;gap:.8cqw;font-size:1.15cqw;color:#C9D3DC;white-space:nowrap;"><span style="width:1.5cqw;height:1.5cqw;border-radius:.3cqw;background:rgba(111,160,140,.25);color:#6FA08C;font-size:1.1cqw;display:inline-flex;align-items:center;justify-content:center;">✓</span>Follow-up gap <b style="color:#D9A566;font-size:.95cqw;letter-spacing:.06em">CRIT</b></div><div style="display:flex;align-items:center;gap:.8cqw;font-size:1.15cqw;color:#C9D3DC;white-space:nowrap;"><span style="width:1.5cqw;height:1.5cqw;border-radius:.3cqw;background:rgba(111,160,140,.25);color:#6FA08C;font-size:1.1cqw;display:inline-flex;align-items:center;justify-content:center;">✓</span>Partner coverage <b style="color:#D9A566;font-size:.95cqw;letter-spacing:.06em">CRIT</b></div><div style="display:flex;align-items:center;gap:.8cqw;font-size:1.15cqw;color:#C9D3DC;white-space:nowrap;"><span style="width:1.5cqw;height:1.5cqw;border-radius:.3cqw;background:rgba(111,160,140,.25);color:#6FA08C;font-size:1.1cqw;display:inline-flex;align-items:center;justify-content:center;">✓</span>Wait time <b style="color:#D9A566;font-size:.95cqw;letter-spacing:.06em">CRIT</b></div><div style="display:flex;align-items:center;gap:.8cqw;font-size:1.15cqw;color:#C9D3DC;white-space:nowrap;"><span style="width:1.5cqw;height:1.5cqw;border-radius:.3cqw;background:rgba(111,160,140,.25);color:#6FA08C;font-size:1.1cqw;display:inline-flex;align-items:center;justify-content:center;">✓</span>Isolation signal</div><div style="display:flex;align-items:center;gap:.8cqw;font-size:1.15cqw;color:#C9D3DC;white-space:nowrap;"><span style="width:1.5cqw;height:1.5cqw;border-radius:.3cqw;background:rgba(111,160,140,.25);color:#6FA08C;font-size:1.1cqw;display:inline-flex;align-items:center;justify-content:center;">✓</span>Op. readiness <b style="color:#D9A566;font-size:.95cqw;letter-spacing:.06em">CRIT</b></div></div></div>
-          </div>
+    <article class="sw-card">
+      <svg class="card-bp" viewBox="0 0 380 480" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path class="s" d="M24 60 h120 v70 h-120 z M24 86 h120"/><circle class="sd bp-rot" cx="300" cy="380" r="62"/><circle class="sg" cx="300" cy="380" r="6"/><path class="sd" d="M150 95 L250 330"/><text class="st" x="30" y="150">SECT A-A</text><text class="st" x="250" y="460">04 / 04</text><path class="sg bp-extra" d="M20 20 h18 M20 20 v18 M360 460 h-18 M360 460 v-18"/></svg>
+      <div class="sw-body">
+        <span class="case-tag tag-teal">Aetna &middot; Analytics &amp; data science</span>
+        <h3 class="case-title">Behavioral Health Analytics</h3>
+        <p class="case-summary">Enterprise clients needed to see how their behavioral health programs were performing, but the data was siloed and hard to act on. I led the build of a client-facing reporting platform and worked with our data science team on what should come next.</p>
+        <div class="case-metrics">
+          <div class="case-metric"><div class="case-metric-num">0&rarr;1</div><div class="case-metric-label">client-facing platform</div></div>
+          <div class="case-metric"><div class="case-metric-num" style="font-size:18px;line-height:1.45">Enterprise</div><div class="case-metric-label">national + middle market</div></div>
         </div>
+        <ul class="case-highlights">
+          <li>Unified member and clinical data with shared definitions and quality checks</li>
+          <li>Launched in Tableau on a new data warehouse built to support the next phase of analytics</li>
+          <li>Partnered with data science on early planning for AI-assisted triage routing and call center load</li>
+          <li>Informed pricing and go-to-market decisions with sales and account teams</li>
+        </ul>
       </div>
-      <div class="card-body">
-      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;gap:8px;">
-        <span style="font-size:10px;color:var(--blue2);letter-spacing:.08em;text-transform:uppercase;">Health-tech product · AI</span>
-        <span style="display:inline-flex;align-items:center;gap:5px;font-size:10px;color:var(--teal2);letter-spacing:.05em;white-space:nowrap;"><span style="width:6px;height:6px;border-radius:50%;background:var(--teal);box-shadow:0 0 8px var(--teal);"></span>Working prototype</span>
-      </div>
-      <div class="case-title" style="font-size:22px;margin-bottom:8px;">Double Cup Intelligence Layer</div>
-      <p style="font-size:13px;color:var(--tx2);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--rose2);font-weight:500;">Belonging only gets funded if it produces evidence.</strong> Health plans need to know where a pilot fits before they spend, and whether it worked after.</p>
-      <p style="font-size:13px;color:var(--tx2);line-height:1.65;margin-bottom:14px;">A health-plan decision and evidence product behind the ritual. Deterministic analytics decide, Claude reads and phrases, and a human approves. It's gated by a 20-case evaluation harness that is allowed to say <em>no</em> and to fail its own tests.</p>
-      <div class="dc-stack">
-        <div class="dc-stack-label">Two AI-assisted modules</div>
-        <a href="https://doublecupcoffeeco.com/population-fit.html" target="_blank" class="dc-item">
-          <div class="dc-item-head">
-            <svg class="dc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5 L11 15.5 L16.5 9"/></svg>
-            <span class="dc-title">Population Fit<span class="arw">&nearr;</span></span>
-          </div>
-          <div class="dc-desc">Offline decision support: pilot, discovery, or not a fit. Scope guardrails, LLM seam, release gate.</div>
-        </a>
-        <a href="https://doublecupcoffeeco.com/impact.html#live-readouts" target="_blank" class="dc-item">
-          <div class="dc-item-head">
-            <svg class="dc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 20 V13 M12 20 V5 M19 20 V10"/></svg>
-            <span class="dc-title">Impact OS<span class="arw">&nearr;</span></span>
-          </div>
-          <div class="dc-desc">Online measurement: Claude reads, a Connector Companion, and kill signals.</div>
-        </a>
-      </div>
-      <div class="pill-row">
-        <span class="htag muted">Applied AI</span><span class="htag muted">LLM evaluation</span><span class="htag muted">Responsible AI</span>
-      </div>
-      </div>
-    </div>
-
-    </div><!-- /.dc-pair -->
-
-    <!-- JobQuest -->
-    <div class="case-card build-card" onclick="if(event.target.closest('a'))return;window.open('https://jobquest.ryan-corcoran.com/access.html','_blank');">
-      <svg class="card-bp" viewBox="0 0 340 460" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
-        <path class="s" d="M18 30 h18 M27 21 v18"/><text class="st" x="32" y="18">0,0</text>
-        <path class="s" d="M232 34 h84 v72 h-84 z M232 51 h84 M246 63 h56 v33 h-56 z M274 63 v33 M246 79 h56 M262 96 h22 v10 h-22 z"/>
-        <text class="st" x="234" y="46">HQ · ELEV</text>
-        <circle class="s" cx="60" cy="152" r="9"/><circle class="sg bp-rot" cx="150" cy="152" r="13"/><circle class="s" cx="240" cy="152" r="9"/>
-        <path class="sd" d="M69 152 H137 M163 152 H231"/><path class="s" d="M240 161 v42 H60"/>
-        <text class="st" x="126" y="130">FIT · k</text>
-        <g class="bp-extra"><circle class="s" cx="52" cy="300" r="5"/><circle class="s" cx="98" cy="330" r="5"/><circle class="s" cx="60" cy="360" r="5"/><path class="sd" d="M56 304 L94 326 M96 335 L64 356 M54 356 L52 306"/></g>
-        <path class="s" d="M188 372 h40 v72 h-40 z M234 372 h40 v72 h-40 z M280 372 h40 v72 h-40 z"/>
-        <path class="s" d="M194 386 h28 M194 402 h28 M240 386 h28 M286 386 h28"/><text class="st" x="188" y="366">PIPELINE</text>
-        <path class="s" d="M20 452 H150 M20 448 v8 M53 449 v6 M86 449 v6 M119 449 v6 M150 448 v8"/>
-      </svg>
-      <div class="mock"><div class="mock-bar"><span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-url">jobquest · HQ</span></div>
-        <div class="snap" style="height:66cqw;background:#101B2B;display:flex;flex-direction:column;">
-          <div style="background:linear-gradient(160deg,#16253A,#1F3149);padding:3cqw 3.6cqw 2.4cqw;display:flex;justify-content:space-between;align-items:flex-start;">
-            <div><div style="font-size:1.45cqw;letter-spacing:.16em;color:#F4C0D1;text-transform:uppercase;"><span style="color:#C4848F">&mdash;</span> Open to new roles · Minneapolis, MN</div>
-            <div style="font-family:var(--serif);font-style:italic;font-size:7.6cqw;color:#F5F8FB;line-height:1.05;margin-top:1cqw;letter-spacing:-.01em;">Job Search HQ</div>
-            <div style="font-family:var(--serif);font-style:italic;font-size:1.85cqw;color:#DCE6EF;margin-top:1cqw;">Ryan Corcoran · Senior PM / Director · Digital Health · Care Navigation · Medtech</div></div>
-            <svg style="width:9cqw;height:9cqw;filter:drop-shadow(.5cqw .5cqw 0 #C4848F)" viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,2 18.2,10.5 26,7.5 21.5,14.5 30,16 21.5,17.5 26,24.5 18.2,21.5 16,30 13.8,21.5 6,24.5 10.5,17.5 2,16 10.5,14.5 6,7.5 13.8,10.5" fill="#F1EDF0"/></svg>
-          </div>
-          <div style="display:grid;grid-template-columns:repeat(10,1fr);border-top:0.5px solid rgba(255,255,255,.06);border-bottom:0.5px solid rgba(255,255,255,.06);"><div style="background:#1B2B40;padding:1.7cqw .4cqw 1.5cqw;text-align:center;border-right:0.5px solid rgba(255,255,255,.05);"><div style="font-family:ui-monospace,Menlo,monospace;font-weight:800;font-size:3cqw;line-height:1;color:#8DB9DC;">15%</div><div style="font-size:1.05cqw;letter-spacing:.08em;color:#7E93A6;text-transform:uppercase;margin-top:.9cqw;white-space:nowrap;">Response %</div></div><div style="background:#1B2B40;padding:1.7cqw .4cqw 1.5cqw;text-align:center;border-right:0.5px solid rgba(255,255,255,.05);"><div style="font-family:ui-monospace,Menlo,monospace;font-weight:800;font-size:3cqw;line-height:1;color:#8DB9DC;">38</div><div style="font-size:1.05cqw;letter-spacing:.08em;color:#7E93A6;text-transform:uppercase;margin-top:.9cqw;white-space:nowrap;">Active</div></div><div style="background:#1B2B40;padding:1.7cqw .4cqw 1.5cqw;text-align:center;border-right:0.5px solid rgba(255,255,255,.05);"><div style="font-family:ui-monospace,Menlo,monospace;font-weight:800;font-size:3cqw;line-height:1;color:#8DB9DC;">26</div><div style="font-size:1.05cqw;letter-spacing:.08em;color:#7E93A6;text-transform:uppercase;margin-top:.9cqw;white-space:nowrap;">Applied</div></div><div style="background:#1B2B40;padding:1.7cqw .4cqw 1.5cqw;text-align:center;border-right:0.5px solid rgba(255,255,255,.05);"><div style="font-family:ui-monospace,Menlo,monospace;font-weight:800;font-size:3cqw;line-height:1;color:#8DB9DC;">31</div><div style="font-size:1.05cqw;letter-spacing:.08em;color:#7E93A6;text-transform:uppercase;margin-top:.9cqw;white-space:nowrap;">Saved</div></div><div style="background:#1B2B40;padding:1.7cqw .4cqw 1.5cqw;text-align:center;border-right:0.5px solid rgba(255,255,255,.05);"><div style="font-family:ui-monospace,Menlo,monospace;font-weight:800;font-size:3cqw;line-height:1;color:#8DB9DC;">4</div><div style="font-size:1.05cqw;letter-spacing:.08em;color:#7E93A6;text-transform:uppercase;margin-top:.9cqw;white-space:nowrap;">Interviews</div></div><div style="background:#142133;padding:1.7cqw .4cqw 1.5cqw;text-align:center;border-right:0.5px solid rgba(255,255,255,.05);"><div style="font-family:ui-monospace,Menlo,monospace;font-weight:800;font-size:3cqw;line-height:1;color:#8DB9DC;">6</div><div style="font-size:1.05cqw;letter-spacing:.08em;color:#7E93A6;text-transform:uppercase;margin-top:.9cqw;white-space:nowrap;">High pri</div></div><div style="background:#142133;padding:1.7cqw .4cqw 1.5cqw;text-align:center;border-right:0.5px solid rgba(255,255,255,.05);"><div style="font-family:ui-monospace,Menlo,monospace;font-weight:800;font-size:3cqw;line-height:1;color:#8DB9DC;">47</div><div style="font-size:1.05cqw;letter-spacing:.08em;color:#7E93A6;text-transform:uppercase;margin-top:.9cqw;white-space:nowrap;">Ghosted</div></div><div style="background:#15252A;padding:1.7cqw .4cqw 1.5cqw;text-align:center;border-right:0.5px solid rgba(255,255,255,.05);"><div style="font-family:ui-monospace,Menlo,monospace;font-weight:800;font-size:3cqw;line-height:1;color:#86CFA0;">59</div><div style="font-size:1.05cqw;letter-spacing:.08em;color:#7E93A6;text-transform:uppercase;margin-top:.9cqw;white-space:nowrap;">Network</div></div><div style="background:#15252A;padding:1.7cqw .4cqw 1.5cqw;text-align:center;border-right:0.5px solid rgba(255,255,255,.05);"><div style="font-family:ui-monospace,Menlo,monospace;font-weight:800;font-size:3cqw;line-height:1;color:#86CFA0;">42</div><div style="font-size:1.05cqw;letter-spacing:.08em;color:#7E93A6;text-transform:uppercase;margin-top:.9cqw;white-space:nowrap;">Warm</div></div><div style="background:#15252A;padding:1.7cqw .4cqw 1.5cqw;text-align:center;border-right:0.5px solid rgba(255,255,255,.05);"><div style="font-family:ui-monospace,Menlo,monospace;font-weight:800;font-size:3cqw;line-height:1;color:#86CFA0;">9</div><div style="font-size:1.05cqw;letter-spacing:.08em;color:#7E93A6;text-transform:uppercase;margin-top:.9cqw;white-space:nowrap;">Nudge</div></div></div>
-          <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;min-height:0;">
-            <div style="background:#15223A;padding:2.6cqw 2.6cqw;">
-              <div style="font-size:1.45cqw;font-weight:800;letter-spacing:.08em;color:#E8C97A;text-transform:uppercase;"><span style="color:#C9961A">&mdash;&mdash;</span> ✦ Analyze a job description</div>
-              <div style="margin-top:1.6cqw;height:9cqw;border:0.5px solid rgba(201,150,26,.35);border-radius:1cqw;background:#1D2635;padding:1.4cqw 1.6cqw;font-size:1.45cqw;line-height:1.5;color:#6E8497;">Paste a job description here: Claude will score fit, surface red flags, and check comp&hellip;</div>
-              <div style="margin-top:1.8cqw;background:#C58B2F;border-radius:1cqw;padding:1.5cqw;text-align:center;font-size:1.7cqw;font-weight:700;color:#FFF6E4;">⚡ Analyze JD</div>
-              <div style="margin-top:1.2cqw;font-size:1.2cqw;color:#8A7A55;">powered by claude · fit score, red flags, comp check · ~15 sec</div>
-            </div>
-            <div style="background:#1E2E44;padding:2.6cqw 2.6cqw 0;overflow:hidden;">
-              <div style="display:flex;justify-content:space-between;align-items:baseline;"><div style="font-size:1.45cqw;font-weight:800;letter-spacing:.08em;color:#8DB9DC;text-transform:uppercase;"><span>&mdash;&mdash;</span> ⚡ Daily focus tasks</div><span style="font-family:ui-monospace,Menlo,monospace;font-size:1.3cqw;color:#8DB9DC;font-weight:700;">1/4</span></div>
-              <div style="font-size:1.2cqw;color:#7E93A6;margin:.8cqw 0 1cqw;">Resets daily: hit the timer to launch a focus session</div>
-              <div style="display:flex;align-items:center;gap:1.6cqw;padding:1.35cqw 0;border-top:0.5px solid rgba(255,255,255,.09);"><span style="font-size:1.3cqw;font-weight:700;color:#E8C97A;border:0.5px solid rgba(232,201,122,.35);background:rgba(201,150,26,.1);border-radius:.8cqw;padding:.7cqw 1.2cqw;white-space:nowrap;">⏱ 25m</span><div style="flex:1;min-width:0;"><div style="font-size:1.65cqw;font-weight:600;color:#EEF4FA;white-space:nowrap;">🏷️ Save 1 strong fit</div><div style="font-size:1.2cqw;color:#7E93A6;margin-top:.3cqw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Evaluate, score with Claude, save to tracker</div></div><span style="width:2.4cqw;height:2.4cqw;border-radius:50%;background:#62C7A0;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;color:#0F1B2D;font-size:1.4cqw;font-weight:800;">✓</span></div><div style="display:flex;align-items:center;gap:1.6cqw;padding:1.35cqw 0;border-top:0.5px solid rgba(255,255,255,.09);"><span style="font-size:1.3cqw;font-weight:700;color:#E8C97A;border:0.5px solid rgba(232,201,122,.35);background:rgba(201,150,26,.1);border-radius:.8cqw;padding:.7cqw 1.2cqw;white-space:nowrap;">⏱ 25m</span><div style="flex:1;min-width:0;"><div style="font-size:1.65cqw;font-weight:600;color:#EEF4FA;white-space:nowrap;">📋 Backlog review</div><div style="font-size:1.2cqw;color:#7E93A6;margin-top:.3cqw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Advance stages, log next steps, clear the queue</div></div><span style="width:2.4cqw;height:2.4cqw;border-radius:50%;border:0.5px solid #5A7A90;flex-shrink:0;box-shadow:inset 0 0 0 .5cqw #1E2E44,inset 0 0 0 .62cqw #5A7A90;"></span></div><div style="display:flex;align-items:center;gap:1.6cqw;padding:1.35cqw 0;border-top:0.5px solid rgba(255,255,255,.09);"><span style="font-size:1.3cqw;font-weight:700;color:#E8C97A;border:0.5px solid rgba(232,201,122,.35);background:rgba(201,150,26,.1);border-radius:.8cqw;padding:.7cqw 1.2cqw;white-space:nowrap;">⏱ 25m</span><div style="flex:1;min-width:0;"><div style="font-size:1.65cqw;font-weight:600;color:#EEF4FA;white-space:nowrap;">🚀 Apply to 1 role</div><div style="font-size:1.2cqw;color:#7E93A6;margin-top:.3cqw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Tailor resume, write cover letter, submit</div></div><span style="width:2.4cqw;height:2.4cqw;border-radius:50%;border:0.5px solid #5A7A90;flex-shrink:0;box-shadow:inset 0 0 0 .5cqw #1E2E44,inset 0 0 0 .62cqw #5A7A90;"></span></div><div style="display:flex;align-items:center;gap:1.6cqw;padding:1.35cqw 0;border-top:0.5px dashed rgba(255,255,255,.09);opacity:.72;"><span style="font-size:1.3cqw;font-weight:700;color:#E8C97A;border:0.5px solid rgba(232,201,122,.35);background:rgba(201,150,26,.1);border-radius:.8cqw;padding:.7cqw 1.2cqw;white-space:nowrap;">⏱ 25m</span><div style="flex:1;min-width:0;"><div style="font-size:1.65cqw;font-weight:600;color:#EEF4FA;white-space:nowrap;">🚀 Apply to a 2nd role <span style="font-size:1.2cqw;color:#7E93A6;font-weight:400">stretch</span></div><div style="font-size:1.2cqw;color:#7E93A6;margin-top:.3cqw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Stretch goal: second application of the day</div></div><span style="width:2.4cqw;height:2.4cqw;border-radius:50%;border:0.5px solid #5A7A90;flex-shrink:0;box-shadow:inset 0 0 0 .5cqw #1E2E44,inset 0 0 0 .62cqw #5A7A90;"></span></div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="card-body">
-      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;gap:8px;">
-        <span style="font-size:10px;color:var(--gold2);letter-spacing:.08em;text-transform:uppercase;">Access to opportunity</span>
-        <span style="display:inline-flex;align-items:center;gap:5px;font-size:10px;color:var(--teal2);letter-spacing:.05em;white-space:nowrap;"><span style="width:6px;height:6px;border-radius:50%;background:var(--teal);box-shadow:0 0 8px var(--teal);"></span>Live</span>
-      </div>
-      <div class="case-title" style="font-size:22px;margin-bottom:8px;">JobQuest</div>
-      <p style="font-size:13px;color:var(--tx2);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--rose2);font-weight:500;">Opportunity is hard to navigate.</strong> The modern job search is fragmented, repetitive, and built for a different era.</p>
-      <p style="font-size:13px;color:var(--tx2);line-height:1.65;margin-bottom:14px;">JobQuest is both an AI-assisted search operating system and a hands-on AI learning experience. Run your search in one private file, then use the guided tutorial to clone it, customize it, and understand the concepts behind it.</p>
-      <div class="build-preview" data-label="Focus preview">
-        <img src="jobquest-focus.png" alt="JobQuest Focus — guided wellness practices for the search" loading="lazy" onerror="this.parentElement.classList.add('empty');this.remove();">
-      </div>
-      <div class="pill-row">
-        <span class="htag muted">AI workflows</span><span class="htag muted">UX</span><span class="htag muted">Automation</span><span class="htag muted">Shipped fast</span>
-      </div>
-      </div>
-    </div>
-
-    <!-- Liquidity -->
-    <div class="case-card build-card" onclick="if(event.target.closest('a'))return;window.open('https://liquidity.ryan-corcoran.com/','_blank');">
-      <svg class="card-bp" viewBox="0 0 340 460" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
-        <path class="sg" d="M64 40 c8 12 12 18 12 26 a12 12 0 0 1 -24 0 c0 -8 4 -14 12 -26 z"/>
-        <ellipse class="s" cx="64" cy="92" rx="30" ry="9"/><ellipse class="sd bp-rot" cx="64" cy="96" rx="54" ry="15"/><ellipse class="sd bp-extra" cx="64" cy="100" rx="80" ry="22"/>
-        <text class="st" x="20" y="122">&#916; burn</text>
-        <circle class="sd bp-rot" cx="268" cy="92" r="40"/><circle class="s" cx="268" cy="92" r="26"/><path class="sg" d="M268 92 L268 52 A40 40 0 0 1 302 112 Z"/><text class="st" x="238" y="150">ALLOC</text>
-        <path class="s" d="M196 220 h120 v96 h-120 z M196 244 h120 M196 268 h120 M196 292 h120 M236 220 v96 M276 220 v96"/><text class="st" x="196" y="214">LEDGER</text>
-        <path class="sd" d="M24 372 C 90 372 90 336 150 336 S 250 384 316 360"/>
-        <path class="s" d="M24 420 H316 M24 416 v8 M82 417 v6 M140 417 v6 M198 417 v6 M256 417 v6 M316 416 v8"/>
-        <text class="st" x="24" y="440">MO 0</text><text class="st" x="290" y="440">MO 6</text>
-        <path class="sg bp-extra" d="M198 336 v84"/>
-      </svg>
-      <div class="mock"><div class="mock-bar"><span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-url">liquidity · HQ</span></div>
-        <div class="snap" style="height:66cqw;background:#161f27;display:flex;">
-          <div style="width:18.5cqw;background:#121a21;border-right:0.5px solid #2a3742;padding:2.4cqw 1.4cqw;display:flex;flex-direction:column;gap:.5cqw;flex-shrink:0;">
-            <div style="display:flex;align-items:center;gap:1cqw;margin-bottom:.6cqw;"><svg style="width:2.4cqw;height:2.8cqw" viewBox="0 0 24 28" aria-hidden="true"><path d="M12 2 C16 9 20 13 20 18 a8 8 0 0 1 -16 0 C4 13 8 9 12 2 z" fill="#C49A4A"/></svg><span style="font-family:var(--serif);font-size:2.6cqw;color:#EAF0F3;">Liquidity<span style="color:#C49A4A">.</span></span></div>
-            <div style="font-size:1.05cqw;color:#63788a;line-height:1.45;margin-bottom:1.4cqw;">Demo ledger · 3 accounts<br>1,200 transactions</div>
-            <div style="font-size:1.4cqw;padding:.9cqw 1.3cqw;border-radius:.9cqw;white-space:nowrap;background:#EDE7DA;color:#1B242C;font-weight:700;">▦&nbsp; HQ</div><div style="font-size:1.4cqw;padding:.9cqw 1.3cqw;border-radius:.9cqw;white-space:nowrap;color:#8fa0ac;">▭&nbsp; Budget</div><div style="font-size:1.4cqw;padding:.9cqw 1.3cqw;border-radius:.9cqw;white-space:nowrap;color:#8fa0ac;">↗&nbsp; Trends</div><div style="font-size:1.4cqw;padding:.9cqw 1.3cqw;border-radius:.9cqw;white-space:nowrap;color:#8fa0ac;">↻&nbsp; Recurring</div><div style="font-size:1.4cqw;padding:.9cqw 1.3cqw;border-radius:.9cqw;white-space:nowrap;color:#8fa0ac;">◠&nbsp; Runway</div><div style="font-size:1.4cqw;padding:.9cqw 1.3cqw;border-radius:.9cqw;white-space:nowrap;color:#8fa0ac;">☰&nbsp; Transactions</div><div style="font-size:1.4cqw;padding:.9cqw 1.3cqw;border-radius:.9cqw;white-space:nowrap;color:#8fa0ac;">✧&nbsp; AI insights</div>
-            <div style="margin-top:auto;font-size:1cqw;color:#63788a;border-top:0.5px solid #2a3742;padding-top:1.2cqw;">🔒 Computed in your browser</div>
-          </div>
-          <div style="flex:1;min-width:0;padding:1.8cqw;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:25cqw 1fr;gap:1.4cqw;">
-            <div style="background:#1D2730;border:0.5px solid #2a3742;border-radius:1.4cqw;padding:1.6cqw 1.8cqw;overflow:hidden;min-height:0;"><div style="font-size:1.05cqw;letter-spacing:.16em;color:#C49A4A;text-transform:uppercase;font-weight:700;">— Money movement · Jun</div><div style="font-family:var(--serif);font-size:1.9cqw;color:#EAF0F3;margin-top:.6cqw;">Money out</div>
-              <div style="display:flex;align-items:center;gap:2cqw;margin-top:1cqw;"><svg viewBox="0 0 42 42" style="width:15cqw;height:15cqw;flex-shrink:0" aria-hidden="true"><circle cx="21" cy="21" r="15.9155" fill="none" stroke="#A69E8C" stroke-width="4.2" stroke-dasharray="30.2 69.8" stroke-dashoffset="25"/><circle cx="21" cy="21" r="15.9155" fill="none" stroke="#5B7385" stroke-width="4.2" stroke-dasharray="23.2 76.8" stroke-dashoffset="-6"/><circle cx="21" cy="21" r="15.9155" fill="none" stroke="#A07A93" stroke-width="4.2" stroke-dasharray="11.2 88.8" stroke-dashoffset="-30"/><circle cx="21" cy="21" r="15.9155" fill="none" stroke="#7F9A92" stroke-width="4.2" stroke-dasharray="9.2 90.8" stroke-dashoffset="-42"/><circle cx="21" cy="21" r="15.9155" fill="none" stroke="#C77E68" stroke-width="4.2" stroke-dasharray="8.2 91.8" stroke-dashoffset="-52"/><circle cx="21" cy="21" r="15.9155" fill="none" stroke="#C49A4A" stroke-width="4.2" stroke-dasharray="7.2 92.8" stroke-dashoffset="-61"/><circle cx="21" cy="21" r="15.9155" fill="none" stroke="#8FA982" stroke-width="4.2" stroke-dasharray="5.2 94.8" stroke-dashoffset="-69"/><text x="21" y="21" text-anchor="middle" font-size="5.6" font-family="DM Serif Display,Georgia,serif" fill="#EAF0F3">$9,480</text><text x="21" y="26" text-anchor="middle" font-size="2.6" fill="#7C919E" font-family="system-ui">spent</text></svg><div style="flex:1;display:grid;gap:.75cqw;"><div style="display:flex;align-items:center;gap:.8cqw;font-size:1.2cqw;color:#C9D3DA;"><span style="width:1cqw;height:1cqw;border-radius:50%;background:#A69E8C;"></span><span style="flex:1">Other</span><span style="color:#7C919E">31%</span></div><div style="display:flex;align-items:center;gap:.8cqw;font-size:1.2cqw;color:#C9D3DA;"><span style="width:1cqw;height:1cqw;border-radius:50%;background:#5B7385;"></span><span style="flex:1">Business</span><span style="color:#7C919E">24%</span></div><div style="display:flex;align-items:center;gap:.8cqw;font-size:1.2cqw;color:#C9D3DA;"><span style="width:1cqw;height:1cqw;border-radius:50%;background:#A07A93;"></span><span style="flex:1">Shopping</span><span style="color:#7C919E">12%</span></div><div style="display:flex;align-items:center;gap:.8cqw;font-size:1.2cqw;color:#C9D3DA;"><span style="width:1cqw;height:1cqw;border-radius:50%;background:#7F9A92;"></span><span style="flex:1">Health</span><span style="color:#7C919E">10%</span></div><div style="display:flex;align-items:center;gap:.8cqw;font-size:1.2cqw;color:#C9D3DA;"><span style="width:1cqw;height:1cqw;border-radius:50%;background:#C77E68;"></span><span style="flex:1">Food & dining</span><span style="color:#7C919E">9%</span></div></div></div></div>
-            <div style="background:#1D2730;border:0.5px solid #2a3742;border-radius:1.4cqw;padding:1.6cqw 1.8cqw;overflow:hidden;min-height:0;"><div style="font-size:1.05cqw;letter-spacing:.16em;color:#C49A4A;text-transform:uppercase;font-weight:700;">— Under the hood</div>
-              <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:.8cqw;margin:1.1cqw 0 1cqw;"><div style="border:0.5px solid #2a3742;border-radius:1cqw;padding:1cqw .6cqw;text-align:center;"><div style="font-family:var(--serif);font-size:2.3cqw;color:#EAF0F3;line-height:1;">96</div><div style="font-size:.85cqw;letter-spacing:.08em;color:#7C919E;margin-top:.5cqw;text-transform:uppercase;white-space:nowrap;">Uncategorized</div></div><div style="border:0.5px solid #2a3742;border-radius:1cqw;padding:1cqw .6cqw;text-align:center;"><div style="font-family:var(--serif);font-size:2.3cqw;color:#EAF0F3;line-height:1;">41</div><div style="font-size:.85cqw;letter-spacing:.08em;color:#7C919E;margin-top:.5cqw;text-transform:uppercase;white-space:nowrap;">Transfers</div></div><div style="border:0.5px solid #2a3742;border-radius:1cqw;padding:1cqw .6cqw;text-align:center;"><div style="font-family:var(--serif);font-size:2.3cqw;color:#EAF0F3;line-height:1;">14</div><div style="font-size:.85cqw;letter-spacing:.08em;color:#7C919E;margin-top:.5cqw;text-transform:uppercase;white-space:nowrap;">Recurring</div></div><div style="border:0.5px solid #2a3742;border-radius:1cqw;padding:1cqw .6cqw;text-align:center;"><div style="font-family:var(--serif);font-size:2.3cqw;color:#EAF0F3;line-height:1;">23</div><div style="font-size:.85cqw;letter-spacing:.08em;color:#7C919E;margin-top:.5cqw;text-transform:uppercase;white-space:nowrap;">Outliers</div></div></div>
-              <div style="font-size:1.15cqw;color:#EAF0F3;font-weight:600;margin-bottom:.3cqw;">Uncategorized <span style="color:#7C919E;font-weight:400">· money the categorizer couldn&rsquo;t place</span></div><div style="display:flex;align-items:center;gap:1.2cqw;padding:.75cqw 0;border-top:0.5px solid #2a3742;font-size:1.1cqw;color:#7C919E;"><span style="width:4.6cqw">Jun 28</span><span style="height:1.1cqw;width:14cqw;border-radius:.6cqw;background:#3A4852;"></span><span style="margin-left:auto;">Other</span><span style="height:1.1cqw;width:4cqw;border-radius:.6cqw;background:#3A4852;"></span></div><div style="display:flex;align-items:center;gap:1.2cqw;padding:.75cqw 0;border-top:0.5px solid #2a3742;font-size:1.1cqw;color:#7C919E;"><span style="width:4.6cqw">Jun 19</span><span style="height:1.1cqw;width:9cqw;border-radius:.6cqw;background:#3A4852;"></span><span style="margin-left:auto;">Other</span><span style="height:1.1cqw;width:4cqw;border-radius:.6cqw;background:#3A4852;"></span></div><div style="display:flex;align-items:center;gap:1.2cqw;padding:.75cqw 0;border-top:0.5px solid #2a3742;font-size:1.1cqw;color:#7C919E;"><span style="width:4.6cqw">Jun 11</span><span style="height:1.1cqw;width:17cqw;border-radius:.6cqw;background:#3A4852;"></span><span style="margin-left:auto;">Other</span><span style="height:1.1cqw;width:4cqw;border-radius:.6cqw;background:#3A4852;"></span></div><div style="display:flex;align-items:center;gap:1.2cqw;padding:.75cqw 0;border-top:0.5px solid #2a3742;font-size:1.1cqw;color:#7C919E;"><span style="width:4.6cqw">May 30</span><span style="height:1.1cqw;width:11cqw;border-radius:.6cqw;background:#3A4852;"></span><span style="margin-left:auto;">Other</span><span style="height:1.1cqw;width:4cqw;border-radius:.6cqw;background:#3A4852;"></span></div></div>
-            <div style="background:#1D2730;border:0.5px solid #2a3742;border-radius:1.4cqw;padding:1.6cqw 1.8cqw;overflow:hidden;min-height:0;display:flex;flex-direction:column;"><div style="font-size:1.05cqw;letter-spacing:.16em;color:#C49A4A;text-transform:uppercase;font-weight:700;">— Cash flow · in &amp; out</div><div style="font-family:var(--serif);font-size:1.9cqw;color:#EAF0F3;margin:.5cqw 0 .6cqw;">Where it went</div><div style="flex:1;min-height:0;"><svg viewBox="0 0 90 62" style="width:100%;height:100%;display:block" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M4.4,4 L31.6,4 L31.6,43.4 L4.4,43.4 Z" fill="#A69E8C" fill-opacity=".18"/><path d="M4.4,44 L31.6,44 L31.6,55.4 L4.4,55.4 Z" fill="#C49A4A" fill-opacity=".18"/><rect x="2" y="4" width="2.4" height="39.4" fill="#A69E8C"/><text x="6" y="8" font-size="2.9" fill="#C9D3DA" font-family="system-ui">Income</text><rect x="2" y="44" width="2.4" height="11.4" fill="#C49A4A"/><text x="6" y="48" font-size="2.9" fill="#C9D3DA" font-family="system-ui">Support</text><rect x="31.6" y="4" width="2.4" height="52" fill="#5B7385"/><path d="M34,4 C48.0,4 48.0,4 62,4 L62,17.52 C48.0,17.52 48.0,17.52 34,17.52 Z" fill="#A69E8C" fill-opacity="0.38"/><path d="M34,17.52 C48.0,17.52 48.0,18.42 62,18.42 L62,28.82 C48.0,28.82 48.0,27.92 34,27.92 Z" fill="#5B7385" fill-opacity="0.38"/><path d="M34,27.92 C48.0,27.92 48.0,29.720000000000002 62,29.720000000000002 L62,34.92 C48.0,34.92 48.0,33.120000000000005 34,33.120000000000005 Z" fill="#A07A93" fill-opacity="0.38"/><path d="M34,33.120000000000005 C48.0,33.120000000000005 48.0,35.82 62,35.82 L62,39.980000000000004 C48.0,39.980000000000004 48.0,37.28 34,37.28 Z" fill="#7F9A92" fill-opacity="0.38"/><path d="M34,37.28 C48.0,37.28 48.0,40.88 62,40.88 L62,45.040000000000006 C48.0,45.040000000000006 48.0,41.44 34,41.44 Z" fill="#C77E68" fill-opacity="0.38"/><path d="M34,41.44 C48.0,41.44 48.0,45.940000000000005 62,45.940000000000005 L62,49.06 C48.0,49.06 48.0,44.559999999999995 34,44.559999999999995 Z" fill="#C49A4A" fill-opacity="0.38"/><path d="M34,44.559999999999995 C48.0,44.559999999999995 48.0,49.96000000000001 62,49.96000000000001 L62,61.400000000000006 C48.0,61.400000000000006 48.0,56.0 34,56.0 Z" fill="#8FA982" fill-opacity="0.38"/><rect x="62" y="4.0" width="2.4" height="12.9" fill="#A69E8C"/><rect x="62" y="18.4" width="2.4" height="9.8" fill="#5B7385"/><rect x="62" y="29.7" width="2.4" height="4.6" fill="#A07A93"/><rect x="62" y="35.8" width="2.4" height="3.6" fill="#7F9A92"/><rect x="62" y="40.9" width="2.4" height="3.6" fill="#C77E68"/><rect x="62" y="45.9" width="2.4" height="2.5" fill="#C49A4A"/><rect x="62" y="50.0" width="2.4" height="10.8" fill="#8FA982"/><text x="66" y="11.9" font-size="2.9" fill="#C9D3DA" font-family="system-ui">Other</text><text x="66" y="24.7" font-size="2.9" fill="#C9D3DA" font-family="system-ui">Business</text><text x="66" y="33.4" font-size="2.9" fill="#C9D3DA" font-family="system-ui">Shopping</text><text x="66" y="39.0" font-size="2.9" fill="#C9D3DA" font-family="system-ui">Health</text><text x="66" y="44.1" font-size="2.9" fill="#C9D3DA" font-family="system-ui">Food</text><text x="66" y="48.6" font-size="2.9" fill="#C9D3DA" font-family="system-ui">Utilities</text><text x="66" y="56.8" font-size="2.9" fill="#C9D3DA" font-family="system-ui">Saved</text></svg></div></div>
-            <div style="background:#1D2730;border:0.5px solid #2a3742;border-radius:1.4cqw;padding:1.6cqw 1.8cqw;overflow:hidden;min-height:0;border-left:.5cqw solid #C49A4A;display:flex;flex-direction:column;">
-              <div style="display:flex;align-items:center;gap:1.2cqw;"><span style="font-family:var(--serif);font-size:1.9cqw;color:#EAF0F3;">AI insights</span><span style="font-size:1.05cqw;color:#C49A4A;border:0.5px solid rgba(196,154,74,.5);border-radius:.6cqw;padding:.3cqw .9cqw;">Claude</span></div>
-              <div style="font-size:1.1cqw;color:#7C919E;margin-top:.5cqw;">Reads your spend summary. No raw transactions leave your browser.</div>
-              <div style="display:flex;gap:1cqw;margin:1.3cqw 0;"><span style="font-size:1.2cqw;font-weight:700;color:#EDE7DA;background:#33424E;border-radius:.8cqw;padding:.8cqw 1.4cqw;">✨ Refresh digest</span><span style="font-size:1.2cqw;font-weight:700;color:#C49A4A;border:0.5px solid rgba(196,154,74,.5);border-radius:.8cqw;padding:.8cqw 1.4cqw;">Deep analysis ↓</span></div>
-              <div style="font-size:1.3cqw;line-height:1.6;color:#C9D3DA;">Three subscriptions renewed this month that you haven&rsquo;t used since spring, about <span style="color:#EAF0F3;font-weight:700">$38/mo</span> you could cut today. Grocery spending at the co-op is up <span style="color:#C77E68">22%</span> over your 3-month average, mostly smaller, more frequent trips. Everything else is on pace, and runway holds at <span style="color:#EAF0F3;font-weight:700">7.5 months</span>.</div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="card-body">
-      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;gap:8px;">
-        <span style="font-size:10px;color:var(--blue2);letter-spacing:.08em;text-transform:uppercase;">Access to stability</span>
-        <span style="display:inline-flex;align-items:center;gap:5px;font-size:10px;color:var(--blue2);letter-spacing:.05em;white-space:nowrap;"><span style="width:6px;height:6px;border-radius:50%;background:var(--blue);box-shadow:0 0 8px var(--blue);"></span>Active Development</span>
-      </div>
-      <div class="case-title" style="font-size:22px;margin-bottom:8px;">Liquidity</div>
-      <p style="font-size:13px;color:var(--tx2);line-height:1.65;margin-bottom:8px;"><strong style="color:var(--rose2);font-weight:500;">Financial resilience should be designed, not improvised.</strong> Personal-finance tools optimize wealth accumulation, not surviving uncertainty.</p>
-      <p style="font-size:13px;color:var(--tx2);line-height:1.65;margin-bottom:14px;">A financial operating system for navigating unemployment and rebuilding stability &mdash; spending pace, upcoming bills, and real runway, computed privately in the browser.</p>
-      <div class="build-preview" data-label="Liquidity preview">
-        <img src="liquidity-preview.png" alt="Liquidity — personal-finance clarity preview" loading="lazy" onerror="this.parentElement.classList.add('empty');this.remove();">
-      </div>
-      <div class="pill-row">
-        <span class="htag muted">Behavioral econ</span><span class="htag muted">Dashboard design</span><span class="htag muted">Product strategy</span>
-      </div>
-      </div>
-    </div>
+    </article>
 
   </div>
-  <p style="font-size:13px;color:var(--tx3);line-height:1.8;max-width:660px;margin-top:30px;">Double Cup improves access to belonging, and its intelligence layer makes that belonging fundable. JobQuest improves access to opportunity. Liquidity improves access to financial stability. Different domains &mdash; same product philosophy.</p>
+</section>
+
+<section id="kernel-lab" class="klab">
+  <div class="klab-wrap">
+    <div class="klab-left">
+      <div class="section-eyebrow">what I&rsquo;m building now</div>
+      <img class="klab-wordmark" src="assets/kernel-lab-wordmark-brass.svg" alt="Kernel Lab" width="1360" height="456">
+      <p class="klab-lead">At Kernel Collective, I started Kernel Lab to help founder-led businesses build the websites, back-office tools and AI workflows behind how they already work.</p>
+      <ol class="klab-steps">
+        <li><span>01</span>See one.</li>
+        <li><span>02</span>Do one.</li>
+        <li><span>03</span>Teach one.</li>
+      </ol>
+      <p class="klab-sub">I build the first version alongside the founder, then we work through a playbook so they can run and improve it themselves.</p>
+      <div class="klab-cta">
+        <a class="btn btn-jobquest" href="https://kernel-collective.com/Lab.html#scan" target="_blank" rel="noopener">Try the Opportunity Scan &#8599;</a>
+        <a class="btn btn-ghost" href="https://kernel-collective.com/Lab.html" target="_blank" rel="noopener">Visit Kernel Lab &#8599;</a>
+      </div>
+    </div>
+    <div class="klab-right fade-up">
+      <div class="klab-label">Back-office builds &middot; the screen each owner starts the day on</div>
+      <figure class="klab-row">
+        <svg class="card-bp" viewBox="0 0 380 480" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><circle class="sd bp-rot" cx="290" cy="70" r="54"/><circle class="s" cx="290" cy="70" r="38"/><path class="s" d="M290 10 v10 M290 120 v10 M230 70 h10 M340 70 h10"/><text class="st" x="246" y="148">R 54</text><path class="sd" d="M20 400 H360 M20 430 H360"/><path class="s" d="M40 395 v10 M120 395 v10 M200 395 v10 M280 395 v10"/><text class="st" x="296" y="452">FIG. 01</text><path class="sg bp-extra" d="M20 20 h18 M20 20 v18 M360 460 h-18 M360 460 v-18"/></svg>
+        <div class="klab-img"><img src="assets/lunisa-studio-desk.webp" alt="Lunisa Arts Art Camp HQ overview: requests to confirm, new inquiries, forms owed, tuition, and seats by camp week" loading="lazy" width="1280" height="720"></div>
+        <figcaption><span class="klab-client">Lunisa Arts Summer Camp</span><strong>Art Camp HQ</strong>Enrollments, camp weeks, forms owed and tuition in one view, with a Today Board for check-in and pickup.</figcaption>
+      </figure>
+      <figure class="klab-row">
+        <svg class="card-bp" viewBox="0 0 380 480" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path class="s" d="M24 60 h120 v70 h-120 z M24 86 h120"/><circle class="sd bp-rot" cx="300" cy="380" r="62"/><circle class="sg" cx="300" cy="380" r="6"/><path class="sd" d="M150 95 L250 330"/><text class="st" x="30" y="150">SECT A-A</text><text class="st" x="250" y="460">02 / 04</text><path class="sg bp-extra" d="M20 20 h18 M20 20 v18 M360 460 h-18 M360 460 v-18"/></svg>
+        <div class="klab-img"><img src="assets/moberg-the-desk.webp" alt="Matt Moberg Studio Desk: The Desk, with the business of making, the palette of requests and follow-ups, and what is next on the desk" loading="lazy" width="1280" height="720"></div>
+        <figcaption><span class="klab-client">Matt Moberg, independent artist</span><strong>Studio Desk</strong>Commissions, follow-ups, deliveries, shop sales and invoices for a working studio, laid out like the studio itself.</figcaption>
+      </figure>
+      <figure class="klab-row">
+        <svg class="card-bp" viewBox="0 0 380 480" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><circle class="sd bp-rot" cx="290" cy="70" r="54"/><circle class="s" cx="290" cy="70" r="38"/><path class="s" d="M290 10 v10 M290 120 v10 M230 70 h10 M340 70 h10"/><text class="st" x="246" y="148">R 54</text><path class="sd" d="M20 400 H360 M20 430 H360"/><path class="s" d="M40 395 v10 M120 395 v10 M200 395 v10 M280 395 v10"/><text class="st" x="296" y="452">FIG. 03</text><path class="sg bp-extra" d="M20 20 h18 M20 20 v18 M360 460 h-18 M360 460 v-18"/></svg>
+        <div class="klab-img"><img src="assets/flightdeck-rfq-board.webp" alt="Flight Deck RFQ board for North Ventures: request pipeline, requests by stage, estimate movement and orders in flight" loading="lazy" width="1280" height="720"></div>
+        <figcaption><span class="klab-client">North Ventures, aviation parts</span><strong>Flight Deck</strong>The RFQ board for a parts broker: every request by stage, what&rsquo;s priced, what&rsquo;s out, and orders in flight.</figcaption>
+      </figure>
+    </div>
+  </div>
 </section>
 
 <section id="value">
@@ -828,10 +749,11 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
       <p style="margin-bottom:20px">Went back to the U of M for an <strong class="gold">MBA in Medical Industry Leadership</strong>, then joined the <strong>Technology Commercialization office</strong>, helping researchers move promising ideas toward viable products through market assessment, regulatory strategy, and financial modeling. From there I led commercialization strategy for PFAS remediation technology at <strong>Claros Technologies</strong>, then moved into behavioral health product strategy at <strong>Aetna / CVS Health</strong>.</p>
       <p style="margin-bottom:20px">At CVS, my work crossed product, analytics, brand, sales, and account leadership. I repositioned a legacy employee assistance program, built a digital care-navigation experience, and led development of a client-facing behavioral health analytics platform.</p>
       <p style="margin-bottom:20px">My first real AI work came out of Access Plus. Part of our product planning was sitting with data science to figure out where AI could actually help, like triage routing and call center load, and what the data needed to look like first. We didn't call it AI readiness at the time. Looking back, that's what it was. Now I build with AI every day: the tools and concepts in this portfolio came out of AI-assisted workflows, from discovery and synthesis through prototyping and shipping.</p>
+      <p style="margin-bottom:20px">Since May 2026 I&rsquo;ve run Kernel Lab at Kernel Collective, building back-office tools with founder-led businesses and teaching them to run what we build. Flight Deck, a quoting workspace for an aviation-parts broker, put my years selling aircraft parts to work in a new way.</p>
       <p>Now: a senior product and growth leader working at the intersection of strategy, storytelling, technology, and human need. I build <strong class="plain">platforms that help people navigate the hardest moments in health</strong>, where the stakes are real and the product craft has to match. Those same instincts extend naturally into medtech, and into the broader work of helping people navigate complexity and make meaningful progress.</p>
     </div>
     <div class="timeline">
-      <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2002 – 2009</div><div class="tl-role">Family Business</div><div class="tl-co">Dan&rsquo;s Fan City · ceiling fan retail</div></div>
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2002 – 2012</div><div class="tl-role">Family Business</div><div class="tl-co">Dan&rsquo;s Fan City · ceiling fan retail</div></div>
       <div class="tl-item"><div class="tl-dot gold"></div><div class="tl-year">2009</div><div class="tl-role">BS Biomedical Sciences</div><div class="tl-co">University of Minnesota · Visible Heart Lab</div></div>
       <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2009 – 2017</div><div class="tl-role">Consultative Sales &amp; Training</div><div class="tl-co">Various companies</div></div>
       <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2017 – 2019</div><div class="tl-role">Business Development &amp; Producer</div><div class="tl-co">Motion 117</div></div>
@@ -839,45 +761,7 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
       <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2020 – 2021</div><div class="tl-role">Venture Center Associate</div><div class="tl-co">UMN Office of Technology Commercialization</div></div>
       <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2021 – 2023</div><div class="tl-role">Technical Product Manager</div><div class="tl-co">Claros Technologies</div></div>
       <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2023 – 2026</div><div class="tl-role">Senior Manager, Digital Product</div><div class="tl-co">Aetna · CVS Health</div></div>
-    </div>
-  </div>
-</section>
-
-<section id="work">
-  <div class="section-eyebrow">case studies</div>
-  <h2 class="section-title">Problems worth <em>solving.</em></h2>
-  <p class="section-lead">Two case studies that shaped how I think about product — each one a different kind of hard.</p>
-  <div class="cases-grid fade-up">
-    <div class="case-card static accent-blue">
-      <span class="case-index">01</span>
-      <span class="case-tag tag-blue">0→1 build</span>
-      <div class="case-title">Access Plus</div>
-      <div class="case-summary">Legacy EAP with broken access. Members waited weeks to connect with care. Built a care navigation and scheduling platform from scratch, inside a large health system, against competing priorities.</div>
-      <div class="case-metrics">
-        <div class="case-metric"><div class="case-metric-num">48hr</div><div class="case-metric-label">time-to-care (was weeks)</div></div>
-        <div class="case-metric"><div class="case-metric-num">NPS+</div><div class="case-metric-label">double-digit lift, 6 months</div></div>
-        <div class="case-metric"><div class="case-metric-num">8%</div><div class="case-metric-label">reduction in unused auths</div></div>
-      </div>
-      <ul class="case-highlights">
-        <li>Led discovery across clinical, ops &amp; account stakeholders to find the highest-leverage fix</li>
-        <li>1,000+ automated monthly touchpoints, cutting unused authorizations</li>
-        <li>Delivered inside a HIPAA-regulated, enterprise-reporting environment</li>
-      </ul>
-    </div>
-    <div class="case-card static accent-teal">
-      <span class="case-index">02</span>
-      <span class="case-tag tag-teal">analytics platform</span>
-      <div class="case-title">Behavioral Health Analytics</div>
-      <div class="case-summary">Enterprise health clients needed to evaluate program performance, but data was siloed, inconsistent, and hard to act on. Led the build of the platform that changed that.</div>
-      <div class="case-metrics">
-        <div class="case-metric"><div class="case-metric-num" style="font-size:16px;line-height:1.2">Enterprise</div><div class="case-metric-label">national + mid-market</div></div>
-        <div class="case-metric"><div class="case-metric-num">0→1</div><div class="case-metric-label">real-time insights platform</div></div>
-      </div>
-      <ul class="case-highlights">
-        <li>Unified disparate member &amp; clinical data into one schema and quality pipeline</li>
-        <li>Launched in Tableau on a new data warehouse designed to support the AI work planned for the next phase</li>
-        <li>Powered pricing &amp; go-to-market decisions at national scale</li>
-      </ul>
+      <div class="tl-item"><div class="tl-dot gold"></div><div class="tl-year">2026 – Present</div><div class="tl-role">AI Implementation &amp; Training Lead</div><div class="tl-co">Kernel Collective · Kernel Lab</div></div>
     </div>
   </div>
 </section>
@@ -935,6 +819,38 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
   </div>
 </section>
 
+<section id="builds" class="pbuilds">
+  <div class="section-eyebrow">more builds</div>
+  <h2 class="section-title">Built on my own <em>time.</em></h2>
+  <p class="section-lead">Three products I built end to end, using AI as a working tool.</p>
+  <div class="pb-grid fade-up">
+    <a class="pb-card" href="https://doublecupcoffeeco.com/" target="_blank" rel="noopener">
+      <svg class="card-bp" viewBox="0 0 380 480" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path class="s" d="M24 60 h120 v70 h-120 z M24 86 h120"/><circle class="sd bp-rot" cx="300" cy="380" r="62"/><circle class="sg" cx="300" cy="380" r="6"/><path class="sd" d="M150 95 L250 330"/><text class="st" x="30" y="150">SECT A-A</text><text class="st" x="250" y="460">04 / 04</text><path class="sg bp-extra" d="M20 20 h18 M20 20 v18 M360 460 h-18 M360 460 v-18"/></svg>
+      <div class="pb-thumb"><img src="assets/doublecup-thumb.webp" alt="Double Cup Connector Shop window" loading="lazy" width="520" height="325"></div>
+      <span class="pb-tag">Belonging &middot; Concept + prototype</span>
+      <h3>Double Cup</h3>
+      <p>A community answer to loneliness (buy two cups, offer one), with decision support for health plans behind it.</p>
+      <span class="pb-go">doublecupcoffeeco.com &#8599;</span>
+    </a>
+    <a class="pb-card" href="https://jobquest.ryan-corcoran.com/" target="_blank" rel="noopener">
+      <svg class="card-bp" viewBox="0 0 380 480" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><circle class="sd bp-rot" cx="290" cy="70" r="54"/><circle class="s" cx="290" cy="70" r="38"/><path class="s" d="M290 10 v10 M290 120 v10 M230 70 h10 M340 70 h10"/><text class="st" x="246" y="148">R 54</text><path class="sd" d="M20 400 H360 M20 430 H360"/><path class="s" d="M40 395 v10 M120 395 v10 M200 395 v10 M280 395 v10"/><text class="st" x="296" y="452">FIG. 01</text><path class="sg bp-extra" d="M20 20 h18 M20 20 v18 M360 460 h-18 M360 460 v-18"/></svg>
+      <div class="pb-thumb"><img src="assets/jobquest-focus.webp" alt="JobQuest search workspace" loading="lazy" width="900" height="473"></div>
+      <span class="pb-tag">Opportunity &middot; Live</span>
+      <h3>JobQuest</h3>
+      <p>A job search workspace I released free, with a setup guide written for people building for the first time.</p>
+      <span class="pb-go">jobquest.ryan-corcoran.com &#8599;</span>
+    </a>
+    <a class="pb-card" href="https://liquidity.ryan-corcoran.com/" target="_blank" rel="noopener">
+      <svg class="card-bp" viewBox="0 0 380 480" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path class="s" d="M24 60 h120 v70 h-120 z M24 86 h120"/><circle class="sd bp-rot" cx="300" cy="380" r="62"/><circle class="sg" cx="300" cy="380" r="6"/><path class="sd" d="M150 95 L250 330"/><text class="st" x="30" y="150">SECT A-A</text><text class="st" x="250" y="460">02 / 04</text><path class="sg bp-extra" d="M20 20 h18 M20 20 v18 M360 460 h-18 M360 460 v-18"/></svg>
+      <div class="pb-thumb"><img src="assets/liquidity-preview.webp" alt="Liquidity cash-flow dashboard preview" loading="lazy" width="900" height="473"></div>
+      <span class="pb-tag">Stability &middot; In development</span>
+      <h3>Liquidity</h3>
+      <p>A private, in-browser cash-flow planner for spending pace, upcoming bills and runway.</p>
+      <span class="pb-go">liquidity.ryan-corcoran.com &#8599;</span>
+    </a>
+  </div>
+</section>
+
 <section id="contact">
   <div class="section-eyebrow">get in touch</div>
   <h2 class="section-title">Let's talk about<br>what you're <em>building.</em></h2>
@@ -985,7 +901,6 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
     <div class="contact-link-row" style="cursor:default"><span class="contact-link-icon">◎</span><span class="contact-link-label">Location</span><span class="contact-link-val">Minneapolis · hybrid</span></div>
   </div>
 </section>
-
 
 <footer>
   <span class="footer-name">Ryan Corcoran</span>

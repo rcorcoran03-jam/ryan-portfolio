@@ -5,6 +5,8 @@ Everything that goes live is in this folder, and only this folder.
 ```
 deploy/
   index.html               the site (single file; headshot embedded)
+  resume.html              web resume (linked from the hero and nav; print to PDF)
+  assets/                  Kernel Lab wordmark, work snapshots, build thumbnails (.webp)
   og-image.jpg             link-preview image (LinkedIn, iMessage, Slack)
   jobquest-focus.png       JobQuest build card image
   liquidity-preview.png    Liquidity build card image
