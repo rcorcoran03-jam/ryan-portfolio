@@ -1,5 +1,8 @@
 <!DOCTYPE html>
-<!-- portfolio v6_16 (2026-11-20): Opportunity Scan card uses a split-screen image (Kernel Lab hero | scan form, gold divider); contact lead rewritten -->
+<!-- portfolio v6_19 (2026-11-20): Kernel Lab section is one card in Kernel brand colors (green, brass, ivory, Bitter + DM Mono), three builds inside; snapshots re-rendered on green -->
+<!-- prev v6_18 (2026-11-20): fit checker shows the lane and requirement-to-evidence matches (server prompt opened to product, AI implementation & training, sales & partnerships, customer success); card copy updated -->
+<!-- prev v6_17 (2026-11-20): Flight Deck card and the three Kernel Lab rows use the same desktop-window treatment as the Opportunity Scan image; Kernel row tiles lose their own border -->
+<!-- prev v6_16 (2026-11-20): Opportunity Scan card uses a split-screen image (Kernel Lab hero | scan form, gold divider); contact lead rewritten -->
 <!-- prev v6_15 (2026-11-19): sections run full width and align with the hero/nav (48px gutter) instead of a centered 1200px column; More builds moved below Skills; Lunisa row renamed Art Camp HQ -->
 <!-- prev v6_14 (2026-11-19): cards get gradient + blueprint backgrounds and full-bleed images; Flight Deck card uses cockpit panels, scan card uses brief-in-context; Kernel Lab is a one-screen 1/3 + 2/3 layout with stacked rows; resume without accents -->
 <!-- prev v6_13 (2026-11-19): Selected work leads (Flight Deck, Opportunity Scan, Access Plus, Aetna analytics + data science); new Kernel Lab section with wordmark, scan link and three back-office snapshots; personal builds condensed to three small cards below; hero summary + resume link; Dan's Fan City 2002-2012; Kernel timeline entry -->
@@ -38,7 +41,7 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F1B2D'/%3E%3Cpolygon points='16,3 17.8,10.2 24.5,7.5 20.5,13.5 27.5,15.5 20.5,17.5 24.5,23.5 17.8,20.8 16,28 14.2,20.8 7.5,23.5 11.5,17.5 4.5,15.5 11.5,13.5 7.5,7.5 14.2,10.2' fill='%236BA3C8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Bitter:ital,wght@0,300;0,400;1,400&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
 <style>
 :root {
   --bg:#0F1B2D;--bg2:#162030;--bg3:#1A2535;--bg4:#1E2C3F;
@@ -209,7 +212,7 @@ section{padding:80px 48px;border-top:0.5px solid var(--border);max-width:none;ma
 .skill-chip[data-cat="domain"].lit{border-color:rgba(201,150,26,.55);background:rgba(201,150,26,.1);}
 .skill-chip[data-cat="leadership"].lit{border-color:rgba(196,132,143,.55);background:rgba(196,132,143,.1);}
 .skill-chip[data-cat="medtech"].lit{border-color:rgba(107,163,200,.55);background:rgba(107,163,200,.1);}
-.fit-widget{background:var(--bg2);border:0.5px solid rgba(201,150,26,.2);border-left:2px solid var(--gold);border-radius:16px;padding:36px;position:relative;overflow:hidden;}
+.fit-widget{background:var(--bg2);border:0.5px solid rgba(201,150,26,.2);border-left:2px solid var(--gold);border-radius:16px;padding:36px;position:relative;overflow:hidden;overflow:clip;}
 .fit-widget::before{content:'';position:absolute;top:-60px;right:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(201,150,26,.10) 0%,transparent 70%);pointer-events:none;}
 .fit-intro{font-size:15px;color:var(--tx2);line-height:1.7;margin-bottom:24px;max-width:560px;}
 .fit-input-row{display:flex;gap:12px;margin-bottom:8px;}
@@ -368,7 +371,7 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 .value-chips-label{font-size:10px;color:var(--tx3);letter-spacing:.08em;text-transform:uppercase;margin:28px 0 10px;}
 .value-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px;}
 .value-chip{font-size:12px;color:var(--tx2);padding:7px 14px;border-radius:20px;background:var(--bg2);border:0.5px solid var(--border2);letter-spacing:.02em;}
-.value-fit-card{background:var(--bg2);border:0.5px solid var(--border);border-top:2px solid var(--blue);border-radius:12px;padding:28px;margin-top:24px;position:relative;overflow:hidden;}
+.value-fit-card{background:var(--bg2);border:0.5px solid var(--border);border-top:2px solid var(--blue);border-radius:12px;padding:28px;margin-top:24px;position:relative;overflow:hidden;overflow:clip;}
 /* Double Cup pair — two cards framed as one build */
 .dc-pair{grid-column:1/-1;position:relative;display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:14px 14px 16px;border:0.5px solid rgba(196,132,143,.30);border-radius:16px;background:linear-gradient(180deg,rgba(196,132,143,.05),rgba(196,132,143,.015));}
 .dc-pair-head{grid-column:1/-1;display:flex;align-items:center;gap:12px;padding:2px 4px 0;}
@@ -423,7 +426,7 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 .klab-right{display:flex;flex-direction:column;gap:12px;}
 .klab-label{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--tx3);margin-bottom:2px;}
 .klab-row{margin:0;border-radius:12px;padding:10px;display:grid;grid-template-columns:minmax(0,46%) minmax(0,1fr);gap:22px;align-items:center;}
-.klab-img{position:relative;z-index:1;border-radius:8px;overflow:hidden;border:0.5px solid var(--border2);background:#0B1524;}
+.klab-img{position:relative;z-index:1;border-radius:8px;overflow:hidden;background:#0D1726;}
 .klab-img img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:left top;}
 .klab-row figcaption{position:relative;z-index:1;font-size:13px;line-height:1.6;color:var(--tx2);padding-right:10px;}
 .klab-row figcaption strong{display:block;font-family:var(--serif);font-weight:400;font-size:19px;color:var(--tx);margin:2px 0 4px;}
@@ -439,6 +442,47 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 .pb-go{margin:auto 4px 0;font-size:12px;color:var(--gold2);letter-spacing:.03em;}
 @media(max-width:1000px){.klab-wrap{grid-template-columns:1fr;gap:28px;}.klab-wordmark{max-width:300px;}}
 @media(max-width:768px){.sw-grid,.pb-grid{grid-template-columns:1fr;}.sw-body{padding:20px 20px 22px;}.part-flow{grid-template-columns:1fr 1fr;row-gap:12px;}.klab-row{grid-template-columns:1fr;gap:12px;padding:10px 10px 14px;}.klab-row figcaption{padding:0 6px;}}
+
+/* v6_18 fit checker: lane + requirement-to-evidence matches */
+.fit-lane{display:inline-block;font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:10px;background:rgba(201,150,26,.12);color:var(--gold2);border:0.5px solid rgba(201,150,26,.32);margin-bottom:12px;}
+.fit-matches-label{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--tx3);margin-bottom:8px;}
+.fit-matches{list-style:none;margin:0 0 4px;padding:0;display:grid;gap:8px;}
+.fit-matches li{display:grid;grid-template-columns:minmax(140px,30%) 1fr;gap:14px;font-size:13px;line-height:1.55;padding:9px 12px;background:var(--bg4);border-radius:8px;}
+.fit-matches li strong{color:var(--tx);font-weight:500;}
+.fit-matches li span{color:var(--tx2);}
+@media(max-width:768px){.fit-matches li{grid-template-columns:1fr;gap:2px;}}
+
+/* v6_19 Kernel Lab card in Kernel brand colors */
+.klab{--k-g:#2F3F36;--k-g2:#3E5045;--k-brass:#D2AA5A;--k-brass-t:#D9B872;--k-rule:rgba(210,170,90,.32);--k-ivory:#FBF8EF;--k-ivory2:#F4EFE2;--k-sage:#C9D1BC;--k-serif:'Bitter',Georgia,serif;--k-mono:'DM Mono',ui-monospace,Menlo,monospace;}
+.klab-card{position:relative;overflow:hidden;max-width:1440px;border-radius:20px;padding:44px 44px 40px;background:radial-gradient(900px 600px at 85% -10%,rgba(62,80,69,.95),transparent 70%),var(--k-g);border:1px solid var(--k-rule);box-shadow:0 30px 70px -34px rgba(0,0,0,.8);}
+.klab-rings{position:absolute;width:760px;height:760px;right:-220px;top:-240px;stroke:rgba(210,170,90,.10);stroke-width:1;pointer-events:none;}
+.klab-card .klab-wrap{position:relative;z-index:1;max-width:none;}
+.klab-card .klab-wordmark{max-width:320px;margin:0 0 24px -4px;}
+.klab-card .klab-lead{font-family:var(--k-serif);font-weight:300;font-size:19px;line-height:1.55;color:var(--k-ivory);}
+.klab-card .klab-steps{border-top-color:var(--k-rule);gap:20px;}
+.klab-card .klab-steps li{font-family:var(--k-serif);font-weight:300;color:var(--k-brass-t);font-size:21px;}
+.klab-card .klab-steps li span{font-family:var(--k-mono);color:rgba(201,209,188,.7);}
+.klab-card .klab-sub{color:var(--k-sage);}
+.klab-card .klab-cta .btn{border-radius:999px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:12px 20px;}
+.klab-card .klab-cta .btn-jobquest{background:var(--k-brass);color:#23302A;border:1px solid var(--k-brass);box-shadow:none;}
+.klab-card .klab-cta .btn-jobquest:hover{background:var(--k-brass-t);}
+.klab-card .klab-cta .btn-ghost{background:transparent;color:var(--k-brass-t);border:1px solid var(--k-rule);}
+.klab-card .klab-cta .btn-ghost:hover{border-color:var(--k-brass);}
+.klab-card .klab-label{font-family:var(--k-mono);color:rgba(201,209,188,.75);letter-spacing:.16em;}
+.klab-card .klab-row{background:rgba(251,248,239,.035);border:1px solid rgba(210,170,90,.20);box-shadow:none;}
+.klab-card .klab-row:hover{border-color:rgba(210,170,90,.5);background:rgba(251,248,239,.06);box-shadow:none;}
+.klab-card .klab-img{background:#29382F;}
+.klab-card .klab-client{font-family:var(--k-mono);color:var(--k-brass-t);letter-spacing:.14em;}
+.klab-card .klab-row figcaption{color:rgba(244,239,226,.72);}
+.klab-card .klab-row figcaption strong{font-family:var(--k-serif);font-weight:400;color:var(--k-ivory);font-size:20px;}
+.klab{padding-top:40px;padding-bottom:44px;}
+.klab > .section-eyebrow{margin-bottom:16px;}
+.klab-card{padding:32px 36px 30px;}
+.klab-card .klab-right{gap:10px;}
+.klab-card .klab-row{padding:8px;grid-template-columns:minmax(0,40%) minmax(0,1fr);}
+.klab-card .klab-wordmark{max-width:290px;margin-bottom:20px;}
+.klab-card .klab-lead{font-size:18px;}
+@media(max-width:768px){.klab-card{padding:26px 18px 22px;border-radius:16px;}.klab-card .klab-row{grid-template-columns:1fr;padding:8px 8px 14px;}.klab-rings{width:520px;height:520px;right:-240px;top:-200px;}}
 </style>
 </head>
 <body>
@@ -566,7 +610,7 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
     <article class="sw-card">
       <svg class="card-bp" viewBox="0 0 380 480" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path class="s" d="M24 60 h120 v70 h-120 z M24 86 h120"/><circle class="sd bp-rot" cx="300" cy="380" r="62"/><circle class="sg" cx="300" cy="380" r="6"/><path class="sd" d="M150 95 L250 330"/><text class="st" x="30" y="150">SECT A-A</text><text class="st" x="250" y="460">02 / 04</text><path class="sg bp-extra" d="M20 20 h18 M20 20 v18 M360 460 h-18 M360 460 v-18"/></svg>
       <figure class="sw-media">
-        <img src="assets/kernel-lab-split.webp" alt="Kernel Lab split view: the Kernel Lab homepage hero on the left, and the Opportunity Scan form with how a scan thinks on the right" loading="lazy" width="1400" height="787">
+        <img src="assets/kernel-lab-split.webp" alt="Kernel Lab on two screens: the homepage hero on a phone, and the Opportunity Scan form with how a scan thinks in a desktop browser" loading="lazy" width="1400" height="787">
       </figure>
       <div class="sw-body">
         <span class="case-tag tag-gold">Kernel Lab &middot; Small business implementation</span>
@@ -624,9 +668,11 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 </section>
 
 <section id="kernel-lab" class="klab">
+  <div class="section-eyebrow">what I&rsquo;m building now</div>
+  <div class="klab-card">
+    <svg class="klab-rings" viewBox="0 0 600 600" fill="none" aria-hidden="true" focusable="false"><circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="240"/><circle cx="300" cy="300" r="190"/><circle cx="300" cy="300" r="140"/><circle cx="300" cy="300" r="90"/><circle cx="300" cy="300" r="40"/><path d="M300 0v600M0 300h600"/></svg>
   <div class="klab-wrap">
     <div class="klab-left">
-      <div class="section-eyebrow">what I&rsquo;m building now</div>
       <img class="klab-wordmark" src="assets/kernel-lab-wordmark-brass.svg" alt="Kernel Lab" width="1360" height="456">
       <p class="klab-lead">At Kernel Collective, I started Kernel Lab to help founder-led businesses build the websites, back-office tools and AI workflows behind how they already work.</p>
       <ol class="klab-steps">
@@ -643,21 +689,19 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
     <div class="klab-right fade-up">
       <div class="klab-label">Back-office builds &middot; the screen each owner starts the day on</div>
       <figure class="klab-row">
-        <svg class="card-bp" viewBox="0 0 380 480" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><circle class="sd bp-rot" cx="290" cy="70" r="54"/><circle class="s" cx="290" cy="70" r="38"/><path class="s" d="M290 10 v10 M290 120 v10 M230 70 h10 M340 70 h10"/><text class="st" x="246" y="148">R 54</text><path class="sd" d="M20 400 H360 M20 430 H360"/><path class="s" d="M40 395 v10 M120 395 v10 M200 395 v10 M280 395 v10"/><text class="st" x="296" y="452">FIG. 01</text><path class="sg bp-extra" d="M20 20 h18 M20 20 v18 M360 460 h-18 M360 460 v-18"/></svg>
         <div class="klab-img"><img src="assets/lunisa-studio-desk.webp" alt="Lunisa Arts Art Camp HQ overview: requests to confirm, new inquiries, forms owed, tuition, and seats by camp week" loading="lazy" width="1280" height="720"></div>
         <figcaption><span class="klab-client">Lunisa Arts Summer Camp</span><strong>Art Camp HQ</strong>Enrollments, camp weeks, forms owed and tuition in one view, with a Today Board for check-in and pickup.</figcaption>
       </figure>
       <figure class="klab-row">
-        <svg class="card-bp" viewBox="0 0 380 480" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path class="s" d="M24 60 h120 v70 h-120 z M24 86 h120"/><circle class="sd bp-rot" cx="300" cy="380" r="62"/><circle class="sg" cx="300" cy="380" r="6"/><path class="sd" d="M150 95 L250 330"/><text class="st" x="30" y="150">SECT A-A</text><text class="st" x="250" y="460">02 / 04</text><path class="sg bp-extra" d="M20 20 h18 M20 20 v18 M360 460 h-18 M360 460 v-18"/></svg>
         <div class="klab-img"><img src="assets/moberg-the-desk.webp" alt="Matt Moberg Studio Desk: The Desk, with the business of making, the palette of requests and follow-ups, and what is next on the desk" loading="lazy" width="1280" height="720"></div>
         <figcaption><span class="klab-client">Matt Moberg, independent artist</span><strong>Studio Desk</strong>Commissions, follow-ups, deliveries, shop sales and invoices for a working studio, laid out like the studio itself.</figcaption>
       </figure>
       <figure class="klab-row">
-        <svg class="card-bp" viewBox="0 0 380 480" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><circle class="sd bp-rot" cx="290" cy="70" r="54"/><circle class="s" cx="290" cy="70" r="38"/><path class="s" d="M290 10 v10 M290 120 v10 M230 70 h10 M340 70 h10"/><text class="st" x="246" y="148">R 54</text><path class="sd" d="M20 400 H360 M20 430 H360"/><path class="s" d="M40 395 v10 M120 395 v10 M200 395 v10 M280 395 v10"/><text class="st" x="296" y="452">FIG. 03</text><path class="sg bp-extra" d="M20 20 h18 M20 20 v18 M360 460 h-18 M360 460 v-18"/></svg>
         <div class="klab-img"><img src="assets/flightdeck-rfq-board.webp" alt="Flight Deck RFQ board for North Ventures: request pipeline, requests by stage, estimate movement and orders in flight" loading="lazy" width="1280" height="720"></div>
         <figcaption><span class="klab-client">North Ventures, aviation parts</span><strong>Flight Deck</strong>The RFQ board for a parts broker: every request by stage, what&rsquo;s priced, what&rsquo;s out, and orders in flight.</figcaption>
       </figure>
     </div>
+  </div>
   </div>
 </section>
 
@@ -716,11 +760,11 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
   </div>
 
   <div class="value-fit-card" id="fit">
-    <div style="font-size:10px;letter-spacing:.08em;padding:3px 9px;border-radius:10px;background:rgba(107,163,200,.12);color:var(--blue2);border:0.5px solid rgba(107,163,200,.3);display:inline-block;margin-bottom:14px;">AI Product Strategy</div>
+    <div style="font-size:10px;letter-spacing:.08em;padding:3px 9px;border-radius:10px;background:rgba(107,163,200,.12);color:var(--blue2);border:0.5px solid rgba(107,163,200,.3);display:inline-block;margin-bottom:14px;">Role fit</div>
     <div style="font-family:var(--serif);font-size:20px;color:var(--tx);margin-bottom:10px;line-height:1.2;">See how I map to your role</div>
-    <p style="font-size:14px;color:var(--tx2);line-height:1.7;margin-bottom:16px;">Paste a job description and get a real-time analysis of how my background aligns &mdash; experience, domain match, and anything worth a closer look. It's a Claude integration I built, scoring against logic I designed.</p>
+    <p style="font-size:14px;color:var(--tx2);line-height:1.7;margin-bottom:16px;">Paste a job description for a product, AI implementation, sales or customer success role. You&rsquo;ll get a real-time read on which of those lanes it fits, where my experience lines up with its requirements, and anything worth a closer look. It&rsquo;s a Claude integration I built, scoring against logic I designed.</p>
     <div class="fit-widget fade-up">
-      <p class="fit-intro">Built this to make your life easier. Paste the JD below &mdash; you'll get an honest read on where there's genuine overlap, where there are gaps, and whether this conversation is worth having.</p>
+      <p class="fit-intro">Built this to make your life easier. Paste the JD below for an honest read on where there&rsquo;s genuine overlap, where there are gaps, and whether this conversation is worth having.</p>
       <div class="fit-input-row">
         <textarea class="fit-textarea" id="fit-jd" placeholder="Paste job description text here..."></textarea>
         <button class="fit-btn" id="fit-btn" onclick="runFit()">Analyze ↗</button>
@@ -948,7 +992,11 @@ async function runFit(){
     document.getElementById('fit-comp').textContent=r.salary||'';
     document.getElementById('fit-rationale').textContent=r.fitRationale||'';
     const mEl=document.getElementById('fit-match');
-    mEl.innerHTML=r.matchCriteria?`<strong>Key requirements:</strong> ${esc(r.matchCriteria)}`:'';
+    const lane=r.lane?`<span class="fit-lane">${esc(r.lane)}</span>`:'';
+    const ms=Array.isArray(r.matches)?r.matches.filter(m=>m&&m.requirement):[];
+    mEl.innerHTML=ms.length
+      ? `${lane}<div class="fit-matches-label">Where I match</div><ul class="fit-matches">${ms.map(m=>`<li><strong>${esc(m.requirement)}</strong><span>${esc(m.evidence||'')}</span></li>`).join('')}</ul>`
+      : (r.matchCriteria?`${lane}<strong>Key requirements:</strong> ${esc(r.matchCriteria)}`:lane);
     const fEl=document.getElementById('fit-flags');
     fEl.innerHTML=(r.closerLook||[]).map(f=>`<span class="fit-flag">⚑ ${esc(f)}</span>`).join('');
     document.getElementById('fit-news').style.display='none';
