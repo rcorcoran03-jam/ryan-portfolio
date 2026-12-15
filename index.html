@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<!-- portfolio v6_19 (2026-11-20): Kernel Lab section is one card in Kernel brand colors (green, brass, ivory, Bitter + DM Mono), three builds inside; snapshots re-rendered on green -->
+<!-- portfolio v6_20 (2026-12-14, rev 3: published; manual-baseline timing cells say "being timed" until Ryan's timed run): Flight Deck case study section (#flight-deck) after Selected work: one messy request end to end, reviewer controls, ambiguity rule, 15-request test set with failures, status labels. Gold dashed .ph spans are placeholders waiting on Ryan; remove all before publishing. Flight Deck card links to it -->
+<!-- prev v6_19 (2026-11-20): Kernel Lab section is one card in Kernel brand colors (green, brass, ivory, Bitter + DM Mono), three builds inside; snapshots re-rendered on green -->
 <!-- prev v6_18 (2026-11-20): fit checker shows the lane and requirement-to-evidence matches (server prompt opened to product, AI implementation & training, sales & partnerships, customer success); card copy updated -->
 <!-- prev v6_17 (2026-11-20): Flight Deck card and the three Kernel Lab rows use the same desktop-window treatment as the Opportunity Scan image; Kernel row tiles lose their own border -->
 <!-- prev v6_16 (2026-11-20): Opportunity Scan card uses a split-screen image (Kernel Lab hero | scan form, gold divider); contact lead rewritten -->
@@ -483,6 +484,40 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 .klab-card .klab-wordmark{max-width:290px;margin-bottom:20px;}
 .klab-card .klab-lead{font-size:18px;}
 @media(max-width:768px){.klab-card{padding:26px 18px 22px;border-radius:16px;}.klab-card .klab-row{grid-template-columns:1fr;padding:8px 8px 14px;}.klab-rings{width:520px;height:520px;right:-240px;top:-200px;}}
+/* ---- Flight Deck case study (v6_20) ---- */
+.fdc-wrap{max-width:1100px;}
+.fdc-status{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:12.5px;color:var(--tx2);margin:-24px 0 40px;}
+.lbl{display:inline-block;font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border-radius:8px;border:0.5px solid;white-space:nowrap;vertical-align:1px;}
+.lbl-built{color:var(--teal2);border-color:rgba(76,175,138,.4);background:rgba(76,175,138,.10);}
+.lbl-proto{color:var(--gold2);border-color:rgba(201,150,26,.45);background:rgba(201,150,26,.10);}
+.lbl-not{color:var(--tx2);border-color:var(--border2);background:transparent;}
+.lbl-look{color:var(--rose2);border-color:rgba(196,132,143,.4);background:rgba(196,132,143,.10);}
+.fdc-block{margin:0 0 56px;}
+.fdc-block h3{font-family:var(--serif);font-weight:400;font-size:clamp(21px,2.2vw,26px);color:var(--tx);margin-bottom:10px;}
+.fdc-block h3 .n{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:11px;color:var(--gold2);letter-spacing:.08em;margin-right:10px;vertical-align:4px;}
+.fdc-block>p{font-size:15px;color:var(--tx2);line-height:1.75;max-width:720px;margin-bottom:16px;}
+.fdc-mail{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:12.5px;line-height:1.65;color:var(--tx);background:#0B1524;border:0.5px solid var(--border2);border-radius:12px;padding:18px 20px;white-space:pre-wrap;max-width:720px;margin:0;}
+.fdc-mail .hd{color:var(--tx3);}
+.fdc-table-wrap{overflow-x:auto;border:0.5px solid var(--border2);border-radius:12px;background:rgba(22,32,48,.6);}
+.fdc-table{width:100%;border-collapse:collapse;font-size:13px;color:var(--tx2);}
+.fdc-table th{font-weight:500;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--tx3);text-align:left;padding:12px 14px;border-bottom:0.5px solid var(--border2);}
+.fdc-table td{padding:11px 14px;border-bottom:0.5px solid var(--border);vertical-align:top;line-height:1.5;}
+.fdc-table tr:last-child td{border-bottom:0;}
+.fdc-table td.mono{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:12px;color:var(--tx);white-space:nowrap;}
+.fdc-table td.num{text-align:right;font-variant-numeric:tabular-nums;color:var(--tx);}
+.fdc-table .why{display:block;font-size:12px;color:var(--tx3);}
+.fdc-steps{list-style:none;padding:0;margin:0;display:grid;gap:10px;max-width:860px;}
+.fdc-steps li{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:14px 0;border-top:0.5px solid var(--border2);font-size:14px;line-height:1.65;color:var(--tx2);}
+.fdc-steps li strong{color:var(--tx);font-weight:500;}
+.fdc-list{list-style:none;padding:0;margin:0;max-width:760px;}
+.fdc-list li{position:relative;padding:7px 0 7px 20px;font-size:14px;line-height:1.65;color:var(--tx2);}
+.fdc-list li::before{content:'';position:absolute;left:0;top:16px;width:8px;height:1px;background:var(--gold2);}
+.fdc-list li strong{color:var(--tx);font-weight:500;}
+.fdc-note{font-size:13px;color:var(--tx3);line-height:1.7;max-width:760px;margin-top:14px;}
+.fdc-take{border-left:2px solid var(--gold);padding:6px 0 6px 18px;font-size:15px;line-height:1.75;color:var(--tx);max-width:760px;margin-top:22px;}
+/* Placeholders: anything in .ph is waiting on Ryan. Remove every .ph before publishing. */
+.ph{background:rgba(201,150,26,.16);outline:1px dashed var(--gold2);outline-offset:1px;color:var(--gold2);padding:0 4px;border-radius:3px;}
+@media(max-width:768px){.fdc-steps li{grid-template-columns:1fr;gap:6px;}.fdc-status{margin-top:-16px;}}
 </style>
 </head>
 <body>
@@ -603,7 +638,7 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
           <li><strong>Quote</strong>See which lines the buyer accepts</li>
           <li><strong>Order</strong>Carry them into fulfillment</li>
         </ol>
-        <a class="sw-link" href="#kernel-lab">See it in Kernel Lab &darr;</a>
+        <a class="sw-link" href="#flight-deck">Follow one request end to end &darr;</a>
       </div>
     </article>
 
@@ -664,6 +699,135 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
       </div>
     </article>
 
+  </div>
+</section>
+
+<section id="flight-deck" class="fdc">
+  <div class="fdc-wrap">
+  <div class="section-eyebrow">case study &middot; flight deck</div>
+  <h2 class="section-title">One messy parts request, <em>end to end.</em></h2>
+  <p class="section-lead">Flight Deck is the quoting workspace I built with North Ventures, an aviation-parts broker. Rather than another dashboard, here is one request the way buyers really send them: what Flight Deck does on its own, where a person takes over, and how it held up on a test set, failures included.</p>
+  <div class="fdc-status">
+    <span><span class="lbl lbl-built">Built</span> works in the current build</span>
+    <span><span class="lbl lbl-proto">Prototype</span> partly built, not finished</span>
+    <span><span class="lbl lbl-not">Not built</span> next</span>
+    <span>Where it runs today: an invite-only preview on fictional data. North Ventures starts using it on real requests in December 2026.</span>
+  </div>
+
+  <div class="fdc-block fade-up">
+    <h3><span class="n">01</span>The request</h3>
+    <p>An AOG (aircraft on ground) email from a maintenance controller. It&rsquo;s written in a hurry, two parts share one sentence, one quantity is a range, and the signature carries a phone number that looks a lot like a part number. Names and part numbers are made up.</p>
+<pre class="fdc-mail"><span class="hd">From: Tom Becker &lt;tom@northstarair.test&gt;
+Subject: AOG - need parts today</span>
+
+Hi team,
+
+AOG in Anchorage. We need 6 of FD-6105 OH and 2 x FD-1094 NE.
+Also 3-4 pcs of PL-2210, whatever you have.
+Certs: 8130-3 required on all.
+Ship to: Anchorage AK
+
+Tom Becker
+Maintenance Control
+Tel 907-555-0188</pre>
+  </div>
+
+  <div class="fdc-block fade-up">
+    <h3><span class="n">02</span>What Flight Deck proposes, and what the reviewer does</h3>
+    <p>This is the actual output of Flight Deck&rsquo;s intake reader on the email above. It also picked up the AOG urgency, the ship-to and the 8130-3 trace requirement, and it ignored the greeting and the cert number.</p>
+    <div class="fdc-table-wrap"><table class="fdc-table">
+      <thead><tr><th>Part number read</th><th>Qty</th><th>Condition</th><th>Flight Deck says</th><th>Reviewer</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">FD-6105</td><td class="num">6</td><td>Overhauled</td><td>Ready</td><td>Keeps it</td></tr>
+        <tr><td class="mono">FD-1094</td><td class="num">2</td><td>New</td><td>Ready</td><td>Keeps it</td></tr>
+        <tr><td class="mono">PL-2210</td><td class="num">1</td><td>Any</td><td><span class="lbl lbl-look">Needs a look</span><span class="why">No quantity found, no condition given</span></td><td>Sets the quantity after checking with the buyer: 3 or 4?</td></tr>
+        <tr><td class="mono">3-4</td><td class="num">1</td><td>Any</td><td><span class="lbl lbl-look">Needs a look</span><span class="why">Part number looks unusual</span></td><td>Removes it. It&rsquo;s the quantity range, not a part</td></tr>
+        <tr><td class="mono">907-555-0188</td><td class="num">1</td><td>Any</td><td><span class="lbl lbl-look">Needs a look</span><span class="why">No quantity found, no condition given</span></td><td>Removes it. It&rsquo;s the phone number in the signature</td></tr>
+      </tbody>
+    </table></div>
+    <p class="fdc-note">Every flagged line shows the words it was read from, so the reviewer doesn&rsquo;t have to go back to the email. Two clean lines, one real question for the buyer, and two pieces of junk that were flagged rather than slipped through.</p>
+  </div>
+
+  <div class="fdc-block fade-up">
+    <h3><span class="n">03</span>What happens, step by step</h3>
+    <ol class="fdc-steps">
+      <li><span><span class="lbl lbl-built">Built</span></span><span><strong>Read the message.</strong> Flight Deck reads the email with written-down rules, not a language model. Rules can be read and argued with, and a wrong quantity on a quote costs more than a second of a person&rsquo;s attention. Quoted replies and signatures are cut off before it looks for parts, two parts in one sentence are split, and the same part twice becomes one line.</span></li>
+      <li><span><span class="lbl lbl-built">Built</span></span><span><strong>Match the customer.</strong> An exact email address match first, then the sending domain. A domain match is shown as a guess, and if two customers share a domain it doesn&rsquo;t guess at all.</span></li>
+      <li><span><span class="lbl lbl-built">Built</span></span><span><strong>A person reviews.</strong> Nothing is created until someone presses Create. The preview step writes nothing.</span></li>
+      <li><span><span class="lbl lbl-built">Built</span></span><span><strong>Create the request.</strong> It goes through exactly the same path as a request typed by hand, so an email can never create anything a person couldn&rsquo;t. The same email taken in twice is refused.</span></li>
+      <li><span><span class="lbl lbl-proto">Prototype</span></span><span><strong>Acknowledge the buyer.</strong> A short reply confirming which parts were logged is drafted and shown in full, with its recipient and thread. Sending it through the Gmail connection is still being built. When it sends, it will be held back from out-of-office replies, mailing lists, bounces and threads already in the desk.</span></li>
+      <li><span><span class="lbl lbl-built">Built</span></span><span><strong>Source, quote, order.</strong> Compare owned stock with supplier offers, price above a floor (pricing below it needs a deliberate override), let the buyer accept line by line, then turn the accepted lines into an order, purchase orders and an invoice.</span></li>
+      <li><span><span class="lbl lbl-not">Not built</span></span><span><strong>Ask suppliers from Flight Deck.</strong> Supplier checks are logged in Flight Deck, but the emails to suppliers still go out by hand.</span></li>
+    </ol>
+  </div>
+
+  <div class="fdc-block fade-up">
+    <h3><span class="n">04</span>What the reviewer can correct or reject</h3>
+    <ul class="fdc-list">
+      <li><strong>Any field on any line:</strong> part number, quantity, condition, description, unit.</li>
+      <li><strong>Remove a line</strong> the reader got wrong, or <strong>add one</strong> it missed.</li>
+      <li><strong>The request itself:</strong> company, contact, ship-to, urgency, the buyer&rsquo;s reference and trace requirements.</li>
+      <li><strong>Discard the whole email</strong> if it isn&rsquo;t a request at all.</li>
+      <li><strong>The customer match:</strong> a domain-only match is labeled as a guess, and the reviewer confirms or changes it.</li>
+    </ul>
+  </div>
+
+  <div class="fdc-block fade-up">
+    <h3><span class="n">05</span>When a part or quantity is ambiguous</h3>
+    <p>The rule is to mark it, not guess. A line with no quantity, no condition, or a part number that looks odd is flagged with the reason in plain words. A missing condition becomes &ldquo;Any&rdquo;, which is honest. A missing quantity is weaker: the form still pre-fills 1 so it can save. The flag makes sure someone looks, but I&rsquo;d rather the box stayed empty until a person types a number. That&rsquo;s on the list below.</p>
+  </div>
+
+  <div class="fdc-block fade-up">
+    <h3><span class="n">06</span>How it did on 15 test requests</h3>
+    <p>I wrote 15 synthetic requests in the shapes buyers actually send: tables pasted from Excel, freeform sentences, AOG one-liners, quoted replies, signatures, part numbers with units glued on. For each one I wrote down what a careful person would key by hand. That answer key is the manual baseline. Then I ran them through the reader once, without changing the requests, the key or the code.</p>
+    <div class="fdc-table-wrap"><table class="fdc-table">
+      <thead><tr><th>23 expected part lines</th><th style="text-align:right">Lines</th><th>What it means</th></tr></thead>
+      <tbody>
+        <tr><td>Read correctly</td><td class="num">13</td><td>Ready to quote as proposed</td></tr>
+        <tr><td>Read correctly, flagged</td><td class="num">3</td><td>Right values, flagged because the buyer gave no condition. Correct to ask</td></tr>
+        <tr><td>Wrong value, flagged</td><td class="num">3</td><td>A quantity it couldn&rsquo;t read (&ldquo;two (2)&rdquo;, &ldquo;3-4&rdquo;, a quantity after an alternate part). The flag caught all three</td></tr>
+        <tr><td>Wrong value, not flagged</td><td class="num">0</td><td>None of the 23 expected lines got a wrong quantity or condition without a flag</td></tr>
+        <tr><td>Missed entirely</td><td class="num">4</td><td>See failures below</td></tr>
+        <tr><td>Extra lines that aren&rsquo;t parts</td><td class="num">10</td><td>Phone numbers, dates, ranges, fragments of split part numbers. 6 flagged, <strong>4 not flagged</strong></td></tr>
+      </tbody>
+    </table></div>
+    <div class="fdc-table-wrap" style="margin-top:14px"><table class="fdc-table">
+      <thead><tr><th>Against the manual baseline</th><th>Keying by hand</th><th>Flight Deck plus review</th></tr></thead>
+      <tbody>
+        <tr><td>Part lines right with no correction</td><td>23 of 23 (it is the answer key)</td><td>16 of 23</td></tr>
+        <tr><td>Time per request</td><td><span style="color:var(--tx3)">Being timed, December 2026</span></td><td><span style="color:var(--tx3)">Being timed, December 2026</span></td></tr>
+        <tr><td>Keying mistakes</td><td><span style="color:var(--tx3)">From the same timed run</span></td><td><span style="color:var(--tx3)">From the same timed run</span></td></tr>
+      </tbody>
+    </table></div>
+    <p class="fdc-note">Test run December 2026 on the intake reader at build 609b9ba. The <a href="flight-deck-test/README.txt" style="color:var(--gold2)">test set, answer key, script and raw results</a> are published with this page.</p>
+  </div>
+
+  <div class="fdc-block fade-up">
+    <h3><span class="n">07</span>The failures</h3>
+    <div class="fdc-table-wrap"><table class="fdc-table">
+      <thead><tr><th>The buyer wrote</th><th>What went wrong</th><th>Flagged?</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">Please also add 3 ea NV-9001-4 NE.</td><td>Dropped the whole line. The reader skips lines that start like a pleasantry (&ldquo;Please&hellip;&rdquo;) unless they say &ldquo;part&rdquo;. The worst failure in the set: nothing on screen says a part is missing</td><td>No</td></tr>
+        <tr><td class="mono">MS-20995-C32 12EA NE</td><td>&ldquo;12EA&rdquo; looks like a part number, so the line was cut in the wrong place: a truncated part, plus a &ldquo;part&rdquo; called 12EA with quantity 32. Same on the next line</td><td>Partly</td></tr>
+        <tr><td class="mono">206-040 145-1 rotor bolt</td><td>A part number written with a space became two fragments, one of them with quantity 40</td><td>Partly</td></tr>
+        <tr><td class="mono">5540-18 or alt 5540-18A, qty 2, OH or SV</td><td>The alternate became its own line with the quantity, and &ldquo;OH or SV&rdquo; was read as Overhauled only</td><td>Partly</td></tr>
+        <tr><td class="mono">two (2) pcs of HV-3302-1</td><td>Quantity not read</td><td>Yes</td></tr>
+        <tr><td class="mono">Tel 973-555-0142 &middot; by 12/20</td><td>A phone number and a date became extra lines</td><td>Yes</td></tr>
+      </tbody>
+    </table></div>
+    <p class="fdc-take">Uncertain quantities were always flagged. Every silent failure came from text that looked like a part number, or a real line that was thrown away. So that&rsquo;s the next piece of work, not a smarter reader.</p>
+  </div>
+
+  <div class="fdc-block fade-up" style="margin-bottom:0">
+    <h3><span class="n">08</span>Next</h3>
+    <ul class="fdc-list">
+      <li><span class="lbl lbl-not">Not built</span> Never drop a line that contains something part-shaped. Flag it instead.</li>
+      <li><span class="lbl lbl-not">Not built</span> Recognize phone numbers, dates and quantities with units glued on (&ldquo;12EA&rdquo;) before looking for parts.</li>
+      <li><span class="lbl lbl-not">Not built</span> Keep alternates (&ldquo;or alt&rdquo;) on the same line as the part they belong to.</li>
+      <li><span class="lbl lbl-not">Not built</span> Leave the quantity empty when it wasn&rsquo;t found.</li>
+      <li>Then run the same 15 requests again and publish both runs side by side.</li>
+    </ul>
+  </div>
   </div>
 </section>
 

@@ -1,0 +1,74 @@
+
+S01 Clean labelled lines  (6.64 ms, Standard, ship-to "Miami, FL")
+   rightHigh NV-4410-12 qty=4 cond=Overhauled [] want qty=4 cond=Overhauled
+   rightHigh NV-2203-7 qty=2 cond=New [] want qty=2 cond=New
+
+S02 Tab-separated table pasted from Excel  (1.07 ms, Standard, ship-to "Dallas TX")
+   rightHigh KX-77120 qty=10 cond=New surplus [] want qty=10 cond=New surplus
+   rightHigh KX-77121 qty=10 cond=New surplus [] want qty=10 cond=New surplus
+   rightHigh BR-5590-03 qty=1 cond=Serviceable [] want qty=1 cond=Serviceable
+
+S03 Freeform sentence, two parts on one line  (0.51 ms, Standard, ship-to "Anchorage AK")
+   rightHigh FD-6105 qty=6 cond=Overhauled [] want qty=6 cond=Overhauled
+   rightHigh FD-1094 qty=2 cond=New [] want qty=2 cond=New
+
+S04 AOG, quantity after part as "x2"  (0.27 ms, AOG, ship-to "Seattle WA ASAP")
+   rightHigh 7731-220B qty=2 cond=Any [] want qty=2 cond=Any
+
+S05 Quantity written as a word  (0.24 ms, Standard, ship-to "Portland OR")
+   wrongFlagged HV-3302-1 qty=1 cond=Overhauled [no quantity found] want qty=2 cond=Overhauled
+
+S06 Old part number in a quoted reply  (0.08 ms, Standard, ship-to "Miami FL")
+   MISSED NV-9001-4
+
+S07 Signature with phone number and street address  (0.20 ms, Standard, ship-to "Newark NJ")
+   rightHigh CV-118-02 qty=1 cond=Serviceable [] want qty=1 cond=Serviceable
+   PHANTOM(flagged) 973-555-0142 qty=1 cond=Any raw="Tel 973-555-0142"
+
+S08 Range quantity ("3-4 pcs")  (0.16 ms, Standard, ship-to "Tucson AZ")
+   wrongFlagged PL-2210 qty=1 cond=Any [no quantity found] want qty=null cond=Any
+   PHANTOM(flagged) 3-4 qty=1 cond=Any raw="Looking for 3-4 pcs of"
+
+S09 Alternate part numbers on one line  (0.19 ms, Standard, ship-to "Minneapolis MN")
+   wrongFlagged 5540-18 qty=1 cond=Any [no quantity found; no condition given] want qty=2 cond=Any
+   PHANTOM(silent) 5540-18A qty=2 cond=Overhauled raw="5540-18A, qty 2, OH or SV."
+
+S10 Pipe table with description column  (0.21 ms, Standard, ship-to "Detroit MI")
+   rightHigh AC-4402-6 qty=1 cond=Overhauled [] want qty=1 cond=Overhauled
+   rightHigh VL-881-20 qty=3 cond=New [] want qty=3 cond=New
+
+S11 Customer PO and serial number in body  (0.10 ms, Standard, ship-to "Denver CO")
+   rightHigh GN-7700-3 qty=1 cond=Overhauled [] want qty=1 cond=Overhauled
+
+S12 Quantity with unit glued on ("12EA")  (0.16 ms, Standard, ship-to "Tampa FL")
+   MISSED MS-20995-C32
+   MISSED AN-960-416
+   PHANTOM(flagged) MS-20995-C qty=1 cond=Any raw="MS-20995-C"
+   PHANTOM(silent) 12EA qty=32 cond=New raw="32 12EA NE"
+   PHANTOM(flagged) AN-960- qty=1 cond=Any raw="AN-960-"
+   PHANTOM(silent) 100EA qty=416 cond=New raw="416 100EA NE"
+
+S13 Date and price in the same line  (0.11 ms, Standard, ship-to "Honolulu HI")
+   rightHigh FD-3301 qty=2 cond=New [] want qty=2 cond=New
+   PHANTOM(flagged) 12/20 qty=1450 cond=Any raw="12/20, target USD 1450 each."
+
+S14 Bulleted list, no condition given  (1.86 ms, Standard, ship-to "Fargo ND")
+   rightFlagged WS-1120-9 qty=4 cond=Any [no condition given] want qty=4 cond=Any
+   rightFlagged WS-1121-9 qty=1 cond=Any [no condition given] want qty=1 cond=Any
+   rightFlagged HB-660 qty=2 cond=Any [no condition given] want qty=2 cond=Any
+
+S15 Part number with a space in it  (0.12 ms, Standard, ship-to "Boise ID")
+   MISSED 206-040-145-1
+   PHANTOM(flagged) 206- qty=1 cond=Any raw="Need qty 1 of 206-"
+   PHANTOM(silent) 145-1 qty=40 cond=Overhauled raw="040 145-1 rotor bolt, OH."
+
+ {
+  expected: 23,
+  rightHigh: 13,
+  rightFlagged: 3,
+  wrongFlagged: 3,
+  wrongSilent: 0,
+  missed: 4,
+  phantomFlagged: 6,
+  phantomSilent: 4
+}
