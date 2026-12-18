@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- portfolio v6_21 (2026-12-18, draft for review): Flight Deck case study moved to flight-deck.html (card links there); hero booking strip replaced by a Book a call button to #book in Contact; Story keeps its first three paragraphs; the last four are condensed to two; Common role themes chips removed; featured card is the Feral Art Studio + Lunisa Arts launch (replaces the Flight Deck card); Kernel Lab card shows the four shared capabilities and a strip of Studio Desk, Flight Deck (links to case study) and Parkway Clinic (placeholder); Matt Moberg row dropped; Kernel Lab framing changed from see one/do one/teach one to build the house, hand over the keys (Kernel card, Story); Opportunity Scan card explains how the scan works (Claude via Kernel's Anthropic API, labeled evidence, try-it-yourself prompts) -->
+<!-- portfolio v6_21 (2026-12-18, draft for review): Flight Deck case study moved to flight-deck.html (card links there); hero booking strip replaced by a Book a call button to #book in Contact; Story keeps its first three paragraphs; the last four are condensed to two; Common role themes chips removed; featured card is the Feral Art Studio + Lunisa Arts launch (replaces the Flight Deck card); Kernel Lab card shows the four shared capabilities and a strip of Studio Desk, Flight Deck (links to case study) and Parkway Clinic (placeholder); Matt Moberg row dropped; Kernel Lab section moved below Where I Create Value; Kernel Lab framing changed from see one/do one/teach one to build the house, hand over the keys (Kernel card, Story); Opportunity Scan card explains how the scan works (Claude via Kernel's Anthropic API, labeled evidence, try-it-yourself prompts) -->
 <!-- prev v6_20 (2026-12-14, rev 3: published; manual-baseline timing cells say "being timed" until Ryan's timed run): Flight Deck case study section (#flight-deck) after Selected work: one messy request end to end, reviewer controls, ambiguity rule, 15-request test set with failures, status labels. Gold dashed .ph spans are placeholders waiting on Ryan; remove all before publishing. Flight Deck card links to it -->
 <!-- prev v6_19 (2026-11-20): Kernel Lab section is one card in Kernel brand colors (green, brass, ivory, Bitter + DM Mono), three builds inside; snapshots re-rendered on green -->
 <!-- prev v6_18 (2026-11-20): fit checker shows the lane and requirement-to-evidence matches (server prompt opened to product, AI implementation & training, sales & partnerships, customer success); card copy updated -->
@@ -706,44 +706,6 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
   </div>
 </section>
 
-<section id="kernel-lab" class="klab">
-  <div class="section-eyebrow">what I&rsquo;m building now</div>
-  <div class="klab-card">
-    <svg class="klab-rings" viewBox="0 0 600 600" fill="none" aria-hidden="true" focusable="false"><circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="240"/><circle cx="300" cy="300" r="190"/><circle cx="300" cy="300" r="140"/><circle cx="300" cy="300" r="90"/><circle cx="300" cy="300" r="40"/><path d="M300 0v600M0 300h600"/></svg>
-  <div class="klab-wrap">
-    <div class="klab-left">
-      <img class="klab-wordmark" src="assets/kernel-lab-wordmark-brass.svg" alt="Kernel Lab" width="1360" height="456">
-      <p class="klab-lead">At Kernel Collective, I started Kernel Lab to build the whole house for founder-led businesses: the website out front, the back office behind it, and applied AI where it earns its place.</p>
-      <ol class="klab-steps">
-        <li><span>01</span>We build the house.</li>
-        <li><span>02</span>You get the keys.</li>
-        <li><span>03</span>The renovations are yours.</li>
-      </ol>
-      <p class="klab-sub">Everything lives in accounts the owner already holds and works the day they move in. An owner&rsquo;s manual and training come with the keys.</p>
-      <div class="klab-cta">
-        <a class="btn btn-jobquest" href="https://kernel-collective.com/Lab.html#scan" target="_blank" rel="noopener">Try the Opportunity Scan &#8599;</a>
-        <a class="btn btn-ghost" href="https://kernel-collective.com/Lab.html" target="_blank" rel="noopener">Visit Kernel Lab &#8599;</a>
-      </div>
-    </div>
-    <div class="klab-right fade-up">
-      <div class="klab-label">What comes with every house</div>
-      <ol class="klab-caps">
-        <li><strong>The foundation</strong>One record for customers, requests and money, from first contact to done.</li>
-        <li><strong>The rooms</strong>A site out front, a back office for the owner, a today screen for whoever&rsquo;s working.</li>
-        <li><strong>The utilities, connected</strong>Built around the tools they already use, with nothing going out unchecked.</li>
-        <li><strong>Built to renovate</strong>Prices, dates and policies are settings, not service calls.</li>
-      </ol>
-      <div class="klab-label">Back-office builds</div>
-      <div class="klab-strip">
-        <figure><div class="klab-img"><img src="assets/lunisa-studio-desk.webp" alt="Studio Desk for Feral Art Studio and Lunisa Arts: requests to confirm, new inquiries, forms owed, tuition and seats by camp week" loading="lazy" width="1280" height="720"></div><figcaption><strong>Studio Desk</strong>Feral + Lunisa &middot; live</figcaption></figure>
-        <figure><a href="flight-deck.html"><div class="klab-img"><img src="assets/flightdeck-rfq-board.webp" alt="Flight Deck RFQ board: requests by stage, estimate movement and orders in flight" loading="lazy" width="1280" height="720"></div></a><figcaption><strong>Flight Deck</strong><a href="flight-deck.html">Aviation parts &middot; case study &rarr;</a></figcaption></figure>
-        <figure><div class="klab-img klab-ph"><span>snapshot coming</span></div><figcaption><strong>Parkway Clinic</strong>Clinic &middot; built, launching next</figcaption></figure>
-      </div>
-    </div>
-  </div>
-  </div>
-</section>
-
 <section id="value">
   <div class="section-eyebrow">where I create value</div>
   <h2 class="section-title">Where I Create <em>Value.</em></h2>
@@ -811,6 +773,44 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
         <div class="fit-news" id="fit-news" style="display:none"><div class="fit-news-label">company news</div><div id="fit-news-text"></div></div>
       </div>
     </div>
+  </div>
+</section>
+
+<section id="kernel-lab" class="klab">
+  <div class="section-eyebrow">what I&rsquo;m building now</div>
+  <div class="klab-card">
+    <svg class="klab-rings" viewBox="0 0 600 600" fill="none" aria-hidden="true" focusable="false"><circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="240"/><circle cx="300" cy="300" r="190"/><circle cx="300" cy="300" r="140"/><circle cx="300" cy="300" r="90"/><circle cx="300" cy="300" r="40"/><path d="M300 0v600M0 300h600"/></svg>
+  <div class="klab-wrap">
+    <div class="klab-left">
+      <img class="klab-wordmark" src="assets/kernel-lab-wordmark-brass.svg" alt="Kernel Lab" width="1360" height="456">
+      <p class="klab-lead">At Kernel Collective, I started Kernel Lab to build the whole house for founder-led businesses: the website out front, the back office behind it, and applied AI where it earns its place.</p>
+      <ol class="klab-steps">
+        <li><span>01</span>We build the house.</li>
+        <li><span>02</span>You get the keys.</li>
+        <li><span>03</span>The renovations are yours.</li>
+      </ol>
+      <p class="klab-sub">Everything lives in accounts the owner already holds and works the day they move in. An owner&rsquo;s manual and training come with the keys.</p>
+      <div class="klab-cta">
+        <a class="btn btn-jobquest" href="https://kernel-collective.com/Lab.html#scan" target="_blank" rel="noopener">Try the Opportunity Scan &#8599;</a>
+        <a class="btn btn-ghost" href="https://kernel-collective.com/Lab.html" target="_blank" rel="noopener">Visit Kernel Lab &#8599;</a>
+      </div>
+    </div>
+    <div class="klab-right fade-up">
+      <div class="klab-label">What comes with every house</div>
+      <ol class="klab-caps">
+        <li><strong>The foundation</strong>One record for customers, requests and money, from first contact to done.</li>
+        <li><strong>The rooms</strong>A site out front, a back office for the owner, a today screen for whoever&rsquo;s working.</li>
+        <li><strong>The utilities, connected</strong>Built around the tools they already use, with nothing going out unchecked.</li>
+        <li><strong>Built to renovate</strong>Prices, dates and policies are settings, not service calls.</li>
+      </ol>
+      <div class="klab-label">Back-office builds</div>
+      <div class="klab-strip">
+        <figure><div class="klab-img"><img src="assets/lunisa-studio-desk.webp" alt="Studio Desk for Feral Art Studio and Lunisa Arts: requests to confirm, new inquiries, forms owed, tuition and seats by camp week" loading="lazy" width="1280" height="720"></div><figcaption><strong>Studio Desk</strong>Feral + Lunisa &middot; live</figcaption></figure>
+        <figure><a href="flight-deck.html"><div class="klab-img"><img src="assets/flightdeck-rfq-board.webp" alt="Flight Deck RFQ board: requests by stage, estimate movement and orders in flight" loading="lazy" width="1280" height="720"></div></a><figcaption><strong>Flight Deck</strong><a href="flight-deck.html">Aviation parts &middot; case study &rarr;</a></figcaption></figure>
+        <figure><div class="klab-img klab-ph"><span>snapshot coming</span></div><figcaption><strong>Parkway Clinic</strong>Clinic &middot; built, launching next</figcaption></figure>
+      </div>
+    </div>
+  </div>
   </div>
 </section>
 
