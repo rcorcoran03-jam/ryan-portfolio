@@ -544,6 +544,9 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 @media(max-width:768px){.klab-caps{grid-template-columns:1fr;}.klab-strip{grid-template-columns:1fr 1fr;}}
 .sw-links{margin-top:auto;display:flex;gap:22px;flex-wrap:wrap;}
 .sw-links .sw-link{margin-top:0;}
+.scan-pills{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:-4px 0 16px;}
+.scan-pills span{font-size:11px;padding:3px 10px;border-radius:999px;border:0.5px solid var(--border2);color:var(--tx2);background:rgba(255,255,255,.02);}
+.scan-pills .scan-pills-k{border:none;background:none;padding:3px 4px 3px 0;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--tx3);}
 </style>
 </head>
 <body>
@@ -650,7 +653,8 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
       <div class="sw-body">
         <span class="case-tag tag-gold">Kernel Lab &middot; Small business implementation</span>
         <h3 class="case-title">Opportunity Scan</h3>
-        <p class="case-summary">A free scan I built that runs on Claude through Kernel&rsquo;s built-in Anthropic API, so it costs the owner nothing. They answer a few questions about how the business runs and what keeps slipping. In two to four minutes it reads their public website, looks at comparable businesses, drafts up to ten opportunities and checks each one against the evidence. Every point is labeled by where it came from: their website, their own answers, peer research, or a hypothesis. The top three each come with something to try this week and a ready-to-paste prompt for their own AI assistant. If an idea sticks, that&rsquo;s where a build starts.</p>
+        <p class="case-summary">A free scan I built on Claude, through Kernel&rsquo;s built-in Anthropic API. In two to four minutes it turns a few answers into up to ten evidence-checked opportunities, and the top three come with a prompt the owner can try this week.</p>
+        <div class="scan-pills" aria-label="Every point is labeled by source"><span class="scan-pills-k">Every point labeled</span><span>Their website</span><span>Their answers</span><span>Peer research</span><span>Hypothesis</span></div>
         <ol class="part-flow" aria-label="How an Opportunity Scan works">
           <li><strong>Ask</strong>What they want room for, and what keeps slipping</li>
           <li><strong>Read</strong>Their public site and comparable businesses</li>
