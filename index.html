@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- portfolio v6_21 (2026-12-18, draft for review): Flight Deck case study moved to flight-deck.html (card links there); hero booking strip replaced by a Book a call button to #book in Contact; Story keeps its first three paragraphs; the last four are condensed to two; Common role themes chips removed; featured card is the Feral Art Studio + Lunisa Arts launch (replaces the Flight Deck card); Kernel Lab card shows the four shared capabilities and a strip of Studio Desk, Flight Deck (links to case study) and Parkway Clinic (placeholder); Matt Moberg row dropped; Kernel Lab framing changed from see one/do one/teach one to build the house, hand over the keys (Kernel card, Scan card, Story) -->
+<!-- portfolio v6_21 (2026-12-18, draft for review): Flight Deck case study moved to flight-deck.html (card links there); hero booking strip replaced by a Book a call button to #book in Contact; Story keeps its first three paragraphs; the last four are condensed to two; Common role themes chips removed; featured card is the Feral Art Studio + Lunisa Arts launch (replaces the Flight Deck card); Kernel Lab card shows the four shared capabilities and a strip of Studio Desk, Flight Deck (links to case study) and Parkway Clinic (placeholder); Matt Moberg row dropped; Kernel Lab framing changed from see one/do one/teach one to build the house, hand over the keys (Kernel card, Story); Opportunity Scan card explains how the scan works (Claude via Kernel's Anthropic API, labeled evidence, try-it-yourself prompts) -->
 <!-- prev v6_20 (2026-12-14, rev 3: published; manual-baseline timing cells say "being timed" until Ryan's timed run): Flight Deck case study section (#flight-deck) after Selected work: one messy request end to end, reviewer controls, ambiguity rule, 15-request test set with failures, status labels. Gold dashed .ph spans are placeholders waiting on Ryan; remove all before publishing. Flight Deck card links to it -->
 <!-- prev v6_19 (2026-11-20): Kernel Lab section is one card in Kernel brand colors (green, brass, ivory, Bitter + DM Mono), three builds inside; snapshots re-rendered on green -->
 <!-- prev v6_18 (2026-11-20): fit checker shows the lane and requirement-to-evidence matches (server prompt opened to product, AI implementation & training, sales & partnerships, customer success); card copy updated -->
@@ -649,13 +649,13 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
       </figure>
       <div class="sw-body">
         <span class="case-tag tag-gold">Kernel Lab &middot; Small business implementation</span>
-        <h3 class="case-title">Opportunity Scan &amp; service</h3>
-        <p class="case-summary">Every engagement starts with a scan: a short brief on where a business could make more room, with each point labeled by where it came from. Then we build the house together, hand over the keys, and keep improving it in a weekly review.</p>
-        <ol class="part-flow" aria-label="How a Kernel Lab engagement runs">
-          <li><strong>Scan</strong>Find where things get stuck</li>
-          <li><strong>Build</strong>The house, together</li>
-          <li><strong>Keys</strong>Handoff with the owner&rsquo;s manual</li>
-          <li><strong>Renovate</strong>They change it themselves</li>
+        <h3 class="case-title">Opportunity Scan</h3>
+        <p class="case-summary">A free scan I built that runs on Claude through Kernel&rsquo;s built-in Anthropic API, so it costs the owner nothing. They answer a few questions about how the business runs and what keeps slipping. In two to four minutes it reads their public website, looks at comparable businesses, drafts up to ten opportunities and checks each one against the evidence. Every point is labeled by where it came from: their website, their own answers, peer research, or a hypothesis. The top three each come with something to try this week and a ready-to-paste prompt for their own AI assistant. If an idea sticks, that&rsquo;s where a build starts.</p>
+        <ol class="part-flow" aria-label="How an Opportunity Scan works">
+          <li><strong>Ask</strong>What they want room for, and what keeps slipping</li>
+          <li><strong>Read</strong>Their public site and comparable businesses</li>
+          <li><strong>Draft</strong>Up to ten opportunities, each checked against the evidence</li>
+          <li><strong>Try</strong>The top three, each with a prompt they can use this week</li>
         </ol>
         <a class="sw-link" href="https://kernel-collective.com/Lab.html#scan" target="_blank" rel="noopener">Try the Opportunity Scan &#8599;</a>
       </div>
