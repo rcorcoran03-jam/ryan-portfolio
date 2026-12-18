@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<!-- portfolio v6_20 (2026-12-14, rev 3: published; manual-baseline timing cells say "being timed" until Ryan's timed run): Flight Deck case study section (#flight-deck) after Selected work: one messy request end to end, reviewer controls, ambiguity rule, 15-request test set with failures, status labels. Gold dashed .ph spans are placeholders waiting on Ryan; remove all before publishing. Flight Deck card links to it -->
+<!-- portfolio v6_21 (2026-12-18, draft for review): Flight Deck case study moved to flight-deck.html (card links there); hero booking strip replaced by a Book a call button to #book in Contact; Story cut to two paragraphs (timeline carries the history); Common role themes chips removed -->
+<!-- prev v6_20 (2026-12-14, rev 3: published; manual-baseline timing cells say "being timed" until Ryan's timed run): Flight Deck case study section (#flight-deck) after Selected work: one messy request end to end, reviewer controls, ambiguity rule, 15-request test set with failures, status labels. Gold dashed .ph spans are placeholders waiting on Ryan; remove all before publishing. Flight Deck card links to it -->
 <!-- prev v6_19 (2026-11-20): Kernel Lab section is one card in Kernel brand colors (green, brass, ivory, Bitter + DM Mono), three builds inside; snapshots re-rendered on green -->
 <!-- prev v6_18 (2026-11-20): fit checker shows the lane and requirement-to-evidence matches (server prompt opened to product, AI implementation & training, sales & partnerships, customer success); card copy updated -->
 <!-- prev v6_17 (2026-11-20): Flight Deck card and the three Kernel Lab rows use the same desktop-window treatment as the Opportunity Scan image; Kernel row tiles lose their own border -->
@@ -518,6 +519,9 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 /* Placeholders: anything in .ph is waiting on Ryan. Remove every .ph before publishing. */
 .ph{background:rgba(201,150,26,.16);outline:1px dashed var(--gold2);outline-offset:1px;color:var(--gold2);padding:0 4px;border-radius:3px;}
 @media(max-width:768px){.fdc-steps li{grid-template-columns:1fr;gap:6px;}.fdc-status{margin-top:-16px;}}
+.hero-book{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:28px;}
+.hero-book-note{font-size:13px;color:var(--tx3);}
+#book{scroll-margin-top:80px;}
 </style>
 </head>
 <body>
@@ -563,39 +567,9 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
       </div>
     </div>
 
-    <div class="booking-strip">
-      <div class="strip-top-row">
-        <div class="avail-dot"></div>
-        <div class="strip-label">book a call</div>
-        <div class="strip-divider"></div>
-        <div class="strip-note">Minneapolis / St. Paul · remote · Central Time</div>
-      </div>
-      <!-- Row 1: two wider pills -->
-      <div class="strip-pills-grid">
-        <a href="https://cal.com/ryan-corcoran-4fugai/walk-and-talk" target="_blank" class="strip-pill local">
-          <span class="pill-icon">🚶</span>
-          <span class="pill-text"><span class="pill-name">Walk &amp; Talk</span><span class="pill-dur">45 min · Mpls/StP</span></span>
-          <div class="pill-tip">Walk &amp; talk · Minneapolis / St. Paul metro</div>
-        </a>
-        <a href="https://cal.com/ryan-corcoran-4fugai/in-person-coffee" target="_blank" class="strip-pill local">
-          <span class="pill-icon">☕</span>
-          <span class="pill-text"><span class="pill-name">In-Person Coffee</span><span class="pill-dur">30 min · Mpls/StP</span></span>
-          <div class="pill-tip">In-person coffee chat · Minneapolis / St. Paul</div>
-        </a>
-      </div>
-      <!-- Row 2: three narrower pills -->
-      <div class="strip-pills-bottom">
-        <a href="https://cal.com/ryan-corcoran-4fugai/virtual-connection" target="_blank" class="strip-pill">
-          <span class="pill-icon">💻</span>
-          <span class="pill-text"><span class="pill-name">Virtual Connection</span><span class="pill-dur">30 min</span></span>
-          <div class="pill-tip">Virtual connection — role overview &amp; search context</div>
-        </a>
-        <a href="https://cal.com/ryan-corcoran-4fugai/deep-dive" target="_blank" class="strip-pill">
-          <span class="pill-icon">🔬</span>
-          <span class="pill-text"><span class="pill-name">Deep Dive</span><span class="pill-dur">60 min</span></span>
-          <div class="pill-tip">Full conversation — virtual or in-person</div>
-        </a>
-      </div>
+    <div class="hero-book">
+      <a href="#book" class="btn btn-ghost">Book a call &darr;</a>
+      <span class="hero-book-note">Walk &amp; talk, coffee or virtual · Central Time</span>
     </div>
   </div>
   <div class="hero-photo-col fade-up" style="transition-delay:.15s">
@@ -638,7 +612,7 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
           <li><strong>Quote</strong>See which lines the buyer accepts</li>
           <li><strong>Order</strong>Carry them into fulfillment</li>
         </ol>
-        <a class="sw-link" href="#flight-deck">Follow one request end to end &darr;</a>
+        <a class="sw-link" href="flight-deck.html">Follow one request end to end &rarr;</a>
       </div>
     </article>
 
@@ -699,135 +673,6 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
       </div>
     </article>
 
-  </div>
-</section>
-
-<section id="flight-deck" class="fdc">
-  <div class="fdc-wrap">
-  <div class="section-eyebrow">case study &middot; flight deck</div>
-  <h2 class="section-title">One messy parts request, <em>end to end.</em></h2>
-  <p class="section-lead">Flight Deck is the quoting workspace I built with North Ventures, an aviation-parts broker. Rather than another dashboard, here is one request the way buyers really send them: what Flight Deck does on its own, where a person takes over, and how it held up on a test set, failures included.</p>
-  <div class="fdc-status">
-    <span><span class="lbl lbl-built">Built</span> works in the current build</span>
-    <span><span class="lbl lbl-proto">Prototype</span> partly built, not finished</span>
-    <span><span class="lbl lbl-not">Not built</span> next</span>
-    <span>Where it runs today: an invite-only preview on fictional data. North Ventures starts using it on real requests in December 2026.</span>
-  </div>
-
-  <div class="fdc-block fade-up">
-    <h3><span class="n">01</span>The request</h3>
-    <p>An AOG (aircraft on ground) email from a maintenance controller. It&rsquo;s written in a hurry, two parts share one sentence, one quantity is a range, and the signature carries a phone number that looks a lot like a part number. Names and part numbers are made up.</p>
-<pre class="fdc-mail"><span class="hd">From: Tom Becker &lt;tom@northstarair.test&gt;
-Subject: AOG - need parts today</span>
-
-Hi team,
-
-AOG in Anchorage. We need 6 of FD-6105 OH and 2 x FD-1094 NE.
-Also 3-4 pcs of PL-2210, whatever you have.
-Certs: 8130-3 required on all.
-Ship to: Anchorage AK
-
-Tom Becker
-Maintenance Control
-Tel 907-555-0188</pre>
-  </div>
-
-  <div class="fdc-block fade-up">
-    <h3><span class="n">02</span>What Flight Deck proposes, and what the reviewer does</h3>
-    <p>This is the actual output of Flight Deck&rsquo;s intake reader on the email above. It also picked up the AOG urgency, the ship-to and the 8130-3 trace requirement, and it ignored the greeting and the cert number.</p>
-    <div class="fdc-table-wrap"><table class="fdc-table">
-      <thead><tr><th>Part number read</th><th>Qty</th><th>Condition</th><th>Flight Deck says</th><th>Reviewer</th></tr></thead>
-      <tbody>
-        <tr><td class="mono">FD-6105</td><td class="num">6</td><td>Overhauled</td><td>Ready</td><td>Keeps it</td></tr>
-        <tr><td class="mono">FD-1094</td><td class="num">2</td><td>New</td><td>Ready</td><td>Keeps it</td></tr>
-        <tr><td class="mono">PL-2210</td><td class="num">1</td><td>Any</td><td><span class="lbl lbl-look">Needs a look</span><span class="why">No quantity found, no condition given</span></td><td>Sets the quantity after checking with the buyer: 3 or 4?</td></tr>
-        <tr><td class="mono">3-4</td><td class="num">1</td><td>Any</td><td><span class="lbl lbl-look">Needs a look</span><span class="why">Part number looks unusual</span></td><td>Removes it. It&rsquo;s the quantity range, not a part</td></tr>
-        <tr><td class="mono">907-555-0188</td><td class="num">1</td><td>Any</td><td><span class="lbl lbl-look">Needs a look</span><span class="why">No quantity found, no condition given</span></td><td>Removes it. It&rsquo;s the phone number in the signature</td></tr>
-      </tbody>
-    </table></div>
-    <p class="fdc-note">Every flagged line shows the words it was read from, so the reviewer doesn&rsquo;t have to go back to the email. Two clean lines, one real question for the buyer, and two pieces of junk that were flagged rather than slipped through.</p>
-  </div>
-
-  <div class="fdc-block fade-up">
-    <h3><span class="n">03</span>What happens, step by step</h3>
-    <ol class="fdc-steps">
-      <li><span><span class="lbl lbl-built">Built</span></span><span><strong>Read the message.</strong> Flight Deck reads the email with written-down rules, not a language model. Rules can be read and argued with, and a wrong quantity on a quote costs more than a second of a person&rsquo;s attention. Quoted replies and signatures are cut off before it looks for parts, two parts in one sentence are split, and the same part twice becomes one line.</span></li>
-      <li><span><span class="lbl lbl-built">Built</span></span><span><strong>Match the customer.</strong> An exact email address match first, then the sending domain. A domain match is shown as a guess, and if two customers share a domain it doesn&rsquo;t guess at all.</span></li>
-      <li><span><span class="lbl lbl-built">Built</span></span><span><strong>A person reviews.</strong> Nothing is created until someone presses Create. The preview step writes nothing.</span></li>
-      <li><span><span class="lbl lbl-built">Built</span></span><span><strong>Create the request.</strong> It goes through exactly the same path as a request typed by hand, so an email can never create anything a person couldn&rsquo;t. The same email taken in twice is refused.</span></li>
-      <li><span><span class="lbl lbl-proto">Prototype</span></span><span><strong>Acknowledge the buyer.</strong> A short reply confirming which parts were logged is drafted and shown in full, with its recipient and thread. Sending it through the Gmail connection is still being built. When it sends, it will be held back from out-of-office replies, mailing lists, bounces and threads already in the desk.</span></li>
-      <li><span><span class="lbl lbl-built">Built</span></span><span><strong>Source, quote, order.</strong> Compare owned stock with supplier offers, price above a floor (pricing below it needs a deliberate override), let the buyer accept line by line, then turn the accepted lines into an order, purchase orders and an invoice.</span></li>
-      <li><span><span class="lbl lbl-not">Not built</span></span><span><strong>Ask suppliers from Flight Deck.</strong> Supplier checks are logged in Flight Deck, but the emails to suppliers still go out by hand.</span></li>
-    </ol>
-  </div>
-
-  <div class="fdc-block fade-up">
-    <h3><span class="n">04</span>What the reviewer can correct or reject</h3>
-    <ul class="fdc-list">
-      <li><strong>Any field on any line:</strong> part number, quantity, condition, description, unit.</li>
-      <li><strong>Remove a line</strong> the reader got wrong, or <strong>add one</strong> it missed.</li>
-      <li><strong>The request itself:</strong> company, contact, ship-to, urgency, the buyer&rsquo;s reference and trace requirements.</li>
-      <li><strong>Discard the whole email</strong> if it isn&rsquo;t a request at all.</li>
-      <li><strong>The customer match:</strong> a domain-only match is labeled as a guess, and the reviewer confirms or changes it.</li>
-    </ul>
-  </div>
-
-  <div class="fdc-block fade-up">
-    <h3><span class="n">05</span>When a part or quantity is ambiguous</h3>
-    <p>The rule is to mark it, not guess. A line with no quantity, no condition, or a part number that looks odd is flagged with the reason in plain words. A missing condition becomes &ldquo;Any&rdquo;, which is honest. A missing quantity is weaker: the form still pre-fills 1 so it can save. The flag makes sure someone looks, but I&rsquo;d rather the box stayed empty until a person types a number. That&rsquo;s on the list below.</p>
-  </div>
-
-  <div class="fdc-block fade-up">
-    <h3><span class="n">06</span>How it did on 15 test requests</h3>
-    <p>I wrote 15 synthetic requests in the shapes buyers actually send: tables pasted from Excel, freeform sentences, AOG one-liners, quoted replies, signatures, part numbers with units glued on. For each one I wrote down what a careful person would key by hand. That answer key is the manual baseline. Then I ran them through the reader once, without changing the requests, the key or the code.</p>
-    <div class="fdc-table-wrap"><table class="fdc-table">
-      <thead><tr><th>23 expected part lines</th><th style="text-align:right">Lines</th><th>What it means</th></tr></thead>
-      <tbody>
-        <tr><td>Read correctly</td><td class="num">13</td><td>Ready to quote as proposed</td></tr>
-        <tr><td>Read correctly, flagged</td><td class="num">3</td><td>Right values, flagged because the buyer gave no condition. Correct to ask</td></tr>
-        <tr><td>Wrong value, flagged</td><td class="num">3</td><td>A quantity it couldn&rsquo;t read (&ldquo;two (2)&rdquo;, &ldquo;3-4&rdquo;, a quantity after an alternate part). The flag caught all three</td></tr>
-        <tr><td>Wrong value, not flagged</td><td class="num">0</td><td>None of the 23 expected lines got a wrong quantity or condition without a flag</td></tr>
-        <tr><td>Missed entirely</td><td class="num">4</td><td>See failures below</td></tr>
-        <tr><td>Extra lines that aren&rsquo;t parts</td><td class="num">10</td><td>Phone numbers, dates, ranges, fragments of split part numbers. 6 flagged, <strong>4 not flagged</strong></td></tr>
-      </tbody>
-    </table></div>
-    <div class="fdc-table-wrap" style="margin-top:14px"><table class="fdc-table">
-      <thead><tr><th>Against the manual baseline</th><th>Keying by hand</th><th>Flight Deck plus review</th></tr></thead>
-      <tbody>
-        <tr><td>Part lines right with no correction</td><td>23 of 23 (it is the answer key)</td><td>16 of 23</td></tr>
-        <tr><td>Time per request</td><td><span style="color:var(--tx3)">Being timed, December 2026</span></td><td><span style="color:var(--tx3)">Being timed, December 2026</span></td></tr>
-        <tr><td>Keying mistakes</td><td><span style="color:var(--tx3)">From the same timed run</span></td><td><span style="color:var(--tx3)">From the same timed run</span></td></tr>
-      </tbody>
-    </table></div>
-    <p class="fdc-note">Test run December 2026 on the intake reader at build 609b9ba. The <a href="flight-deck-test/README.txt" style="color:var(--gold2)">test set, answer key, script and raw results</a> are published with this page.</p>
-  </div>
-
-  <div class="fdc-block fade-up">
-    <h3><span class="n">07</span>The failures</h3>
-    <div class="fdc-table-wrap"><table class="fdc-table">
-      <thead><tr><th>The buyer wrote</th><th>What went wrong</th><th>Flagged?</th></tr></thead>
-      <tbody>
-        <tr><td class="mono">Please also add 3 ea NV-9001-4 NE.</td><td>Dropped the whole line. The reader skips lines that start like a pleasantry (&ldquo;Please&hellip;&rdquo;) unless they say &ldquo;part&rdquo;. The worst failure in the set: nothing on screen says a part is missing</td><td>No</td></tr>
-        <tr><td class="mono">MS-20995-C32 12EA NE</td><td>&ldquo;12EA&rdquo; looks like a part number, so the line was cut in the wrong place: a truncated part, plus a &ldquo;part&rdquo; called 12EA with quantity 32. Same on the next line</td><td>Partly</td></tr>
-        <tr><td class="mono">206-040 145-1 rotor bolt</td><td>A part number written with a space became two fragments, one of them with quantity 40</td><td>Partly</td></tr>
-        <tr><td class="mono">5540-18 or alt 5540-18A, qty 2, OH or SV</td><td>The alternate became its own line with the quantity, and &ldquo;OH or SV&rdquo; was read as Overhauled only</td><td>Partly</td></tr>
-        <tr><td class="mono">two (2) pcs of HV-3302-1</td><td>Quantity not read</td><td>Yes</td></tr>
-        <tr><td class="mono">Tel 973-555-0142 &middot; by 12/20</td><td>A phone number and a date became extra lines</td><td>Yes</td></tr>
-      </tbody>
-    </table></div>
-    <p class="fdc-take">Uncertain quantities were always flagged. Every silent failure came from text that looked like a part number, or a real line that was thrown away. So that&rsquo;s the next piece of work, not a smarter reader.</p>
-  </div>
-
-  <div class="fdc-block fade-up" style="margin-bottom:0">
-    <h3><span class="n">08</span>Next</h3>
-    <ul class="fdc-list">
-      <li><span class="lbl lbl-not">Not built</span> Never drop a line that contains something part-shaped. Flag it instead.</li>
-      <li><span class="lbl lbl-not">Not built</span> Recognize phone numbers, dates and quantities with units glued on (&ldquo;12EA&rdquo;) before looking for parts.</li>
-      <li><span class="lbl lbl-not">Not built</span> Keep alternates (&ldquo;or alt&rdquo;) on the same line as the part they belong to.</li>
-      <li><span class="lbl lbl-not">Not built</span> Leave the quantity empty when it wasn&rsquo;t found.</li>
-      <li>Then run the same 15 requests again and publish both runs side by side.</li>
-    </ul>
-  </div>
   </div>
 </section>
 
@@ -911,17 +756,6 @@ Tel 907-555-0188</pre>
     </div>
   </div>
 
-  <div class="value-chips-label">Common role themes</div>
-  <div class="value-chips">
-    <span class="value-chip">AI Product Strategy</span>
-    <span class="value-chip">Digital Health</span>
-    <span class="value-chip">MedTech</span>
-    <span class="value-chip">Care Navigation</span>
-    <span class="value-chip">Healthcare Analytics</span>
-    <span class="value-chip">Platform Strategy</span>
-    <span class="value-chip">Consumer Experience</span>
-    <span class="value-chip">Behavior Change</span>
-  </div>
 
   <div class="value-fit-card" id="fit">
     <div style="font-size:10px;letter-spacing:.08em;padding:3px 9px;border-radius:10px;background:rgba(107,163,200,.12);color:var(--blue2);border:0.5px solid rgba(107,163,200,.3);display:inline-block;margin-bottom:14px;">Role fit</div>
@@ -955,13 +789,8 @@ Tel 907-555-0188</pre>
   <h2 class="section-title">Non-linear path.<br><em>Intentional direction.</em></h2>
   <div class="story-grid fade-up">
     <div class="story-text">
-      <p style="margin-bottom:20px">Started in the <strong class="gold">Visible Heart Lab</strong> at the University of Minnesota, studying cardiac physiology, biomedical science, and medical devices. Learning how complex systems fail, adapt, and heal still shapes how I approach product problems today.</p>
-      <p style="margin-bottom:20px">Spent the next chapter in consultative sales, training, and account development, then moved into digital media as a producer at <strong>Motion 117</strong>, translating complex ideas into video and brand narratives. A strong idea only matters if you can make it land for someone who doesn't already care. That lesson travels.</p>
-      <p style="margin-bottom:20px">Went back to the U of M for an <strong class="gold">MBA in Medical Industry Leadership</strong>, then joined the <strong>Technology Commercialization office</strong>, helping researchers move promising ideas toward viable products through market assessment, regulatory strategy, and financial modeling. From there I led commercialization strategy for PFAS remediation technology at <strong>Claros Technologies</strong>, then moved into behavioral health product strategy at <strong>Aetna / CVS Health</strong>.</p>
-      <p style="margin-bottom:20px">At CVS, my work crossed product, analytics, brand, sales, and account leadership. I repositioned a legacy employee assistance program, built a digital care-navigation experience, and led development of a client-facing behavioral health analytics platform.</p>
-      <p style="margin-bottom:20px">My first real AI work came out of Access Plus. Part of our product planning was sitting with data science to figure out where AI could actually help, like triage routing and call center load, and what the data needed to look like first. We didn't call it AI readiness at the time. Looking back, that's what it was. Now I build with AI every day: the tools and concepts in this portfolio came out of AI-assisted workflows, from discovery and synthesis through prototyping and shipping.</p>
-      <p style="margin-bottom:20px">Since May 2026 I&rsquo;ve run Kernel Lab at Kernel Collective, building back-office tools with founder-led businesses and teaching them to run what we build. Flight Deck, a quoting workspace for an aviation-parts broker, put my years selling aircraft parts to work in a new way.</p>
-      <p>Now: a senior product and growth leader working at the intersection of strategy, storytelling, technology, and human need. I build <strong class="plain">platforms that help people navigate the hardest moments in health</strong>, where the stakes are real and the product craft has to match. Those same instincts extend naturally into medtech, and into the broader work of helping people navigate complexity and make meaningful progress.</p>
+      <p style="margin-bottom:20px">I started in the <strong class="gold">Visible Heart Lab</strong> studying how complex systems fail and heal, then spent years selling, from my family&rsquo;s fan store to aircraft parts, and producing video at <strong>Motion 117</strong>. That taught me a strong idea only matters if you can make it land. An <strong class="gold">MBA in Medical Industry Leadership</strong> took me into tech commercialization and then to <strong>Aetna / CVS Health</strong>, where I led Access Plus and a behavioral health analytics platform, and first planned with data science where AI could actually help.</p>
+      <p>Now I run <strong>Kernel Lab</strong>, building back-office tools with founder-led businesses and using AI as a working tool every day. The thread through all of it: I build <strong class="plain">platforms that help people navigate the hardest moments in health</strong>, and I make sure they get used.</p>
     </div>
     <div class="timeline">
       <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2002 – 2012</div><div class="tl-role">Family Business</div><div class="tl-co">Dan&rsquo;s Fan City · ceiling fan retail</div></div>
@@ -1069,7 +898,7 @@ Tel 907-555-0188</pre>
 
   <p class="contact-note contact-note-lg">"I'm drawn to teams building at the intersection of <strong>clinical complexity and consumer experience</strong>, where the stakes are real and the product craft has to match."</p>
 
-  <div class="book-panel fade-up">
+  <div class="book-panel fade-up" id="book">
     <div class="book-panel-top">
       <div class="avail-dot"></div>
       <div class="strip-label">book a time</div>
