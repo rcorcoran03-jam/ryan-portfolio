@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- portfolio v6_22 (2026-12-18, draft for review): Kernel strip label calls out new logo, brand, front end and back office for all three builds; Aetna card titles say what Ryan did (Access Plus: legacy EAP into a 48-hour path to care; analytics: platform clients used to see behavioral health ROI); every Selected work card leads with a title and subtitle (above the visuals on the Kernel cards); Studio Desk recapture pending -->
+<!-- portfolio v6_22 (2026-12-18, draft for review): Kernel strip label calls out new logo, brand, front end and back office for all three builds; Aetna card titles say what Ryan did (Access Plus: legacy EAP into a 48-hour path to care; analytics: platform clients used to see behavioral health ROI); every Selected work card leads with a title and subtitle (above the visuals on the Kernel cards); Aetna cards get stat panels in place of images (Access Plus: weeks to under 48 hr; analytics: data-to-one-view diagram); Studio Desk recapture pending -->
 <!-- prev v6_21 (2026-12-18, published): Flight Deck case study moved to flight-deck.html (card links there); hero booking strip replaced by a Book a call button to #book in Contact; Story keeps its first three paragraphs; the last four are condensed to two; Common role themes chips removed; featured card is the Feral Art Studio + Lunisa Arts launch (replaces the Flight Deck card); Kernel Lab card shows the four shared capabilities and a strip of Studio Desk, Flight Deck (links to case study) and Parkway Clinic; Matt Moberg row dropped; Kernel Lab section moved below Where I Create Value; Kernel Lab framing changed from see one/do one/teach one to build the house, hand over the keys (Kernel card, Story); Opportunity Scan card explains how the scan works (Claude via Kernel's Anthropic API, labeled evidence, try-it-yourself prompts) -->
 <!-- prev v6_20 (2026-12-14, rev 3: published; manual-baseline timing cells say "being timed" until Ryan's timed run): Flight Deck case study section (#flight-deck) after Selected work: one messy request end to end, reviewer controls, ambiguity rule, 15-request test set with failures, status labels. Gold dashed .ph spans are placeholders waiting on Ryan; remove all before publishing. Flight Deck card links to it -->
 <!-- prev v6_19 (2026-11-20): Kernel Lab section is one card in Kernel brand colors (green, brass, ivory, Bitter + DM Mono), three builds inside; snapshots re-rendered on green -->
@@ -555,6 +555,28 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 .sw-sub{font-size:14px;line-height:1.5;color:var(--tx3);margin:0 0 14px;}
 .sw-head .sw-sub{margin-bottom:0;}
 @media(max-width:768px){.sw-head{padding:20px 20px 14px;}}
+.stat-panel{display:flex;flex-direction:column;justify-content:center;gap:18px;aspect-ratio:16/9;padding:26px 30px;background:radial-gradient(600px 300px at 80% 0%,rgba(107,163,200,.14),transparent 70%),linear-gradient(180deg,#0E1A2B,#0B1524);}
+.sp-analytics{background:radial-gradient(600px 300px at 80% 0%,rgba(94,180,160,.14),transparent 70%),linear-gradient(180deg,#0E1A2B,#0B1524);}
+.sp-hero{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;}
+.sp-was{font-family:var(--serif);font-size:30px;color:var(--tx3);text-decoration:line-through;text-decoration-thickness:1px;}
+.sp-arrow{font-size:26px;color:var(--gold2);}
+.sp-big{font-family:var(--serif);font-size:78px;line-height:.9;color:var(--blue2);}
+.sp-big small{font-size:30px;margin-left:4px;}
+.sp-cap{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--tx3);margin-top:-8px;}
+.sp-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;border-top:0.5px solid var(--border2);padding-top:14px;}
+.sp-row div{font-size:11px;line-height:1.4;color:var(--tx3);}
+.sp-row strong{display:block;font-family:var(--serif);font-weight:400;font-size:22px;color:var(--tx);margin-bottom:2px;}
+.sp-flow{display:grid;grid-template-columns:minmax(0,1fr) 70px minmax(0,1.2fr);align-items:center;flex:1;}
+.sp-src{display:flex;flex-direction:column;gap:10px;}
+.sp-src span{font-size:12px;padding:7px 12px;border:0.5px solid var(--border2);border-radius:8px;color:var(--tx2);background:rgba(255,255,255,.02);}
+.sp-lines{width:100%;height:100%;min-height:110px;}
+.sp-lines path{fill:none;stroke:rgba(94,180,160,.6);stroke-width:1.2;vector-effect:non-scaling-stroke;}
+.sp-view{border:0.5px solid rgba(94,180,160,.5);border-radius:10px;padding:12px 14px;background:rgba(94,180,160,.06);}
+.sp-view-k{font-family:var(--serif);font-size:18px;color:var(--tx);margin-bottom:8px;}
+.sp-bars{display:flex;align-items:flex-end;gap:6px;height:56px;margin-bottom:8px;}
+.sp-bars i{flex:1;background:linear-gradient(180deg,rgba(94,180,160,.85),rgba(94,180,160,.35));border-radius:3px 3px 0 0;}
+.sp-view-n{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--tx3);}
+@media(max-width:768px){.stat-panel{aspect-ratio:auto;padding:22px 20px;}.sp-big{font-size:60px;}.sp-row{grid-template-columns:1fr 1fr;}.sp-flow{grid-template-columns:minmax(0,1fr) 40px minmax(0,1.2fr);}}
 </style>
 </head>
 <body>
@@ -681,16 +703,22 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 
     <article class="sw-card">
       <svg class="card-bp" viewBox="0 0 380 480" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><circle class="sd bp-rot" cx="290" cy="70" r="54"/><circle class="s" cx="290" cy="70" r="38"/><path class="s" d="M290 10 v10 M290 120 v10 M230 70 h10 M340 70 h10"/><text class="st" x="246" y="148">R 54</text><path class="sd" d="M20 400 H360 M20 430 H360"/><path class="s" d="M40 395 v10 M120 395 v10 M200 395 v10 M280 395 v10"/><text class="st" x="296" y="452">FIG. 03</text><path class="sg bp-extra" d="M20 20 h18 M20 20 v18 M360 460 h-18 M360 460 v-18"/></svg>
-      <div class="sw-body">
+      <header class="sw-head">
         <span class="case-tag tag-blue">Aetna &middot; Access Plus &middot; 0&rarr;1</span>
         <h3 class="case-title">Turning a legacy EAP into a 48-hour path to care</h3>
         <p class="sw-sub">Access Plus, the care navigation and scheduling platform I led at Aetna</p>
-        <p class="case-summary">Members of a legacy employee assistance program waited weeks to connect with behavioral health care. I led the build of a care navigation and scheduling platform that gave them a clearer path to an appointment.</p>
-        <div class="case-metrics">
-          <div class="case-metric"><div class="case-metric-num">&lt;48hr</div><div class="case-metric-label">time to care (was weeks)</div></div>
-          <div class="case-metric"><div class="case-metric-num">NPS+</div><div class="case-metric-label">double-digit lift, 6 months</div></div>
-          <div class="case-metric"><div class="case-metric-num">8%</div><div class="case-metric-label">fewer unused authorizations</div></div>
+      </header>
+      <figure class="sw-media stat-panel sp-access" aria-label="Time to care went from weeks to under 48 hours; NPS up double digits in 6 months; 8% fewer unused authorizations">
+        <div class="sp-hero"><span class="sp-was">weeks</span><span class="sp-arrow">&rarr;</span><span class="sp-big">&lt;48<small>hr</small></span></div>
+        <div class="sp-cap">time to care, after Access Plus</div>
+        <div class="sp-row">
+          <div><strong>NPS+</strong>double-digit lift in 6 months</div>
+          <div><strong>8%</strong>fewer unused authorizations</div>
+          <div><strong>1,000+</strong>automated touchpoints a month</div>
         </div>
+      </figure>
+      <div class="sw-body">
+        <p class="case-summary">Members of a legacy employee assistance program waited weeks to connect with behavioral health care. I led the build of a care navigation and scheduling platform that gave them a clearer path to an appointment.</p>
         <ul class="case-highlights">
           <li>Led discovery across clinical, operations and account stakeholders to find the highest-leverage fix</li>
           <li>Launched engagement workflows with 1,000+ automated monthly touchpoints</li>
@@ -701,15 +729,25 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 
     <article class="sw-card">
       <svg class="card-bp" viewBox="0 0 380 480" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path class="s" d="M24 60 h120 v70 h-120 z M24 86 h120"/><circle class="sd bp-rot" cx="300" cy="380" r="62"/><circle class="sg" cx="300" cy="380" r="6"/><path class="sd" d="M150 95 L250 330"/><text class="st" x="30" y="150">SECT A-A</text><text class="st" x="250" y="460">04 / 04</text><path class="sg bp-extra" d="M20 20 h18 M20 20 v18 M360 460 h-18 M360 460 v-18"/></svg>
-      <div class="sw-body">
+      <header class="sw-head">
         <span class="case-tag tag-teal">Aetna &middot; Analytics &amp; data science</span>
         <h3 class="case-title">Built the platform clients used to see their behavioral health&nbsp;ROI</h3>
         <p class="sw-sub">Behavioral health analytics for Aetna&rsquo;s enterprise clients, built with our data science team</p>
-        <p class="case-summary">Enterprise clients needed to see how their behavioral health programs were performing, but the data was siloed and hard to act on. I led the build of a client-facing reporting platform and worked with our data science team on what should come next.</p>
-        <div class="case-metrics">
-          <div class="case-metric"><div class="case-metric-num">0&rarr;1</div><div class="case-metric-label">client-facing platform</div></div>
-          <div class="case-metric"><div class="case-metric-num" style="font-size:18px;line-height:1.45">Enterprise</div><div class="case-metric-label">national + middle market</div></div>
+      </header>
+      <figure class="sw-media stat-panel sp-analytics" aria-label="Member and clinical data unified into one client-facing view in Tableau; a 0 to 1 platform for national and middle-market enterprise clients">
+        <div class="sp-flow">
+          <div class="sp-src"><span>Member data</span><span>Clinical data</span></div>
+          <svg class="sp-lines" viewBox="0 0 120 150" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 C60 50 60 75 120 75 M0 100 C60 100 60 75 120 75"/></svg>
+          <div class="sp-view"><div class="sp-view-k">One client view</div><div class="sp-bars"><i style="height:38%"></i><i style="height:62%"></i><i style="height:50%"></i><i style="height:80%"></i><i style="height:68%"></i></div><div class="sp-view-n">shared definitions &middot; quality checks</div></div>
         </div>
+        <div class="sp-row">
+          <div><strong>0&rarr;1</strong>client-facing platform</div>
+          <div><strong>Enterprise</strong>national + middle market</div>
+          <div><strong>Tableau</strong>on a new data warehouse</div>
+        </div>
+      </figure>
+      <div class="sw-body">
+        <p class="case-summary">Enterprise clients needed to see how their behavioral health programs were performing, but the data was siloed and hard to act on. I led the build of a client-facing reporting platform and worked with our data science team on what should come next.</p>
         <ul class="case-highlights">
           <li>Unified member and clinical data with shared definitions and quality checks</li>
           <li>Launched in Tableau on a new data warehouse built to support the next phase of analytics</li>
