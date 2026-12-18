@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- portfolio v6_21 (2026-12-18, draft for review): Flight Deck case study moved to flight-deck.html (card links there); hero booking strip replaced by a Book a call button to #book in Contact; Story keeps its first three paragraphs; the last four are condensed to two; Common role themes chips removed; Flight Deck card replaced by a general back-office builds card (Flight Deck, Studio Desk, Parkway Clinic) with a snapshot collage, Lunisa camp home prominent -->
+<!-- portfolio v6_21 (2026-12-18, draft for review): Flight Deck case study moved to flight-deck.html (card links there); hero booking strip replaced by a Book a call button to #book in Contact; Story keeps its first three paragraphs; the last four are condensed to two; Common role themes chips removed; featured card is the Feral Art Studio + Lunisa Arts launch (replaces the Flight Deck card); Kernel Lab card shows the four shared capabilities and a strip of Studio Desk, Flight Deck (links to case study) and Parkway Clinic (placeholder); Matt Moberg row dropped -->
 <!-- prev v6_20 (2026-12-14, rev 3: published; manual-baseline timing cells say "being timed" until Ryan's timed run): Flight Deck case study section (#flight-deck) after Selected work: one messy request end to end, reviewer controls, ambiguity rule, 15-request test set with failures, status labels. Gold dashed .ph spans are placeholders waiting on Ryan; remove all before publishing. Flight Deck card links to it -->
 <!-- prev v6_19 (2026-11-20): Kernel Lab section is one card in Kernel brand colors (green, brass, ivory, Bitter + DM Mono), three builds inside; snapshots re-rendered on green -->
 <!-- prev v6_18 (2026-11-20): fit checker shows the lane and requirement-to-evidence matches (server prompt opened to product, AI implementation & training, sales & partnerships, customer success); card copy updated -->
@@ -527,6 +527,22 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 .bo-collage .bo-main{grid-row:1/4;object-position:left center;}
 .bo-ph{display:flex;flex-direction:column;justify-content:center;align-items:center;border:1px dashed rgba(232,201,122,.45);border-radius:4px;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--tx3);text-align:center;}
 .bo-ph span{font-size:12px;color:var(--gold2);text-transform:none;letter-spacing:0;margin-bottom:2px;}
+.lf-pair{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;aspect-ratio:16/9;}
+.lf-pair img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:left center;border-radius:4px;}
+.klab-caps{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 22px;}
+.klab-caps li{font-size:13px;line-height:1.55;color:rgba(244,239,226,.72);border-top:1px solid var(--k-rule);padding-top:8px;}
+.klab-caps li strong{display:block;font-family:var(--k-serif);font-weight:400;font-size:17px;color:var(--k-ivory);margin-bottom:2px;}
+.klab-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+.klab-strip figure{margin:0;}
+.klab-strip .klab-img{border:1px solid rgba(210,170,90,.20);}
+.klab-strip figcaption{font-size:11.5px;color:rgba(244,239,226,.65);margin-top:6px;line-height:1.4;}
+.klab-strip figcaption a{color:var(--k-brass-t);text-decoration:none;}
+.klab-strip figcaption strong{display:block;font-family:var(--k-serif);font-weight:400;font-size:15px;color:var(--k-ivory);}
+.klab-ph{aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;border-style:dashed!important;border-color:var(--k-rule)!important;}
+.klab-ph span{font-family:var(--k-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:rgba(201,209,188,.7);}
+@media(max-width:768px){.klab-caps{grid-template-columns:1fr;}.klab-strip{grid-template-columns:1fr 1fr;}}
+.sw-links{margin-top:auto;display:flex;gap:22px;flex-wrap:wrap;}
+.sw-links .sw-link{margin-top:0;}
 </style>
 </head>
 <body>
@@ -604,23 +620,24 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 
     <article class="sw-card">
       <svg class="card-bp" viewBox="0 0 380 480" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><circle class="sd bp-rot" cx="290" cy="70" r="54"/><circle class="s" cx="290" cy="70" r="38"/><path class="s" d="M290 10 v10 M290 120 v10 M230 70 h10 M340 70 h10"/><text class="st" x="246" y="148">R 54</text><path class="sd" d="M20 400 H360 M20 430 H360"/><path class="s" d="M40 395 v10 M120 395 v10 M200 395 v10 M280 395 v10"/><text class="st" x="296" y="452">FIG. 01</text><path class="sg bp-extra" d="M20 20 h18 M20 20 v18 M360 460 h-18 M360 460 v-18"/></svg>
-      <figure class="sw-media bo-collage">
-        <img class="bo-main" src="assets/lunisa-camp-home.webp" alt="Lunisa Arts camp home page: a gold paper moon over torn-paper hills in coral, lilac and blue" loading="lazy" width="1100" height="689">
-        <img src="assets/lunisa-studio-desk.webp" alt="Studio Desk for Feral Art Studio and Lunisa Arts: requests to confirm, new inquiries, forms owed, tuition and seats by camp week" loading="lazy" width="1200" height="675">
-        <img src="assets/flightdeck-rfq-board.webp" alt="Flight Deck RFQ board: requests by stage, estimate movement and orders in flight" loading="lazy" width="1200" height="675">
-        <div class="bo-ph" role="img" aria-label="Parkway Clinic snapshot coming soon"><span>Parkway Clinic</span>snapshot coming</div>
+      <figure class="sw-media lf-pair">
+        <img src="assets/feral-home.webp" alt="Feral Art Studio home page: Untamed curiosity. Intentional craft. A winged cat inside a gold crescent moon" loading="lazy" width="1100" height="689">
+        <img src="assets/lunisa-camp-home.webp" alt="Lunisa Arts camp home page: a gold paper moon over torn-paper hills in coral, lilac and blue" loading="lazy" width="1100" height="689">
       </figure>
       <div class="sw-body">
-        <span class="case-tag tag-blue">Kernel Lab &middot; Back-office builds</span>
-        <h3 class="case-title">One pattern, three businesses</h3>
-        <p class="case-summary">I&rsquo;ve built back offices for an aviation-parts broker (Flight Deck), an artist&rsquo;s studio and summer camp (Studio Desk), and a clinic (Parkway Clinic, built and launching next). Different industries, the same shape: the work that lived in an inbox, a spreadsheet and the founder&rsquo;s head now lives in one place the owner runs.</p>
-        <ol class="part-flow" aria-label="What the three builds have in common">
-          <li><strong>One record</strong>Each request follows one record from first contact to done</li>
-          <li><strong>Today screen</strong>Every morning shows who needs a reply and what&rsquo;s due</li>
-          <li><strong>Owner&rsquo;s rules</strong>Prices, dates and policies are settings, not service calls</li>
-          <li><strong>Review first</strong>Connects to the tools they use; nothing goes out unchecked</li>
+        <span class="case-tag tag-blue">Kernel Lab &middot; Launched</span>
+        <h3 class="case-title">Feral Art Studio + Lunisa Arts</h3>
+        <p class="case-summary">One Minneapolis artist, a summer camp taking shape, and an art practice that reached well beyond it. We made it two brands, Feral for her paintings, murals and commissions and Lunisa as its camp, and built one back office behind both that she runs herself.</p>
+        <ol class="part-flow" aria-label="What the shared back office runs">
+          <li><strong>Register</strong>Families sign up once and pay online, discounts applied</li>
+          <li><strong>Forms</strong>E-signatures and reminders replace paper</li>
+          <li><strong>Camp day</strong>Check-in, approved pickups and headcounts on one screen</li>
+          <li><strong>Commissions</strong>From her story to options, price and deposit</li>
         </ol>
-        <a class="sw-link" href="flight-deck.html">Flight Deck case study: one request end to end &rarr;</a>
+        <div class="sw-links">
+          <a class="sw-link" href="https://lunisaarts.com" target="_blank" rel="noopener">Lunisa Arts &#8599;</a>
+          <a class="sw-link" href="https://lunisaarts.com/feral" target="_blank" rel="noopener">Feral Art Studio &#8599;</a>
+        </div>
       </div>
     </article>
 
@@ -704,19 +721,19 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
       </div>
     </div>
     <div class="klab-right fade-up">
-      <div class="klab-label">Back-office builds &middot; the screen each owner starts the day on</div>
-      <figure class="klab-row">
-        <div class="klab-img"><img src="assets/lunisa-studio-desk.webp" alt="Lunisa Arts Art Camp HQ overview: requests to confirm, new inquiries, forms owed, tuition, and seats by camp week" loading="lazy" width="1280" height="720"></div>
-        <figcaption><span class="klab-client">Lunisa Arts Summer Camp</span><strong>Art Camp HQ</strong>Enrollments, camp weeks, forms owed and tuition in one view, with a Today Board for check-in and pickup.</figcaption>
-      </figure>
-      <figure class="klab-row">
-        <div class="klab-img"><img src="assets/moberg-the-desk.webp" alt="Matt Moberg Studio Desk: The Desk, with the business of making, the palette of requests and follow-ups, and what is next on the desk" loading="lazy" width="1280" height="720"></div>
-        <figcaption><span class="klab-client">Matt Moberg, independent artist</span><strong>Studio Desk</strong>Commissions, follow-ups, deliveries, shop sales and invoices for a working studio, laid out like the studio itself.</figcaption>
-      </figure>
-      <figure class="klab-row">
-        <div class="klab-img"><img src="assets/flightdeck-rfq-board.webp" alt="Flight Deck RFQ board for North Ventures: request pipeline, requests by stage, estimate movement and orders in flight" loading="lazy" width="1280" height="720"></div>
-        <figcaption><span class="klab-client">North Ventures, aviation parts</span><strong>Flight Deck</strong>The RFQ board for a parts broker: every request by stage, what&rsquo;s priced, what&rsquo;s out, and orders in flight.</figcaption>
-      </figure>
+      <div class="klab-label">What every build shares</div>
+      <ol class="klab-caps">
+        <li><strong>One record</strong>Each request follows one record from first contact to done.</li>
+        <li><strong>A today screen</strong>Every morning shows who needs a reply and what&rsquo;s due.</li>
+        <li><strong>The owner&rsquo;s rules</strong>Prices, dates and policies are settings, not service calls.</li>
+        <li><strong>Review first</strong>It connects to the tools they already use, and nothing goes out unchecked.</li>
+      </ol>
+      <div class="klab-label">Back-office builds</div>
+      <div class="klab-strip">
+        <figure><div class="klab-img"><img src="assets/lunisa-studio-desk.webp" alt="Studio Desk for Feral Art Studio and Lunisa Arts: requests to confirm, new inquiries, forms owed, tuition and seats by camp week" loading="lazy" width="1280" height="720"></div><figcaption><strong>Studio Desk</strong>Feral + Lunisa &middot; live</figcaption></figure>
+        <figure><a href="flight-deck.html"><div class="klab-img"><img src="assets/flightdeck-rfq-board.webp" alt="Flight Deck RFQ board: requests by stage, estimate movement and orders in flight" loading="lazy" width="1280" height="720"></div></a><figcaption><strong>Flight Deck</strong><a href="flight-deck.html">Aviation parts &middot; case study &rarr;</a></figcaption></figure>
+        <figure><div class="klab-img klab-ph"><span>snapshot coming</span></div><figcaption><strong>Parkway Clinic</strong>Clinic &middot; built, launching next</figcaption></figure>
+      </div>
     </div>
   </div>
   </div>
