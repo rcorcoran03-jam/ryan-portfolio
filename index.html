@@ -607,6 +607,21 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 .lf-duo .lf-win{border:0;border-radius:0;box-shadow:none;background:none;min-height:0;}
 .lf-duo .lf-bar{display:none;}
 .lf-duo .lf-win img{flex:1;min-height:0;height:100%;aspect-ratio:auto;object-fit:cover;object-position:left center;}
+.value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+.vc{background:var(--bg2);border:0.5px solid var(--border);border-top:2px solid var(--gold);border-radius:12px;padding:26px;display:flex;flex-direction:column;}
+.vc-tag{font-size:10px;letter-spacing:.08em;padding:3px 9px;border-radius:10px;background:rgba(201,150,26,.12);color:var(--gold2);border:0.5px solid rgba(201,150,26,.3);align-self:flex-start;margin-bottom:14px;}
+.vc-title{font-family:var(--serif);font-size:20px;color:var(--tx);margin-bottom:10px;line-height:1.2;}
+.vc-body{font-size:14px;color:var(--tx2);line-height:1.7;margin-bottom:16px;}
+.vc-pills{display:flex;flex-wrap:wrap;gap:6px;}
+.vc-pills span{font-size:11px;padding:3px 10px;border-radius:10px;background:var(--bg3);color:var(--tx2);border:0.5px solid var(--border2);}
+.vc-k{font-size:10px;color:var(--tx3);letter-spacing:.06em;text-transform:uppercase;font-weight:600;margin:14px 0 6px;}
+.vc-where span{color:var(--tx3);}
+.value-close{max-width:1440px;margin:20px 0 0;font-family:var(--serif);font-style:italic;font-size:18px;color:var(--tx2);line-height:1.5;}
+@media(max-width:1024px){.value-grid{grid-template-columns:1fr;}}
+.value-grid{grid-auto-rows:auto;row-gap:16px;}
+.vc{display:grid;grid-row:span 6;grid-template-rows:subgrid;row-gap:0;align-content:start;}
+.vc > *{align-self:start;} .vc > .vc-tag{justify-self:start;} .vc-pills{align-content:flex-start;}
+@media(max-width:1024px){.vc{display:flex;grid-row:auto;}}
 </style>
 </head>
 <body>
@@ -794,45 +809,30 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 <section id="value">
   <div class="section-eyebrow">where I create value</div>
   <h2 class="section-title">Where I Create <em>Value.</em></h2>
-  <p class="section-lead">Two industries. One product philosophy. Designing high-stakes products around the people who depend on them.</p>
-  <div class="seeking-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
-    <div style="background:var(--bg2);border:0.5px solid var(--border);border-top:2px solid var(--gold);border-radius:12px;padding:28px;position:relative;overflow:hidden;">
-      <div style="font-size:10px;letter-spacing:.08em;padding:3px 9px;border-radius:10px;background:rgba(201,150,26,.12);color:var(--gold2);border:0.5px solid rgba(201,150,26,.3);display:inline-block;margin-bottom:14px;">Digital Health</div>
-      <div style="font-family:var(--serif);font-size:20px;color:var(--tx);margin-bottom:10px;line-height:1.2;">Digital Health &amp; Care Navigation</div>
-      <p style="font-size:14px;color:var(--tx2);line-height:1.7;margin-bottom:16px;">Building products that improve how people access, navigate, and experience care&mdash;from behavioral health and care navigation to analytics, AI-enabled workflows, and regulated healthcare platforms.</p>
-      <div style="font-size:10px;color:var(--tx3);letter-spacing:.06em;text-transform:uppercase;font-weight:600;margin-bottom:6px;">Problems I build for</div>
-      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">
-        <span style="font-size:11px;padding:3px 10px;border-radius:10px;background:var(--bg3);color:var(--tx2);border:0.5px solid var(--border2);">Behavioral health access</span>
-        <span style="font-size:11px;padding:3px 10px;border-radius:10px;background:var(--bg3);color:var(--tx2);border:0.5px solid var(--border2);">Care navigation &amp; scheduling</span>
-        <span style="font-size:11px;padding:3px 10px;border-radius:10px;background:var(--bg3);color:var(--tx2);border:0.5px solid var(--border2);">Payer &amp; client analytics</span>
-        <span style="font-size:11px;padding:3px 10px;border-radius:10px;background:var(--bg3);color:var(--tx2);border:0.5px solid var(--border2);">Social needs &amp; SDOH</span>
-      </div>
-      <div style="font-size:10px;color:var(--tx3);letter-spacing:.06em;text-transform:uppercase;font-weight:600;margin-bottom:6px;">Where I've done the work</div>
-      <div style="display:flex;flex-wrap:wrap;gap:6px;">
-        <span style="font-size:11px;padding:3px 10px;border-radius:10px;background:var(--bg3);color:var(--tx2);border:0.5px solid var(--border2);">CVS Health / Aetna</span>
-        <span style="font-size:11px;padding:3px 10px;border-radius:10px;background:var(--bg3);color:var(--tx2);border:0.5px solid var(--border2);">UMN Technology Commercialization</span>
-      </div>
+  <p class="section-lead">Between the customer and the product. I sell it, build it, and stay until the team can run it.</p>
+  <div class="seeking-grid value-grid">
+    <div class="vc">
+      <div class="vc-tag">Product</div>
+      <div class="vc-title">Healthcare product leadership</div>
+      <p class="vc-body">I&rsquo;ve built regulated products in digital health and medtech, from behavioral health access and care navigation at Aetna to clinical research and commercialization.</p>
+      <div class="vc-pills"><span>Behavioral health access</span><span>Care navigation</span><span>Payer &amp; client analytics</span><span>Medtech commercialization</span></div>
+      <div class="vc-k">Where I&rsquo;ve done the work</div>
+      <div class="vc-pills vc-where"><span>CVS Health / Aetna</span><span>Visible Heart Lab</span><span>Claros</span><span>UMN Tech Commercialization</span></div>
     </div>
-    <div style="background:var(--bg2);border:0.5px solid var(--border);border-top:2px solid var(--gold);border-radius:12px;padding:28px;position:relative;overflow:hidden;">
-      <div style="font-size:10px;letter-spacing:.08em;padding:3px 9px;border-radius:10px;background:rgba(201,150,26,.12);color:var(--gold2);border:0.5px solid rgba(201,150,26,.3);display:inline-block;margin-bottom:14px;">Medtech</div>
-      <div style="font-family:var(--serif);font-size:20px;color:var(--tx);margin-bottom:10px;line-height:1.2;">Medical Devices &amp; Commercialization</div>
-      <p style="font-size:14px;color:var(--tx2);line-height:1.7;margin-bottom:16px;">Bringing clinical evidence, product strategy, and commercialization together to build regulated medical technologies&mdash;from upstream discovery through launch.</p>
-      <div style="font-size:10px;color:var(--tx3);letter-spacing:.06em;text-transform:uppercase;font-weight:600;margin-bottom:6px;">Problems I build for</div>
-      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">
-        <span style="font-size:11px;padding:3px 10px;border-radius:10px;background:var(--bg3);color:var(--tx2);border:0.5px solid var(--border2);">Imaging &amp; image-guided therapy</span>
-        <span style="font-size:11px;padding:3px 10px;border-radius:10px;background:var(--bg3);color:var(--tx2);border:0.5px solid var(--border2);">Cardiac &amp; structural heart</span>
-        <span style="font-size:11px;padding:3px 10px;border-radius:10px;background:var(--bg3);color:var(--tx2);border:0.5px solid var(--border2);">Upstream voice of customer</span>
-        <span style="font-size:11px;padding:3px 10px;border-radius:10px;background:var(--bg3);color:var(--tx2);border:0.5px solid var(--border2);">Launch &amp; commercialization</span>
-      </div>
-      <div style="font-size:10px;color:var(--tx3);letter-spacing:.06em;text-transform:uppercase;font-weight:600;margin-bottom:6px;">Where I've done the work</div>
-      <div style="display:flex;flex-wrap:wrap;gap:6px;">
-        <span style="font-size:11px;padding:3px 10px;border-radius:10px;background:var(--bg3);color:var(--tx2);border:0.5px solid var(--border2);">Visible Heart Lab (cardiac research)</span>
-        <span style="font-size:11px;padding:3px 10px;border-radius:10px;background:var(--bg3);color:var(--tx2);border:0.5px solid var(--border2);">Claros Technologies</span>
-        <span style="font-size:11px;padding:3px 10px;border-radius:10px;background:var(--bg3);color:var(--tx2);border:0.5px solid var(--border2);">UMN Technology Commercialization</span>
-      </div>
+    <div class="vc">
+      <div class="vc-tag">AI integration</div>
+      <div class="vc-title">Embedded with the team, then hand over the keys</div>
+      <p class="vc-body">I sit with the people doing the work, find where AI earns its place, build it into the tools they already use, and train them to run it. At Kernel Lab that means a new brand, a front end and a back office for each client.</p>
+      <div class="vc-pills"><span>Workflow discovery</span><span>Builds on the Anthropic API</span><span>Hands-on training &amp; handoff</span><span>Forward-deployed &amp; solutions roles</span></div>
+    </div>
+    <div class="vc">
+      <div class="vc-tag">Sales</div>
+      <div class="vc-title">Consultative selling, first call to signature</div>
+      <p class="vc-body">Fifteen years on the selling side, from my family&rsquo;s fan store to aircraft parts to a video production studio. I know how buyers decide, who has to say yes, and how to turn a demo into a deal.</p>
+      <div class="vc-pills"><span>Discovery &amp; demos</span><span>Solution scoping</span><span>Pricing &amp; proposals</span><span>Account growth</span></div>
     </div>
   </div>
-
+  <p class="value-close">I use AI every week on real problems, so I can show a team how to think through a creative solution, not just tell them.</p>
 
   <div class="value-fit-card" id="fit">
     <div style="font-size:10px;letter-spacing:.08em;padding:3px 9px;border-radius:10px;background:rgba(107,163,200,.12);color:var(--blue2);border:0.5px solid rgba(107,163,200,.3);display:inline-block;margin-bottom:14px;">Role fit</div>
