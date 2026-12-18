@@ -595,6 +595,12 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 .sp-view{padding:8px 12px;}.sp-view-k{font-size:15px;margin-bottom:4px;}
 .sp-bars{height:30px;margin-bottom:4px;}
 @media(max-width:768px){.sw-card{grid-row:auto;grid-template-rows:none;display:flex;}}
+.lf-pair{padding:5% 5%;gap:3%;align-items:stretch;background:radial-gradient(120% 90% at 50% 40%,#13203A 0%,#0B1524 75%);}
+.lf-win{display:flex;min-height:0;flex-direction:column;border-radius:8px;overflow:hidden;border:0.5px solid rgba(255,255,255,.14);box-shadow:0 10px 28px rgba(0,0,0,.45);background:#ECE8E3;}
+.lf-bar{display:flex;gap:5px;align-items:center;height:16px;padding:0 8px;background:#2A3442;}
+.lf-bar i{width:6px;height:6px;border-radius:50%;background:#ED6861;} .lf-bar i:nth-child(2){background:#F1BE54;} .lf-bar i:nth-child(3){background:#63C556;}
+.lf-pair .lf-win img{flex:1;min-height:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:left top;border-radius:0;}
+@media(max-width:768px){.lf-pair{padding:6% 5%;}}
 </style>
 </head>
 <body>
@@ -733,8 +739,8 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
         <p class="sw-sub">Feral Art Studio + Lunisa Arts &middot; live at lunisaarts.com</p>
       </header>
       <figure class="sw-media lf-pair">
-        <img src="assets/feral-home.webp" alt="Feral Art Studio home page: Untamed curiosity. Intentional craft. A winged cat inside a gold crescent moon" loading="lazy" width="1100" height="689">
-        <img src="assets/lunisa-camp-home.webp" alt="Lunisa Arts camp home page: a gold paper moon over torn-paper hills in coral, lilac and blue" loading="lazy" width="1100" height="689">
+        <div class="lf-win"><span class="lf-bar" aria-hidden="true"><i></i><i></i><i></i></span><img src="assets/feral-home.webp" alt="Feral Art Studio home page: Untamed curiosity. Intentional craft. A winged cat inside a gold crescent moon" loading="lazy" width="1100" height="689"></div>
+        <div class="lf-win"><span class="lf-bar" aria-hidden="true"><i></i><i></i><i></i></span><img src="assets/lunisa-camp-home.webp" alt="Lunisa Arts camp home page: a gold paper moon over torn-paper hills in coral, lilac and blue" loading="lazy" width="1100" height="689"></div>
       </figure>
       <div class="sw-body">
         <p class="case-summary">One Minneapolis artist, a summer camp taking shape, and an art practice that reached well beyond it. We made it two brands, Feral for her paintings, murals and commissions and Lunisa as its camp, and built one back office behind both that she runs herself.</p>
