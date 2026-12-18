@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- portfolio v6_21 (2026-12-18, draft for review): Flight Deck case study moved to flight-deck.html (card links there); hero booking strip replaced by a Book a call button to #book in Contact; Story keeps its first three paragraphs; the last four are condensed to two; Common role themes chips removed -->
+<!-- portfolio v6_21 (2026-12-18, draft for review): Flight Deck case study moved to flight-deck.html (card links there); hero booking strip replaced by a Book a call button to #book in Contact; Story keeps its first three paragraphs; the last four are condensed to two; Common role themes chips removed; Flight Deck card replaced by a general back-office builds card (Flight Deck, Studio Desk, Parkway Clinic) with a snapshot collage, Lunisa camp home prominent -->
 <!-- prev v6_20 (2026-12-14, rev 3: published; manual-baseline timing cells say "being timed" until Ryan's timed run): Flight Deck case study section (#flight-deck) after Selected work: one messy request end to end, reviewer controls, ambiguity rule, 15-request test set with failures, status labels. Gold dashed .ph spans are placeholders waiting on Ryan; remove all before publishing. Flight Deck card links to it -->
 <!-- prev v6_19 (2026-11-20): Kernel Lab section is one card in Kernel brand colors (green, brass, ivory, Bitter + DM Mono), three builds inside; snapshots re-rendered on green -->
 <!-- prev v6_18 (2026-11-20): fit checker shows the lane and requirement-to-evidence matches (server prompt opened to product, AI implementation & training, sales & partnerships, customer success); card copy updated -->
@@ -522,6 +522,11 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 .hero-book{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:28px;}
 .hero-book-note{font-size:13px;color:var(--tx3);}
 #book{scroll-margin-top:80px;}
+.bo-collage{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:repeat(3,1fr);gap:4px;aspect-ratio:16/9;padding:4px;}
+.bo-collage img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:left top;border-radius:4px;}
+.bo-collage .bo-main{grid-row:1/4;object-position:left center;}
+.bo-ph{display:flex;flex-direction:column;justify-content:center;align-items:center;border:1px dashed rgba(232,201,122,.45);border-radius:4px;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--tx3);text-align:center;}
+.bo-ph span{font-size:12px;color:var(--gold2);text-transform:none;letter-spacing:0;margin-bottom:2px;}
 </style>
 </head>
 <body>
@@ -594,25 +599,28 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 <section id="work" class="sel-work">
   <div class="section-eyebrow">selected work</div>
   <h2 class="section-title">Selected <em>work.</em></h2>
-  <p class="section-lead">Two current builds from Kernel Lab, and two platforms I led at Aetna.</p>
+  <p class="section-lead">Back offices and services from Kernel Lab, and two platforms I led at Aetna.</p>
   <div class="sw-grid fade-up">
 
     <article class="sw-card">
       <svg class="card-bp" viewBox="0 0 380 480" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><circle class="sd bp-rot" cx="290" cy="70" r="54"/><circle class="s" cx="290" cy="70" r="38"/><path class="s" d="M290 10 v10 M290 120 v10 M230 70 h10 M340 70 h10"/><text class="st" x="246" y="148">R 54</text><path class="sd" d="M20 400 H360 M20 430 H360"/><path class="s" d="M40 395 v10 M120 395 v10 M200 395 v10 M280 395 v10"/><text class="st" x="296" y="452">FIG. 01</text><path class="sg bp-extra" d="M20 20 h18 M20 20 v18 M360 460 h-18 M360 460 v-18"/></svg>
-      <figure class="sw-media">
-        <img src="assets/flightdeck-cockpit.webp" alt="Flight Deck cockpit for North Ventures: deal stages, RFQ pipeline, what needs attention and sales at margin" loading="lazy" width="1400" height="788">
+      <figure class="sw-media bo-collage">
+        <img class="bo-main" src="assets/lunisa-camp-home.webp" alt="Lunisa Arts camp home page: a gold paper moon over torn-paper hills in coral, lilac and blue" loading="lazy" width="1100" height="689">
+        <img src="assets/lunisa-studio-desk.webp" alt="Studio Desk for Feral Art Studio and Lunisa Arts: requests to confirm, new inquiries, forms owed, tuition and seats by camp week" loading="lazy" width="1200" height="675">
+        <img src="assets/flightdeck-rfq-board.webp" alt="Flight Deck RFQ board: requests by stage, estimate movement and orders in flight" loading="lazy" width="1200" height="675">
+        <div class="bo-ph" role="img" aria-label="Parkway Clinic snapshot coming soon"><span>Parkway Clinic</span>snapshot coming</div>
       </figure>
       <div class="sw-body">
-        <span class="case-tag tag-blue">Kernel Lab &middot; North Ventures</span>
-        <h3 class="case-title">Flight Deck</h3>
-        <p class="case-summary">An aviation-parts broker was quoting from inboxes and spreadsheets. Drawing on my years selling aircraft parts, I built a quoting and order workspace that follows each part line from the buyer&rsquo;s request to fulfillment.</p>
-        <ol class="part-flow" aria-label="One part line from request to order">
-          <li><strong>Request</strong>Capture the part and quantity</li>
-          <li><strong>Source</strong>Compare stock and supplier offers</li>
-          <li><strong>Quote</strong>See which lines the buyer accepts</li>
-          <li><strong>Order</strong>Carry them into fulfillment</li>
+        <span class="case-tag tag-blue">Kernel Lab &middot; Back-office builds</span>
+        <h3 class="case-title">One pattern, three businesses</h3>
+        <p class="case-summary">I&rsquo;ve built back offices for an aviation-parts broker (Flight Deck), an artist&rsquo;s studio and summer camp (Studio Desk), and a clinic (Parkway Clinic, built and launching next). Different industries, the same shape: the work that lived in an inbox, a spreadsheet and the founder&rsquo;s head now lives in one place the owner runs.</p>
+        <ol class="part-flow" aria-label="What the three builds have in common">
+          <li><strong>One record</strong>Each request follows one record from first contact to done</li>
+          <li><strong>Today screen</strong>Every morning shows who needs a reply and what&rsquo;s due</li>
+          <li><strong>Owner&rsquo;s rules</strong>Prices, dates and policies are settings, not service calls</li>
+          <li><strong>Review first</strong>Connects to the tools they use; nothing goes out unchecked</li>
         </ol>
-        <a class="sw-link" href="flight-deck.html">Follow one request end to end &rarr;</a>
+        <a class="sw-link" href="flight-deck.html">Flight Deck case study: one request end to end &rarr;</a>
       </div>
     </article>
 
