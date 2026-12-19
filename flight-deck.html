@@ -4,14 +4,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Flight Deck case study · Ryan Corcoran</title>
+<title>Builds · Ryan Corcoran</title>
 <meta name="description" content="One messy aviation-parts request through Flight Deck, end to end: what it reads on its own, where a person takes over, and a 15-request test set with the failures published.">
 
 <!-- Open Graph / iMessage / Slack / LinkedIn previews -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.ryan-corcoran.com/flight-deck.html">
 <meta property="og:site_name" content="Ryan Corcoran">
-<meta property="og:title" content="Flight Deck: one messy parts request, end to end">
+<meta property="og:title" content="Builds: Flight Deck, end to end, and more I&rsquo;ve built">
 <meta property="og:description" content="One messy aviation-parts request through Flight Deck, end to end: what it reads on its own, where a person takes over, and a 15-request test set with the failures published.">
 <meta property="og:image" content="https://www.ryan-corcoran.com/og-image.jpg?v=5">
 <meta property="og:image:width" content="1200">
@@ -502,6 +502,9 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 /* Placeholders: anything in .ph is waiting on Ryan. Remove every .ph before publishing. */
 .ph{background:rgba(201,150,26,.16);outline:1px dashed var(--gold2);outline-offset:1px;color:var(--gold2);padding:0 4px;border-radius:3px;}
 @media(max-width:768px){.fdc-steps li{grid-template-columns:1fr;gap:6px;}.fdc-status{margin-top:-16px;}}
+.builds-head{margin:0 0 40px;padding-bottom:24px;border-bottom:0.5px solid var(--border2);}
+.builds-kicker{font-family:var(--serif);font-size:clamp(40px,5vw,64px);line-height:1;color:var(--tx);margin-bottom:10px;}
+.builds-intro{font-size:15px;color:var(--tx2);margin:0;} .builds-intro a{color:var(--gold2);text-decoration:none;border-bottom:0.5px solid rgba(201,150,26,.4);}
 </style>
 </head>
 <body>
@@ -521,6 +524,10 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 <section id="flight-deck" class="fdc">
   <div class="fdc-wrap">
   <p style="margin:0 0 28px"><a href="index.html#work" style="color:var(--gold2);text-decoration:none;font-size:14px">&larr; Back to selected work</a></p>
+  <div class="builds-head">
+    <div class="builds-kicker">Builds</div>
+    <p class="builds-intro">Flight Deck in depth first, then <a href="#builds">three more I built on my own time</a>.</p>
+  </div>
   <div class="section-eyebrow">case study &middot; flight deck</div>
   <h1 class="section-title">One messy parts request, <em>end to end.</em></h1>
   <p class="section-lead">Flight Deck is the quoting workspace I built with North Ventures, an aviation-parts broker. Rather than another dashboard, here is one request the way buyers really send them: what Flight Deck does on its own, where a person takes over, and how it held up on a test set, failures included.</p>
