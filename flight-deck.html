@@ -4,14 +4,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Flight Deck case study · Ryan Corcoran</title>
+<title>Builds · Ryan Corcoran</title>
 <meta name="description" content="One messy aviation-parts request through Flight Deck, end to end: what it reads on its own, where a person takes over, and a 15-request test set with the failures published.">
 
 <!-- Open Graph / iMessage / Slack / LinkedIn previews -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.ryan-corcoran.com/flight-deck.html">
 <meta property="og:site_name" content="Ryan Corcoran">
-<meta property="og:title" content="Flight Deck: one messy parts request, end to end">
+<meta property="og:title" content="Builds: Flight Deck, end to end, and more I&rsquo;ve built">
 <meta property="og:description" content="One messy aviation-parts request through Flight Deck, end to end: what it reads on its own, where a person takes over, and a 15-request test set with the failures published.">
 <meta property="og:image" content="https://www.ryan-corcoran.com/og-image.jpg?v=5">
 <meta property="og:image:width" content="1200">
@@ -502,6 +502,9 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 /* Placeholders: anything in .ph is waiting on Ryan. Remove every .ph before publishing. */
 .ph{background:rgba(201,150,26,.16);outline:1px dashed var(--gold2);outline-offset:1px;color:var(--gold2);padding:0 4px;border-radius:3px;}
 @media(max-width:768px){.fdc-steps li{grid-template-columns:1fr;gap:6px;}.fdc-status{margin-top:-16px;}}
+.builds-head{margin:0 0 40px;padding-bottom:24px;border-bottom:0.5px solid var(--border2);}
+.builds-kicker{font-family:var(--serif);font-size:clamp(40px,5vw,64px);line-height:1;color:var(--tx);margin-bottom:10px;}
+.builds-intro{font-size:15px;color:var(--tx2);margin:0;} .builds-intro a{color:var(--gold2);text-decoration:none;border-bottom:0.5px solid rgba(201,150,26,.4);}
 </style>
 </head>
 <body>
@@ -512,6 +515,7 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
     <a href="index.html#work">work</a>
     <a href="index.html#kernel-lab">kernel lab</a>
     <a href="index.html#story">story</a>
+    <a href="#builds">builds</a>
     <a href="index.html#contact">contact</a>
     <a href="resume.html">resume</a>
   </div>
@@ -520,6 +524,10 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 <section id="flight-deck" class="fdc">
   <div class="fdc-wrap">
   <p style="margin:0 0 28px"><a href="index.html#work" style="color:var(--gold2);text-decoration:none;font-size:14px">&larr; Back to selected work</a></p>
+  <div class="builds-head">
+    <div class="builds-kicker">Builds</div>
+    <p class="builds-intro">Flight Deck in depth first, then <a href="#builds">three more I built on my own time</a>.</p>
+  </div>
   <div class="section-eyebrow">case study &middot; flight deck</div>
   <h1 class="section-title">One messy parts request, <em>end to end.</em></h1>
   <p class="section-lead">Flight Deck is the quoting workspace I built with North Ventures, an aviation-parts broker. Rather than another dashboard, here is one request the way buyers really send them: what Flight Deck does on its own, where a person takes over, and how it held up on a test set, failures included.</p>
@@ -645,6 +653,38 @@ Tel 907-555-0188</pre>
     </ul>
   </div>
     <p style="margin:48px 0 0"><a href="index.html#work" style="color:var(--gold2);text-decoration:none">&larr; Back to selected work</a> &nbsp;&middot;&nbsp; <a href="index.html#contact" style="color:var(--gold2);text-decoration:none">Book a call</a></p>
+  </div>
+</section>
+
+<section id="builds" class="pbuilds">
+  <div class="section-eyebrow">more builds</div>
+  <h2 class="section-title">Built on my own <em>time.</em></h2>
+  <p class="section-lead">Three products I built end to end, using AI as a working tool.</p>
+  <div class="pb-grid fade-up">
+    <a class="pb-card" href="https://doublecupcoffeeco.com/" target="_blank" rel="noopener">
+      <svg class="card-bp" viewBox="0 0 380 480" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path class="s" d="M24 60 h120 v70 h-120 z M24 86 h120"/><circle class="sd bp-rot" cx="300" cy="380" r="62"/><circle class="sg" cx="300" cy="380" r="6"/><path class="sd" d="M150 95 L250 330"/><text class="st" x="30" y="150">SECT A-A</text><text class="st" x="250" y="460">04 / 04</text><path class="sg bp-extra" d="M20 20 h18 M20 20 v18 M360 460 h-18 M360 460 v-18"/></svg>
+      <div class="pb-thumb"><img src="assets/doublecup-thumb.webp" alt="Double Cup Connector Shop window" loading="lazy" width="520" height="325"></div>
+      <span class="pb-tag">Belonging &middot; Concept + prototype</span>
+      <h3>Double Cup</h3>
+      <p>A community answer to loneliness (buy two cups, offer one), with decision support for health plans behind it.</p>
+      <span class="pb-go">doublecupcoffeeco.com &#8599;</span>
+    </a>
+    <a class="pb-card" href="https://jobquest.ryan-corcoran.com/" target="_blank" rel="noopener">
+      <svg class="card-bp" viewBox="0 0 380 480" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><circle class="sd bp-rot" cx="290" cy="70" r="54"/><circle class="s" cx="290" cy="70" r="38"/><path class="s" d="M290 10 v10 M290 120 v10 M230 70 h10 M340 70 h10"/><text class="st" x="246" y="148">R 54</text><path class="sd" d="M20 400 H360 M20 430 H360"/><path class="s" d="M40 395 v10 M120 395 v10 M200 395 v10 M280 395 v10"/><text class="st" x="296" y="452">FIG. 01</text><path class="sg bp-extra" d="M20 20 h18 M20 20 v18 M360 460 h-18 M360 460 v-18"/></svg>
+      <div class="pb-thumb"><img src="assets/jobquest-focus.webp" alt="JobQuest search workspace" loading="lazy" width="900" height="473"></div>
+      <span class="pb-tag">Opportunity &middot; Live</span>
+      <h3>JobQuest</h3>
+      <p>A job search workspace I released free, with a setup guide written for people building for the first time.</p>
+      <span class="pb-go">jobquest.ryan-corcoran.com &#8599;</span>
+    </a>
+    <a class="pb-card" href="https://liquidity.ryan-corcoran.com/" target="_blank" rel="noopener">
+      <svg class="card-bp" viewBox="0 0 380 480" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path class="s" d="M24 60 h120 v70 h-120 z M24 86 h120"/><circle class="sd bp-rot" cx="300" cy="380" r="62"/><circle class="sg" cx="300" cy="380" r="6"/><path class="sd" d="M150 95 L250 330"/><text class="st" x="30" y="150">SECT A-A</text><text class="st" x="250" y="460">02 / 04</text><path class="sg bp-extra" d="M20 20 h18 M20 20 v18 M360 460 h-18 M360 460 v-18"/></svg>
+      <div class="pb-thumb"><img src="assets/liquidity-preview.webp" alt="Liquidity cash-flow dashboard preview" loading="lazy" width="900" height="473"></div>
+      <span class="pb-tag">Stability &middot; In development</span>
+      <h3>Liquidity</h3>
+      <p>A private, in-browser cash-flow planner for spending pace, upcoming bills and runway.</p>
+      <span class="pb-go">liquidity.ryan-corcoran.com &#8599;</span>
+    </a>
   </div>
 </section>
 
