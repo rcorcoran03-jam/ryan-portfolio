@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<!-- portfolio v6_24 (2026-12-20, draft for review): Studio Desk tile recaptured with the new Lunisa-styled back office (names blurred); Feral + Lunisa card copy: Lunisa is the kids' summer art camp; Access Plus card adds the Publicis rebrand bullet; Skills moved into Where I Create Value (left 2/3 row) beside a compact Role fit card (right 1/3); Kernel Lab section moved below Story; small white Aetna logos lower right on the two Aetna cards; value transition line rewritten to lead into skills + role fit. prev v6_23 (2026-12-19, published): More builds (Double Cup, JobQuest, Liquidity) moved off the homepage to flight-deck.html#builds; nav builds link points there; flight-deck.html retitled Builds with Flight Deck as the lead story; /builds redirects there; Kernel Lab card background softened to a translucent glass panel; Lunisa camp shot recaptured from the live site (School Release Days hero, Dec 19). Dec 20: Studio Desk tile recaptured (purple Lunisa back office overview + Today Board on a phone, names blurred); green Live pill on the Feral + Lunisa card and Studio Desk tile. prev v6_22: Kernel strip label calls out new logo, brand, front end and back office for all three builds; Aetna card titles say what Ryan did (Access Plus: legacy EAP into a 48-hour path to care; analytics: platform clients used to see behavioral health ROI); every Selected work card leads with a title and subtitle (above the visuals on the Kernel cards); Aetna cards get stat panels in place of images (Access Plus: weeks to under 48 hr; analytics: data-to-one-view diagram); Aetna cards moved to the top row with compact stat panels; card header / visual / body rows line up across each pair via subgrid of Selected work -->
+<!-- portfolio v6_25 (2026-12-22): from Leo Borba's feedback: hero opening sentence drops "from my family's fan store to aircraft parts to a video production studio"; Book a call button removed from the hero; Contact booking cards (Cal.com) removed, Currently Exploring kept. -->
+<!-- prev v6_24 (2026-12-20, published): Studio Desk tile recaptured with the new Lunisa-styled back office (names blurred); Feral + Lunisa card copy: Lunisa is the kids' summer art camp; Access Plus card adds the Publicis rebrand bullet; Skills moved into Where I Create Value (left 2/3 row) beside a compact Role fit card (right 1/3); Kernel Lab section moved below Story; small white Aetna logos lower right on the two Aetna cards; value transition line rewritten to lead into skills + role fit. prev v6_23 (2026-12-19, published): More builds (Double Cup, JobQuest, Liquidity) moved off the homepage to flight-deck.html#builds; nav builds link points there; flight-deck.html retitled Builds with Flight Deck as the lead story; /builds redirects there; Kernel Lab card background softened to a translucent glass panel; Lunisa camp shot recaptured from the live site (School Release Days hero, Dec 19). Dec 20: Studio Desk tile recaptured (purple Lunisa back office overview + Today Board on a phone, names blurred); green Live pill on the Feral + Lunisa card and Studio Desk tile. prev v6_22: Kernel strip label calls out new logo, brand, front end and back office for all three builds; Aetna card titles say what Ryan did (Access Plus: legacy EAP into a 48-hour path to care; analytics: platform clients used to see behavioral health ROI); every Selected work card leads with a title and subtitle (above the visuals on the Kernel cards); Aetna cards get stat panels in place of images (Access Plus: weeks to under 48 hr; analytics: data-to-one-view diagram); Aetna cards moved to the top row with compact stat panels; card header / visual / body rows line up across each pair via subgrid of Selected work -->
 <!-- prev v6_21 (2026-12-18, published): Flight Deck case study moved to flight-deck.html (card links there); hero booking strip replaced by a Book a call button to #book in Contact; Story keeps its first three paragraphs; the last four are condensed to two; Common role themes chips removed; featured card is the Feral Art Studio + Lunisa Arts launch (replaces the Flight Deck card); Kernel Lab card shows the four shared capabilities and a strip of Studio Desk, Flight Deck (links to case study) and Parkway Clinic; Matt Moberg row dropped; Kernel Lab section moved below Where I Create Value; Kernel Lab framing changed from see one/do one/teach one to build the house, hand over the keys (Kernel card, Story); Opportunity Scan card explains how the scan works (Claude via Kernel's Anthropic API, labeled evidence, try-it-yourself prompts) -->
 <!-- prev v6_20 (2026-12-14, rev 3: published; manual-baseline timing cells say "being timed" until Ryan's timed run): Flight Deck case study section (#flight-deck) after Selected work: one messy request end to end, reviewer controls, ambiguity rule, 15-request test set with failures, status labels. Gold dashed .ph spans are placeholders waiting on Ryan; remove all before publishing. Flight Deck card links to it -->
 <!-- prev v6_19 (2026-11-20): Kernel Lab section is one card in Kernel brand colors (green, brass, ivory, Bitter + DM Mono), three builds inside; snapshots re-rendered on green -->
@@ -676,7 +677,7 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
   <div class="hero-left fade-up">
     <div class="hero-eyebrow">Product · Sales · Healthcare · Minneapolis, MN</div>
     <h1 class="hero-headline">A product leader<em>who knows how to sell.</em></h1>
-    <p class="hero-bridge">Fifteen years on the selling side of the table, from my family&rsquo;s fan store to aircraft parts to a video production studio, taught me how people decide and who has to say yes. At CVS Health / Aetna I led Access Plus, a care navigation platform, and a client-facing analytics platform, working closely with our data science team.</p>
+    <p class="hero-bridge">Fifteen years on the selling side of the table taught me how people decide and who has to say yes. At CVS Health / Aetna I led Access Plus, a care navigation platform, and a client-facing analytics platform, working closely with our data science team.</p>
     <p class="hero-sub">Now, through Kernel Lab, I build back-office tools with founder-led businesses and teach them to run what we build together. I bring creativity to the problem and the drive to see&nbsp;it&nbsp;through.</p>
     <div class="hero-credit">Good ideas still have to be sold.</div>
     <div class="hero-cta">
@@ -700,10 +701,6 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
       </div>
     </div>
 
-    <div class="hero-book">
-      <a href="#book" class="btn btn-ghost">Book a call &darr;</a>
-      <span class="hero-book-note">Walk &amp; talk, coffee or virtual · Central Time</span>
-    </div>
   </div>
   <div class="hero-photo-col fade-up" style="transition-delay:.15s">
     <div class="hero-photo" style="padding:0;overflow:hidden;border-radius:12px;">
@@ -1019,36 +1016,8 @@ footer{border-top:0.5px solid var(--border);padding:24px 48px;display:flex;justi
 
   <p class="contact-note contact-note-lg">"I'm drawn to teams building at the intersection of <strong>clinical complexity and consumer experience</strong>, where the stakes are real and the product craft has to match."</p>
 
-  <div class="book-panel fade-up" id="book">
-    <div class="book-panel-top">
-      <div class="avail-dot"></div>
-      <div class="strip-label">book a time</div>
-      <div class="strip-divider"></div>
-      <div class="strip-note">Minneapolis / St. Paul · remote · Central Time</div>
-    </div>
-    <div class="book-grid">
-      <a href="https://cal.com/ryan-corcoran-4fugai/walk-and-talk" target="_blank" rel="noopener" class="book-card">
-        <div class="bc-icon">🚶</div>
-        <div class="bc-body"><div class="bc-title">Walk &amp; Talk</div><div class="bc-desc">A walking conversation · Mpls / St. Paul metro</div></div>
-        <span class="bc-dur">45 min</span>
-      </a>
-      <a href="https://cal.com/ryan-corcoran-4fugai/in-person-coffee" target="_blank" rel="noopener" class="book-card">
-        <div class="bc-icon">☕</div>
-        <div class="bc-body"><div class="bc-title">In-Person Coffee</div><div class="bc-desc">In-person coffee chat · Mpls / St. Paul</div></div>
-        <span class="bc-dur">30 min</span>
-      </a>
-      <a href="https://cal.com/ryan-corcoran-4fugai/virtual-connection" target="_blank" rel="noopener" class="book-card">
-        <div class="bc-icon">💻</div>
-        <div class="bc-body"><div class="bc-title">Virtual Connection</div><div class="bc-desc">Role overview &amp; search context</div></div>
-        <span class="bc-dur">30 min</span>
-      </a>
-      <a href="https://cal.com/ryan-corcoran-4fugai/deep-dive" target="_blank" rel="noopener" class="book-card">
-        <div class="bc-icon">🔬</div>
-        <div class="bc-body"><div class="bc-title">Deep Dive</div><div class="bc-desc">Full conversation · virtual or in-person</div></div>
-        <span class="bc-dur">60 min</span>
-      </a>
-    </div>
-    <div class="book-avail">
+  <div class="book-panel fade-up">
+    <div class="book-avail" style="margin-top:0;padding-top:0;border-top:0">
       <div class="book-avail-label">Currently Exploring</div>
       <div class="book-avail-text">Roles between the customer and the product<br>Product Leadership &bull; AI Solutions &amp; Sales &bull; Customer Success &amp; Accounts<br>Digital Health &bull; MedTech &bull; Healthcare AI<br>Minneapolis &bull; Hybrid &bull; Remote</div>
     </div>
